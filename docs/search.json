@@ -138,5 +138,40 @@
     "title": "Espaços Vetoriais",
     "section": "Modelos de questões",
     "text": "Modelos de questões\nExercícios e questões-modelo."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Engenharias de Controle e Automação e de Computação",
+    "section": "",
+    "text": "Instituto Federal de Educação, Ciência e Tecnologia de São Paulo\nCampus Guarulhos\n\n\n\nEste espaço reúne os materiais didáticos utilizados na disciplina de Álgebra Linear, incluindo apresentações, exemplos, exercícios e materiais complementares.\nAs apresentações são desenvolvidas em Markdown, utilizando o formato Reveal.js do Quarto, permitindo a integração de textos, expressões matemáticas, gráficos e recursos computacionais.\n\n\n\n\n\n\nUnidade\nConteúdo\n\n\n\n\n01\nMatrizes e sistemas lineares\n\n\n02\nDeterminantes\n\n\n03\nEspaços vetoriais\n\n\n04\nSubespaços vetoriais\n\n\n05\nCombinações lineares e independência linear\n\n\n06\nBases e dimensão\n\n\n07\nTransformações lineares\n\n\n08\nAutovalores e autovetores\n\n\n09\nAplicações em Movimentos 2D\n\n\n10\nDiagonalização de operadores\n\n\n\n\n\n\n\n\n\nAula\nTema\nMaterial\n\n\n\n\n01\nMatrizes e operações\nAcessar\n\n\n02\nSistemas lineares\nAcessar\n\n\n03\nDeterminantes\nAcessar\n\n\n04\nEspaços vetoriais\nAcessar\n\n\n05\nSubespaços vetoriais\nAcessar\n\n\n06\nBases e dimensão\nAcessar\n\n\n07\nTransformações lineares\nAcessar\n\n\n08\nAutovalores e autovetores\nAcessar\n\n\n09\nAplicações em Movimentos 2D\nAcessar\n\n\n10\nDiagonalização de Operadores\nAcessar\n\n\n\n\n\n\n\nListas de exercícios;\nExemplos resolvidos;\nAtividades computacionais;\nReferências bibliográficas.\n\n\n\nProf. Armando Handaya\nProf.Titular EBTT – IFSP Guarulhos"
+  },
+  {
+    "objectID": "index.html#apresentação-da-disciplina",
+    "href": "index.html#apresentação-da-disciplina",
+    "title": "Engenharias de Controle e Automação e de Computação",
+    "section": "",
+    "text": "Este espaço reúne os materiais didáticos utilizados na disciplina de Álgebra Linear, incluindo apresentações, exemplos, exercícios e materiais complementares.\nAs apresentações são desenvolvidas em Markdown, utilizando o formato Reveal.js do Quarto, permitindo a integração de textos, expressões matemáticas, gráficos e recursos computacionais."
+  },
+  {
+    "objectID": "index.html#conteúdo-programático",
+    "href": "index.html#conteúdo-programático",
+    "title": "Engenharias de Controle e Automação e de Computação",
+    "section": "",
+    "text": "Unidade\nConteúdo\n\n\n\n\n01\nMatrizes e sistemas lineares\n\n\n02\nDeterminantes\n\n\n03\nEspaços vetoriais\n\n\n04\nSubespaços vetoriais\n\n\n05\nCombinações lineares e independência linear\n\n\n06\nBases e dimensão\n\n\n07\nTransformações lineares\n\n\n08\nAutovalores e autovetores\n\n\n09\nAplicações em Movimentos 2D\n\n\n10\nDiagonalização de operadores"
+  },
+  {
+    "objectID": "index.html#apresentações",
+    "href": "index.html#apresentações",
+    "title": "Engenharias de Controle e Automação e de Computação",
+    "section": "",
+    "text": "Aula\nTema\nMaterial\n\n\n\n\n01\nMatrizes e operações\nAcessar\n\n\n02\nSistemas lineares\nAcessar\n\n\n03\nDeterminantes\nAcessar\n\n\n04\nEspaços vetoriais\nAcessar\n\n\n05\nSubespaços vetoriais\nAcessar\n\n\n06\nBases e dimensão\nAcessar\n\n\n07\nTransformações lineares\nAcessar\n\n\n08\nAutovalores e autovetores\nAcessar\n\n\n09\nAplicações em Movimentos 2D\nAcessar\n\n\n10\nDiagonalização de Operadores\nAcessar"
+  },
+  {
+    "objectID": "index.html#materiais-complementares",
+    "href": "index.html#materiais-complementares",
+    "title": "Engenharias de Controle e Automação e de Computação",
+    "section": "",
+    "text": "Listas de exercícios;\nExemplos resolvidos;\nAtividades computacionais;\nReferências bibliográficas.\n\n\n\nProf. Armando Handaya\nProf.Titular EBTT – IFSP Guarulhos"
   }
 ]
