@@ -1,0 +1,142 @@
+[
+  {
+    "objectID": "ALGL/index.html",
+    "href": "ALGL/index.html",
+    "title": "Engenharias de Controle e Automação e de Computação",
+    "section": "",
+    "text": "Instituto Federal de Educação, Ciência e Tecnologia de São Paulo\nCampus Guarulhos\n\n\n\nEste espaço reúne os materiais didáticos utilizados na disciplina de Álgebra Linear, incluindo apresentações, exemplos, exercícios e materiais complementares.\nAs apresentações são desenvolvidas em Markdown, utilizando o formato Reveal.js do Quarto, permitindo a integração de textos, expressões matemáticas, gráficos e recursos computacionais.\n\n\n\n\n\n\nUnidade\nConteúdo\n\n\n\n\n01\nMatrizes e sistemas lineares\n\n\n02\nDeterminantes\n\n\n03\nEspaços vetoriais\n\n\n04\nSubespaços vetoriais\n\n\n05\nCombinações lineares e independência linear\n\n\n06\nBases e dimensão\n\n\n07\nTransformações lineares\n\n\n08\nAutovalores e autovetores\n\n\n09\nAplicações em Movimentos 2D\n\n\n10\nDiagonalização de operadores\n\n\n\n\n\n\n\n\n\nAula\nTema\nMaterial\n\n\n\n\n01\nMatrizes e operações\nAcessar\n\n\n02\nSistemas lineares\nAcessar\n\n\n03\nDeterminantes\nAcessar\n\n\n04\nEspaços vetoriais\nAcessar\n\n\n05\nSubespaços vetoriais\nAcessar\n\n\n06\nBases e dimensão\nAcessar\n\n\n07\nTransformações lineares\nAcessar\n\n\n08\nAutovalores e autovetores\nAcessar\n\n\n09\nAplicações em Movimentos 2D\nAcessar\n\n\n10\nDiagonalização de Operadores\nAcessar\n\n\n\n\n\n\n\nListas de exercícios;\nExemplos resolvidos;\nAtividades computacionais;\nReferências bibliográficas.\n\n\n\nProf. Armando Handaya\nProf.Titular EBTT – IFSP Guarulhos"
+  },
+  {
+    "objectID": "ALGL/index.html#apresentação-da-disciplina",
+    "href": "ALGL/index.html#apresentação-da-disciplina",
+    "title": "Engenharias de Controle e Automação e de Computação",
+    "section": "",
+    "text": "Este espaço reúne os materiais didáticos utilizados na disciplina de Álgebra Linear, incluindo apresentações, exemplos, exercícios e materiais complementares.\nAs apresentações são desenvolvidas em Markdown, utilizando o formato Reveal.js do Quarto, permitindo a integração de textos, expressões matemáticas, gráficos e recursos computacionais."
+  },
+  {
+    "objectID": "ALGL/index.html#conteúdo-programático",
+    "href": "ALGL/index.html#conteúdo-programático",
+    "title": "Engenharias de Controle e Automação e de Computação",
+    "section": "",
+    "text": "Unidade\nConteúdo\n\n\n\n\n01\nMatrizes e sistemas lineares\n\n\n02\nDeterminantes\n\n\n03\nEspaços vetoriais\n\n\n04\nSubespaços vetoriais\n\n\n05\nCombinações lineares e independência linear\n\n\n06\nBases e dimensão\n\n\n07\nTransformações lineares\n\n\n08\nAutovalores e autovetores\n\n\n09\nAplicações em Movimentos 2D\n\n\n10\nDiagonalização de operadores"
+  },
+  {
+    "objectID": "ALGL/index.html#apresentações",
+    "href": "ALGL/index.html#apresentações",
+    "title": "Engenharias de Controle e Automação e de Computação",
+    "section": "",
+    "text": "Aula\nTema\nMaterial\n\n\n\n\n01\nMatrizes e operações\nAcessar\n\n\n02\nSistemas lineares\nAcessar\n\n\n03\nDeterminantes\nAcessar\n\n\n04\nEspaços vetoriais\nAcessar\n\n\n05\nSubespaços vetoriais\nAcessar\n\n\n06\nBases e dimensão\nAcessar\n\n\n07\nTransformações lineares\nAcessar\n\n\n08\nAutovalores e autovetores\nAcessar\n\n\n09\nAplicações em Movimentos 2D\nAcessar\n\n\n10\nDiagonalização de Operadores\nAcessar"
+  },
+  {
+    "objectID": "ALGL/index.html#materiais-complementares",
+    "href": "ALGL/index.html#materiais-complementares",
+    "title": "Engenharias de Controle e Automação e de Computação",
+    "section": "",
+    "text": "Listas de exercícios;\nExemplos resolvidos;\nAtividades computacionais;\nReferências bibliográficas.\n\n\n\nProf. Armando Handaya\nProf.Titular EBTT – IFSP Guarulhos"
+  },
+  {
+    "objectID": "ALGL/slides.html",
+    "href": "ALGL/slides.html",
+    "title": "Slides com HedgeDoc",
+    "section": "",
+    "text": "Use as setas ou a barra de espaço para navegar.\n\n\n\n\n\nAcesse sua instância do HedgeDoc e clique em + Nova Nota.\nNo topo do editor, insira os metadados YAML, delimitados por ---.\nDefina type: slide para ativar o modo de apresentação.\nPara manter a aparência inspirada no Madrid, use o tema white.\n\ntype: slide\nslideOptions:\n  theme: white\n  transition: slide\n  slideNumber: true\n  controls: true\n  progress: true\n\n\n\n\nO HedgeDoc usa hifens para dividir a apresentação:\n\nNovo slide horizontal: três hifens (---) em uma linha isolada.\nSub-slide vertical: quatro hifens (----) em uma linha isolada.\n\n\n\n\nVocê chegou aqui usando a seta para baixo (ou a barra de espaço).\nUse slides verticais para aprofundar um tópico sem interromper o fluxo principal.\n\n\n\n\n\nComo o motor de apresentação é o Reveal.js, você pode enriquecer o conteúdo:\n\nFórmulas matemáticas: \\(\\int_{a}^{b} x^2\\,dx\\)\nDiagramas: Mermaid e Graphviz, conforme o suporte habilitado na instância.\nAparição gradual: aplique a classe fragment ao elemento desejado.\n\nEste item aparece gradualmente. \n\n\n\n\nColoque os comentários especiais diretamente no slide, não dentro de um bloco de código. Por exemplo, para definir o fundo e a transição deste slide:\n\nEste slide usa um fundo azul escuro. Ajuste a cor do texto se necessário para garantir contraste.\n\n\n\n\n\n\nAntes de compartilhar, confira as permissões da nota no menu do HedgeDoc. Os nomes e as opções podem variar conforme a versão ou configuração da instância:\n\nFreely: pessoas com o link podem editar.\nEditable: edição permitida a usuários autenticados, conforme a configuração.\nLocked: leitura para o público; edição restrita ao proprietário ou a quem tiver permissão.\nPrivate: acesso restrito.\n\n\n\n\n\n\nApresentar: abra a nota no modo de slides e compartilhe o endereço correspondente.\nExportar para PDF: no modo de apresentação, use ?print-pdf no endereço e imprima pelo navegador, se esse recurso estiver disponível na instância.\n\n\n\n\n\n\nF: tela cheia.\nEsc ou O: visão geral dos slides.\nB ou .: escurece a tela temporariamente.\nS: abre as notas do apresentador.\n\n\n\n\n\n\nTeorema\nBlocos azuis aceitam Markdown e fórmulas como \\(e^{i\\pi}+1=0\\).\n\n\n[alerta] Atenção\nBloco de alerta, em vermelho.\n\n\n[exemplo] Exemplo\nBloco de exemplo, em verde."
+  },
+  {
+    "objectID": "ALGL/slides.html#passo-1-criar-e-configurar-a-nota",
+    "href": "ALGL/slides.html#passo-1-criar-e-configurar-a-nota",
+    "title": "Slides com HedgeDoc",
+    "section": "",
+    "text": "Acesse sua instância do HedgeDoc e clique em + Nova Nota.\nNo topo do editor, insira os metadados YAML, delimitados por ---.\nDefina type: slide para ativar o modo de apresentação.\nPara manter a aparência inspirada no Madrid, use o tema white.\n\ntype: slide\nslideOptions:\n  theme: white\n  transition: slide\n  slideNumber: true\n  controls: true\n  progress: true"
+  },
+  {
+    "objectID": "ALGL/slides.html#passo-2-estruturar-os-slides",
+    "href": "ALGL/slides.html#passo-2-estruturar-os-slides",
+    "title": "Slides com HedgeDoc",
+    "section": "",
+    "text": "O HedgeDoc usa hifens para dividir a apresentação:\n\nNovo slide horizontal: três hifens (---) em uma linha isolada.\nSub-slide vertical: quatro hifens (----) em uma linha isolada.\n\n\n\n\nVocê chegou aqui usando a seta para baixo (ou a barra de espaço).\nUse slides verticais para aprofundar um tópico sem interromper o fluxo principal."
+  },
+  {
+    "objectID": "ALGL/slides.html#passo-3-recursos-visuais-e-código",
+    "href": "ALGL/slides.html#passo-3-recursos-visuais-e-código",
+    "title": "Slides com HedgeDoc",
+    "section": "",
+    "text": "Como o motor de apresentação é o Reveal.js, você pode enriquecer o conteúdo:\n\nFórmulas matemáticas: \\(\\int_{a}^{b} x^2\\,dx\\)\nDiagramas: Mermaid e Graphviz, conforme o suporte habilitado na instância.\nAparição gradual: aplique a classe fragment ao elemento desejado.\n\nEste item aparece gradualmente. \n\n\n\n\nColoque os comentários especiais diretamente no slide, não dentro de um bloco de código. Por exemplo, para definir o fundo e a transição deste slide:\n\nEste slide usa um fundo azul escuro. Ajuste a cor do texto se necessário para garantir contraste."
+  },
+  {
+    "objectID": "ALGL/slides.html#passo-4-revisar-e-ajustar-permissões",
+    "href": "ALGL/slides.html#passo-4-revisar-e-ajustar-permissões",
+    "title": "Slides com HedgeDoc",
+    "section": "",
+    "text": "Antes de compartilhar, confira as permissões da nota no menu do HedgeDoc. Os nomes e as opções podem variar conforme a versão ou configuração da instância:\n\nFreely: pessoas com o link podem editar.\nEditable: edição permitida a usuários autenticados, conforme a configuração.\nLocked: leitura para o público; edição restrita ao proprietário ou a quem tiver permissão.\nPrivate: acesso restrito."
+  },
+  {
+    "objectID": "ALGL/slides.html#passo-5-publicar-e-compartilhar",
+    "href": "ALGL/slides.html#passo-5-publicar-e-compartilhar",
+    "title": "Slides com HedgeDoc",
+    "section": "",
+    "text": "Apresentar: abra a nota no modo de slides e compartilhe o endereço correspondente.\nExportar para PDF: no modo de apresentação, use ?print-pdf no endereço e imprima pelo navegador, se esse recurso estiver disponível na instância."
+  },
+  {
+    "objectID": "ALGL/slides.html#atalhos-úteis-na-apresentação",
+    "href": "ALGL/slides.html#atalhos-úteis-na-apresentação",
+    "title": "Slides com HedgeDoc",
+    "section": "",
+    "text": "F: tela cheia.\nEsc ou O: visão geral dos slides.\nB ou .: escurece a tela temporariamente.\nS: abre as notas do apresentador."
+  },
+  {
+    "objectID": "ALGL/slides.html#bônus-blocos-no-estilo-madrid",
+    "href": "ALGL/slides.html#bônus-blocos-no-estilo-madrid",
+    "title": "Slides com HedgeDoc",
+    "section": "",
+    "text": "Teorema\nBlocos azuis aceitam Markdown e fórmulas como \\(e^{i\\pi}+1=0\\).\n\n\n[alerta] Atenção\nBloco de alerta, em vermelho.\n\n\n[exemplo] Exemplo\nBloco de exemplo, em verde."
+  },
+  {
+    "objectID": "ALGL/aula01.html",
+    "href": "ALGL/aula01.html",
+    "title": "Espaços Vetoriais",
+    "section": "",
+    "text": "Conteúdo teórico."
+  },
+  {
+    "objectID": "ALGL/aula01.html#espaços-vetoriais",
+    "href": "ALGL/aula01.html#espaços-vetoriais",
+    "title": "Espaços Vetoriais",
+    "section": "",
+    "text": "Conteúdo teórico."
+  },
+  {
+    "objectID": "ALGL/aula01.html#aula-sobre-espaços-vetoriais",
+    "href": "ALGL/aula01.html#aula-sobre-espaços-vetoriais",
+    "title": "Espaços Vetoriais",
+    "section": "Aula sobre Espaços Vetoriais",
+    "text": "Aula sobre Espaços Vetoriais\nConteúdo do primeiro slide."
+  },
+  {
+    "objectID": "ALGL/aula01.html#subespaços-vetoriais",
+    "href": "ALGL/aula01.html#subespaços-vetoriais",
+    "title": "Espaços Vetoriais",
+    "section": "Subespaços vetoriais",
+    "text": "Subespaços vetoriais\nConteúdo do segundo slide."
+  },
+  {
+    "objectID": "ALGL/aula01.html#passo-2-estruturar-os-slides",
+    "href": "ALGL/aula01.html#passo-2-estruturar-os-slides",
+    "title": "Espaços Vetoriais",
+    "section": "Passo 2: Estruturar os Slides",
+    "text": "Passo 2: Estruturar os Slides\nO Quarto divide a apresentação em slides usando títulos e separadores.\n\nNovo slide horizontal: use --- em uma linha isolada.\nSub-slide vertical: use ---- em uma linha isolada."
+  },
+  {
+    "objectID": "ALGL/aula01.html#aplicações",
+    "href": "ALGL/aula01.html#aplicações",
+    "title": "Espaços Vetoriais",
+    "section": "Aplicações",
+    "text": "Aplicações\nExemplos de aplicação."
+  },
+  {
+    "objectID": "ALGL/aula01.html#modelos-de-questões",
+    "href": "ALGL/aula01.html#modelos-de-questões",
+    "title": "Espaços Vetoriais",
+    "section": "Modelos de questões",
+    "text": "Modelos de questões\nExercícios e questões-modelo."
+  }
+]

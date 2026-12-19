@@ -1,0 +1,36 @@
+.navbar-logo {
+  max-height: 58px;
+  width: auto;
+}
+
+.navbar-title {
+  display: inline-block;
+  max-width: 28rem;
+  white-space: normal;
+  line-height: 1.15;
+  vertical-align: middle;
+}
+
+.navbar-title {
+  display: inline-block;
+  max-width: 28rem;
+  white-space: normal;
+  line-height: 1.15;
+  vertical-align: middle;
+}
+
+.navbar-title::after {
+  content: "câmpus Guarulhos";
+  display: block;
+  font-size: 0.7em;
+  line-height: 1.2;
+}
+
+.navbar .nav-link img {
+  max-height: 48px;
+  width: auto;
+}
+
+.navbar .navbar-nav .nav-link {
+  line-height: 1.15;
+}
