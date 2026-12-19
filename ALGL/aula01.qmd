@@ -1,0 +1,53 @@
+---
+title: "Espaços Vetoriais"
+subtitle: "Álgebra Linear"
+author: "Prof. Armando Handaya"
+
+format:
+  revealjs:
+    theme: default
+    css: ../assets/css/madrid-beamer.css
+    footer: '<span class="madrid-footer-center">ahand@ifsp.edu.br</span><span class="madrid-footer-center">GRUALGL</span><span class="madrid-footer-right"></span>'
+    slide-number: true
+    controls: true
+    progress: true
+    logo: ../assets/img/LogoIFvazado.png
+    transition: slide
+    center: false
+---
+
+## Espaços vetoriais {.theory}
+
+Conteúdo teórico.
+
+
+## Aula sobre Espaços Vetoriais
+
+Conteúdo do primeiro slide.
+
+---
+
+## Subespaços vetoriais
+
+Conteúdo do segundo slide.
+
+## Passo 2: Estruturar os Slides
+
+O Quarto divide a apresentação em slides usando títulos e separadores.
+
+- **Novo slide horizontal:** use `---` em uma linha isolada.
+- **Sub-slide vertical:** use `----` em uma linha isolada.
+
+
+---
+
+## Aplicações {.applications}
+
+Exemplos de aplicação.
+
+
+---
+
+## Modelos de questões {.questions}
+
+Exercícios e questões-modelo.

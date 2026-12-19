@@ -1,0 +1,16 @@
+# Cache e arquivos temporários do Quarto
+.quarto/
+/.quarto/
+
+# RStudio / R
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+*.Rproj.user
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+_site/

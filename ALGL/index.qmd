@@ -1,0 +1,88 @@
+
+---
+title: "Engenharias de Controle e Automação e de Computação"
+author: "Prof. Armando Handaya"
+lang: pt-BR
+
+format:
+  html:
+    toc: false
+    page-layout: full
+<!--    css: ../assets/css/madrid.css -->
+    theme: cosmo
+    smooth-scroll: true
+    title-block-banner: true
+    title-block-banner-color: "#ffffff"
+    title-block-style: default
+<!--    title-block-logo: ../assets/img/LogoIFSP.png-->
+
+---
+
+::: {.container-fluid}
+
+# Álgebra Linear
+
+**Instituto Federal de Educação, Ciência e Tecnologia de São Paulo**
+
+Campus Guarulhos
+
+---
+
+## Apresentação da disciplina
+
+Este espaço reúne os materiais didáticos utilizados na disciplina de
+**Álgebra Linear**, incluindo apresentações, exemplos, exercícios e
+materiais complementares.
+
+As apresentações são desenvolvidas em Markdown, utilizando o formato
+Reveal.js do Quarto, permitindo a integração de textos, expressões
+matemáticas, gráficos e recursos computacionais.
+
+## Conteúdo programático
+
+| Unidade | Conteúdo |
+|:--|:--|
+| 01 | Matrizes e sistemas lineares |
+| 02 | Determinantes |
+| 03 | Espaços vetoriais |
+| 04 | Subespaços vetoriais |
+| 05 | Combinações lineares e independência linear |
+| 06 | Bases e dimensão |
+| 07 | Transformações lineares |
+| 08 | Autovalores e autovetores |
+| 09 | Aplicações em Movimentos 2D |
+| 10 | Diagonalização de operadores |
+
+## Apresentações
+
+| Aula | Tema | Material |
+|:--:|:--|:--:|
+| 01 | Matrizes e operações | [Acessar](aula01.html) |
+| 02 | Sistemas lineares | [Acessar](aula02.html) |
+| 03 | Determinantes | [Acessar](aula03.html) |
+| 04 | Espaços vetoriais | [Acessar](aula04.html) |
+| 05 | Subespaços vetoriais | [Acessar](aula05.html) |
+| 06 | Bases e dimensão | [Acessar](aula06.html) |
+| 07 | Transformações lineares | [Acessar](aula07.html) |
+| 08 | Autovalores e autovetores | [Acessar](aula08.html) |
+| 09 | Aplicações em Movimentos 2D | [Acessar](aula09.html) |
+| 10 | Diagonalização de Operadores | [Acessar](aula10.html) |
+
+## Materiais complementares
+
+- Listas de exercícios;
+- Exemplos resolvidos;
+- Atividades computacionais;
+- Referências bibliográficas.
+
+---
+
+::: {style="text-align: center; margin-top: 2rem;"}
+
+**Prof. Armando Handaya**
+
+Prof.Titular EBTT – IFSP Guarulhos
+
+:::
+
+:::

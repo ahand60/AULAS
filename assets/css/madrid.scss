@@ -1,0 +1,36 @@
+
+/*-- scss:defaults --*/
+
+$blue: #164477;
+$white: #ffffff;
+$body-color: #333333;
+
+/*-- scss:rules --*/
+
+.reveal {
+  color: $body-color;
+  font-family: Arial, sans-serif;
+}
+
+.reveal h1,
+.reveal h2,
+.reveal h3 {
+  color: $blue;
+  font-weight: bold;
+}
+
+.reveal .slides {
+  text-align: left;
+}
+
+.reveal .slide-number {
+  color: $blue;
+}
+
+.reveal .progress {
+  background-color: $blue;
+}
+
+.reveal .footer {
+  color: $blue;
+}
