@@ -1,4 +1,3 @@
-
 ---
 title: "Engenharias de Controle e Automação e de Computação"
 author: "Prof. Armando Handaya"
@@ -8,13 +7,13 @@ format:
   html:
     toc: false
     page-layout: full
-<!--    css: ../assets/css/madrid.css -->
+#    css: ../assets/css/madrid.css
     theme: cosmo
     smooth-scroll: true
     title-block-banner: true
     title-block-banner-color: "#ffffff"
     title-block-style: default
-<!--    title-block-logo: ../assets/img/LogoIFSP.png-->
+#    title-block-logo: ../assets/img/LogoIFSP.png
 
 ---
 

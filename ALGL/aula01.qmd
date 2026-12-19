@@ -7,7 +7,7 @@ format:
   revealjs:
     theme: default
     css: ../assets/css/madrid-beamer.css
-    footer: '<span class="madrid-footer-center">ahand@ifsp.edu.br</span><span class="madrid-footer-center">GRUALGL</span><span class="madrid-footer-right"></span>'
+    footer: '<span class="madrid-footer-left">ahand@ifsp.edu.br</span><span class="madrid-footer-center">GRUALGL</span><span class="madrid-footer-right"></span>'
     slide-number: true
     controls: true
     progress: true
