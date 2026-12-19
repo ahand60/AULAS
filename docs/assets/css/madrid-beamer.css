@@ -1,0 +1,498 @@
+/* Tema Reveal.js inspirado no Madrid do Beamer.
+   Fundo claro, faixas azuis, tipografia do Dracula (sem a paleta escura).
+   Carregue como css: assets/css/madrid-beamer.css no YAML da apresentação.
+*/
+
+:root {
+  --r-background-color: #ffffff;
+  --r-main-font: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+  --r-main-font-size: 34px;
+  --r-main-color: #202431;
+  --r-heading-font: "League Gothic", Impact, "Arial Narrow", sans-serif;
+  --r-heading-color: #173b73;
+  --r-heading-font-weight: 600;
+  --r-heading-text-transform: none;
+  --r-heading-line-height: 1.12;
+  --r-link-color: #2458a6;
+  --r-link-color-hover: #7048b8;
+  --r-selection-background-color: #d7e5fb;
+}
+
+.reveal-viewport,
+.reveal-viewport.has-vertical-slides {
+  background: #fff !important;
+}
+
+.reveal {
+  color: #202431;
+  font-family: var(--r-main-font);
+  font-size: var(--r-main-font-size);
+  line-height: 1.35;
+}
+
+.reveal .slides section,
+.reveal .slides section > section {
+  box-sizing: border-box;
+  color: #202431;
+  text-align: left;
+  line-height: 1.35;
+}
+
+.reveal h1,
+.reveal h2,
+.reveal h3,
+.reveal h4,
+.reveal h5,
+.reveal h6 {
+  color: #173b73;
+  font-family: var(--r-heading-font);
+  font-weight: 600;
+  letter-spacing: 0;
+  line-height: 1.12;
+  text-transform: none;
+  text-shadow: none;
+  word-break: normal;
+}
+
+.reveal p,
+.reveal ul,
+.reveal ol,
+.reveal table,
+.reveal pre,
+.reveal blockquote {
+  margin-top: .55em;
+  margin-bottom: .55em;
+}
+
+.reveal p,
+.reveal li,
+.reveal table {
+  color: #202431;
+}
+
+.reveal a {
+  color: #2458a6;
+  text-decoration-thickness: .06em;
+  text-underline-offset: .12em;
+}
+.reveal a:hover { color: #7048b8; }
+.reveal strong, .reveal b { color: #173b73; }
+
+
+/* ==========================================================================
+   FAIXA DE TÍTULO DOS SLIDES DE CONTEÚDO (## Título)
+   A faixa é desenhada por um pseudo-elemento que se estende muito além do
+   slide (cima, esquerda e direita), então sempre encosta nas bordas da tela.
+   As cores vêm das variáveis --c1/--c2/--c3/--band-border (ver variantes).
+   ========================================================================== */
+.reveal .slides section:not(.title-slide) > h2:first-child {
+  --c1: #173b73;
+  --c2: #2458a6;
+  --c3: #3976bd;
+  --band-border: #8be9fd;
+
+  position: relative;
+  z-index: 0;
+  display: flex;
+  align-items: center;
+  box-sizing: border-box;
+  width: 100%;
+  height: auto !important;
+  min-height: 1.98em !important; /* 60% de 3.3em */
+  margin: -.85em 0 2.12em !important; /* conteúdo continua na mesma posição */
+  padding: .2em 1.2em !important;
+  line-height: 1.12 !important;
+  color: #fff;
+  background: none;
+  font-size: 1.42em;
+  text-align: left;
+}
+
+.reveal .slides section:not(.title-slide) > h2:first-child::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  top: -300vh;
+  bottom: 0;
+  left: -300vw;
+  right: -300vw;
+  background: linear-gradient(90deg,
+    var(--c1) 0,
+    var(--c1) 300vw,
+    var(--c2) calc(72% - 132vw),
+    var(--c3) calc(100% - 300vw),
+    var(--c3) 100%);
+  border-bottom: .12em solid var(--band-border);
+  box-shadow: 0 .08em .22em rgba(18, 42, 80, .2);
+}
+
+/* Subtítulos e cabeçalhos dentro do conteúdo. */
+.reveal .slides section h3 { color: #2458a6; font-size: 1.12em; }
+.reveal .slides section h4 { color: #173b73; font-size: 1em; }
+
+
+/* ==========================================================================
+   CAPA
+   Título centralizado na vertical e na horizontal, fonte maior e faixa
+   mais espessa, que se estende até as bordas laterais da tela.
+   ========================================================================== */
+.reveal .slides section.title-slide,
+.reveal .slides section#title-slide,
+.reveal .slides section.title {
+  background: #fff;
+  text-align: center;
+}
+
+/* Centralização vertical (só no slide ativo, para não interferir nas transições). */
+.reveal .slides section.title-slide.present,
+.reveal .slides section#title-slide.present,
+.reveal .slides section.title.present {
+  display: flex !important;
+  flex-direction: column;
+  justify-content: center;
+  align-items: stretch;
+  height: 100% !important;
+}
+
+.reveal .slides section.title-slide h1,
+.reveal .slides section#title-slide h1,
+.reveal .slides section.title h1 {
+  --c1: #173b73;
+  --c2: #1e4a8e;
+  --c3: #2458a6;
+  --band-border: #8be9fd;
+
+  position: relative;
+  z-index: 0;
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  margin: 0 0 .45em;
+  padding: .6em .75em;
+  color: #fff;
+  background: none;
+  font-size: 2.9em;
+  text-align: center;
+}
+
+.reveal .slides section.title-slide h1::before,
+.reveal .slides section#title-slide h1::before,
+.reveal .slides section.title h1::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  top: 0;
+  bottom: 0;
+  left: -300vw;
+  right: -300vw;
+  background: linear-gradient(90deg,
+    var(--c1) 0,
+    var(--c1) 300vw,
+    var(--c2) calc(50% - 0vw),
+    var(--c3) calc(100% - 300vw),
+    var(--c3) 100%);
+  border-bottom: .06em solid var(--band-border);
+}
+
+.reveal .slides section.title-slide .subtitle,
+.reveal .slides section#title-slide .subtitle,
+.reveal .slides section.title .subtitle {
+  color: #2458a6;
+  font-family: var(--r-main-font);
+  font-size: 1.12em;
+  font-weight: 500;
+}
+.reveal .slides section.title-slide .author,
+.reveal .slides section#title-slide .author,
+.reveal .slides section.title .author,
+.reveal .slides section.title-slide .date,
+.reveal .slides section#title-slide .date,
+.reveal .slides section.title .date {
+  color: #535b6c;
+  font-size: .72em;
+}
+
+
+/* Listas de aparência próxima às listas do Beamer/Madrid. */
+.reveal ul { list-style: none; }
+.reveal ul > li { position: relative; margin: .36em 0; }
+.reveal ul > li::before {
+  content: "";
+  position: absolute;
+  left: -1.05em;
+  top: .39em;
+  width: 0;
+  height: 0;
+  border-top: .28em solid transparent;
+  border-bottom: .28em solid transparent;
+  border-left: .45em solid #2458a6;
+}
+.reveal ul ul > li::before {
+  top: .44em;
+  border-top-width: .19em;
+  border-bottom-width: .19em;
+  border-left-width: .32em;
+  border-left-color: #6c63a8;
+}
+.reveal ol { margin-left: 1.25em; }
+.reveal ol > li { padding-left: .15em; margin: .36em 0; }
+.reveal li::marker { color: #2458a6; font-weight: 700; }
+
+/* Caixas de citação, tabelas e código. */
+.reveal blockquote {
+  width: auto;
+  padding: .45em .75em;
+  color: #202431;
+  background: #edf3fb;
+  border-left: .16em solid #3976bd;
+  border-radius: .12em;
+  box-shadow: none;
+  font-style: normal;
+}
+.reveal blockquote p:first-child,
+.reveal blockquote p:last-child { margin: .15em 0; }
+.reveal table { border-collapse: collapse; font-size: .82em; }
+.reveal table th {
+  color: #fff;
+  background: #2458a6;
+  font-weight: 700;
+}
+.reveal table th, .reveal table td {
+  padding: .28em .55em;
+  border-bottom: 1px solid #c5d4e8;
+}
+.reveal table tbody tr:nth-child(even) { background: #f1f5fb; }
+.reveal pre {
+  width: 94%;
+  box-shadow: 0 .12em .45em rgba(20, 35, 60, .16);
+}
+.reveal code {
+  color: #29334a;
+  font-family: "Fira Code", Consolas, "Liberation Mono", monospace;
+}
+.reveal :not(pre) > code {
+  padding: .08em .28em;
+  background: #edf1f7;
+  border-radius: .16em;
+}
+
+/* Controles e progresso nas cores do tema. */
+.reveal .controls { color: #2458a6; }
+.reveal .progress { color: #3976bd; height: 4px; }
+.reveal .slide-number {
+  color: #2458a6;
+  background: rgba(255,255,255,.88);
+  font-family: var(--r-main-font);
+  font-size: .42em;
+}
+.reveal .speaker-notes { color: #202431; }
+
+@media (max-width: 700px) {
+  :root { --r-main-font-size: 28px; }
+  .reveal .slides section:not(.title-slide) > h2:first-child {
+    min-height: 1.68em !important;   /* 60% de 2.8em */
+    margin-top: -.55em !important;
+    margin-bottom: 1.92em !important; /* mantém o conteúdo na mesma posição */
+    padding-left: .65em;
+    padding-right: .65em;
+  }
+  .reveal .slides section.title-slide h1,
+  .reveal .slides section#title-slide h1,
+  .reveal .slides section.title h1 {
+    padding-left: .65em;
+    padding-right: .65em;
+  }
+}
+
+
+/* ==========================================================================
+   VARIANTES DE COR POR TIPO DE SECÇÃO
+   Marque no título com {.theory}, {.applications} ou {.questions};
+   também funciona com a classe na própria section.
+   ========================================================================== */
+
+/* Teoria: azul escuro */
+.reveal .slides section.theory > h2:first-child,
+.reveal .slides section > h2.theory:first-child {
+  --c1: #132e59;
+  --c2: #173b73;
+  --c3: #2458a6;
+  --band-border: #8be9fd;
+}
+
+/* Aplicações: marrom */
+.reveal .slides section.applications > h2:first-child,
+.reveal .slides section > h2.applications:first-child {
+  --c1: #4a2c14;
+  --c2: #7a4a21;
+  --c3: #a8703a;
+  --band-border: #d9b98f;
+}
+
+/* Questões: verde */
+.reveal .slides section.questions > h2:first-child,
+.reveal .slides section > h2.questions:first-child {
+  --c1: #0f4d2a;
+  --c2: #1b7a43;
+  --c3: #38a169;
+  --band-border: #a8e6c1;
+}
+
+/* Acentos internos acompanham a categoria do slide. */
+.reveal .slides section.applications h3,
+.reveal .slides section > h2.applications:first-child ~ h3 { color: #7a4a21 !important; }
+.reveal .slides section.questions h3,
+.reveal .slides section > h2.questions:first-child ~ h3 { color: #1b7a43 !important; }
+.reveal .slides section.applications ul > li::before { border-left-color: #7a4a21; }
+.reveal .slides section.questions ul > li::before { border-left-color: #1b7a43; }
+
+
+/* ==========================================================================
+   RODAPÉ (estilo Madrid/infolines do Beamer)
+   O conteúdo é definido pela opção `footer:` no YAML do .qmd.
+   As 3 tonalidades (esquerda: escura, centro: normal, direita: clara) vêm das
+   variáveis --f1/--f2/--f3 e mudam conforme a categoria do slide ativo.
+   ========================================================================== */
+.reveal .footer,
+.reveal .slides section .footer {
+  --f1: #0c2149;
+  --f2: #2458a6;
+  --f3: #4f8fd6;
+  --fb: rgba(139, 233, 253, .8);
+}
+.reveal .footer,
+.reveal .slides section .footer {
+  position: fixed !important;
+  z-index: 30 !important;
+  right: 0 !important;
+  bottom: 0 !important;
+  left: 0 !important;
+  display: block !important;
+  box-sizing: border-box !important;
+  width: 100% !important;
+  height: 20px !important;
+  min-height: 20px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  overflow: hidden !important;
+  color: #fff !important;
+  background: linear-gradient(to right,
+    var(--f1) 0%, var(--f1) 28%,
+    var(--f2) 28%, var(--f2) 73%,
+    var(--f3) 73%, var(--f3) 100%) !important;
+  border-top: 1px solid var(--fb) !important;
+  box-shadow: 0 -1px 5px rgba(18, 42, 80, .12) !important;
+  font-family: var(--r-main-font) !important;
+  font-size: 11px !important;
+  font-weight: 500 !important;
+  line-height: 1 !important;
+  text-align: center !important;
+}
+.reveal .footer a,
+.reveal .slides section .footer a { color: #fff !important; }
+
+/* Rodapé Madrid: três campos; o central é mais largo. */
+.reveal .footer > p,
+.reveal .slides section .footer > p {
+  display: grid !important;
+  grid-template-columns: 28% 45% 27% !important;
+  align-items: center !important;
+  width: 100% !important;
+  height: 19px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  color: #fff !important;
+}
+.reveal .footer .madrid-footer-left,
+.reveal .footer .madrid-footer-center,
+.reveal .footer .madrid-footer-right {
+  display: block !important;
+  box-sizing: border-box !important;
+  height: 19px !important;
+  padding: 0 8px !important;
+  align-content: center !important;
+  color: #fff !important;
+  white-space: nowrap !important;
+  font-size: 10px !important;
+}
+.reveal .footer .madrid-footer-left { background: var(--f1) !important; text-align: left !important; }
+.reveal .footer .madrid-footer-center {
+  background: var(--f2) !important;
+  font-weight: 700 !important;
+  text-align: center !important;
+}
+.reveal .footer .madrid-footer-right {
+  background: var(--f3) !important;
+  padding-right: 56px !important;
+  text-align: right !important;
+}
+
+/* Rodapé por categoria do slide ativo.
+   Funciona com a classe na section ({.applications} no título) ou no h2. */
+.reveal:has(.slides section.present.theory) .footer,
+.reveal:has(.slides section.present > h2.theory) .footer,
+.reveal .slides section.theory .footer {
+  --f1: #0a1b3a; --f2: #1c4a96; --f3: #4a82c8;
+  --fb: rgba(139, 233, 253, .8);
+}
+.reveal:has(.slides section.present.applications) .footer,
+.reveal:has(.slides section.present > h2.applications) .footer,
+.reveal .slides section.applications .footer {
+  --f1: #331c0b; --f2: #7a4a21; --f3: #b07a45;
+  --fb: rgba(217, 185, 143, .9);
+}
+.reveal:has(.slides section.present.questions) .footer,
+.reveal:has(.slides section.present > h2.questions) .footer,
+.reveal .slides section.questions .footer {
+  --f1: #08301a; --f2: #1b7a43; --f3: #3aa86b;
+  --fb: rgba(168, 230, 193, .9);
+}
+
+/* Número do slide e logotipo (círculo branco sobre a faixa direita). */
+.reveal .slide-number {
+  position: fixed !important;
+  z-index: 61 !important;
+  right: 53px !important;
+  bottom: 4px !important;
+  color: #fff !important;
+  background: transparent !important;
+  font-family: var(--r-main-font) !important;
+  font-size: 9px !important;
+  line-height: 1 !important;
+}
+.reveal .slide-logo {
+  position: fixed !important;
+  z-index: 60 !important;
+  right: 8px !important;
+  bottom: 0 !important;
+  box-sizing: border-box !important;
+  width: 38px !important;
+  height: 38px !important;
+  max-width: 38px !important;
+  max-height: 38px !important;
+  padding: 5px !important;
+  object-fit: contain !important;
+  background: #fff !important;
+  border: 2px solid #173b73 !important;
+  border-radius: 50% !important;
+  box-shadow: 0 1px 5px rgba(0, 0, 0, .25) !important;
+}
+.reveal .controls {
+  z-index: 52 !important;
+  bottom: 24px !important;
+}
+.reveal .progress { bottom: 20px !important; }
+
+@media (max-width: 700px) {
+  .reveal .footer,
+  .reveal .slides section .footer { height: 20px !important; min-height: 20px !important; }
+  .reveal .footer > p,
+  .reveal .slides section .footer > p { height: 19px !important; grid-template-columns: 31% 42% 27% !important; }
+  .reveal .footer .madrid-footer-left,
+  .reveal .footer .madrid-footer-center,
+  .reveal .footer .madrid-footer-right { height: 19px !important; padding-left: 4px !important; padding-right: 4px !important; font-size: 9px !important; }
+  .reveal .footer .madrid-footer-right { padding-right: 56px !important; }
+  .reveal .slide-number { right: 48px !important; bottom: 4px !important; font-size: 9px !important; }
+  .reveal .controls { bottom: 24px !important; }
+  .reveal .progress { bottom: 20px !important; }
+}
