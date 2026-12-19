@@ -1,6 +1,9 @@
 project:
   type: website
   output-dir: docs
+  render:
+    - index.qmd
+    - ALGL/*.qmd
 
 website:
   title: "Licenciatura em Matemática"
@@ -13,14 +16,3 @@ website:
     title: "IFSP"
     pinned: true
     logo-href: "https://gru.ifsp.edu.br"
-    
-format:
-  html:
-    theme: cosmo
-    toc: false
-    lang: pt-BR
-    css: styles.css
-
-  revealjs:
-    theme: default
-    css: assets/css/madrid.css

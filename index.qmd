@@ -5,6 +5,7 @@ lang: pt-BR
 
 format:
   html:
+    css: styles.css
     toc: false
     page-layout: full
 #    css: ../assets/css/madrid.css
