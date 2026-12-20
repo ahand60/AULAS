@@ -1,0 +1,45 @@
+# Salve este arquivo no repositório em:  .github/workflows/publish.yml
+name: Publicar Quarto no GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:        # permite rodar manualmente pela aba Actions
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Baixar o repositório
+        uses: actions/checkout@v4
+
+      - name: Instalar o Quarto
+        uses: quarto-dev/quarto-actions/setup@v2
+
+      - name: Renderizar o projeto
+        run: quarto render
+
+      - name: Enviar o site gerado
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs        # pasta definida em output-dir no _quarto.yml
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Publicar no GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
