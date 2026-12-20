@@ -1,6 +1,6 @@
 ---
-title: "Espaços Vetoriais"
-subtitle: "Álgebra Linear"
+title: "Sistema Linear e Matrizes"
+subtitle: "Revisão Geral"
 author: "Prof. Armando Handaya"
 
 format:
@@ -16,15 +16,42 @@ format:
     center: false
 ---
 
-## Espaços vetoriais {.theory}
+## Sistema Linear {.theory}
 
-Conteúdo teórico.
+Um sistema linear é um conjunto de equações lineares que possuem as mesmas incógnitas.
 
+Forma geral:
 
-## Aula sobre Espaços Vetoriais
+$$
+\left\{
+\begin{aligned}
+a_{11}x_1+a_{12}x_2+\cdots+a_{1n}x_n &= b_1\\
+a_{21}x_1+a_{22}x_2+\cdots+a_{2n}x_n &= b_2\\
+&\;\vdots\\
+a_{m1}x_1+a_{m2}x_2+\cdots+a_{mn}x_n &= b_m
+\end{aligned}
+\right.
+$$
 
-Conteúdo do primeiro slide.
+onde
 
+$$
+a_{ij},\,b_i\in\mathbb{R}.
+$$
+
+## Classificação de Sistemas Lineares
+
+Quanto ao número de soluções, um sistema linear pode ser classificado como:
+
+::: {.incremental}
+- Sistema Possível e Determinado (SPD);
+- Sistema Possível e Indeterminado (SPI);
+- Sistema Impossível (SI).
+:::
+
+. . .
+
+A classificação depende da quantidade de soluções do sistema.
 ---
 
 ## Subespaços vetoriais
