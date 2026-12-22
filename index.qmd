@@ -57,8 +57,8 @@ matemáticas, gráficos e recursos computacionais.
 
 | Aula | Tema | Material |
 |:--:|:--|:--:|
-| 01 | Matrizes e operações | [Acessar](ALGL/aula01.html) |
-| 02 | Sistemas lineares | [Acessar](aula02.html) |
+| 01 | Matrizes e operações | [Acessar](ALGL/Matrizes.html) |
+| 02 | Sistemas lineares | [Acessar](ALGL/SisLin.html) |
 | 03 | Determinantes | [Acessar](aula03.html) |
 | 04 | Espaços vetoriais | [Acessar](aula04.html) |
 | 05 | Subespaços vetoriais | [Acessar](aula05.html) |
