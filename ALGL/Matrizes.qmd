@@ -67,7 +67,15 @@ onde $a_{ij} \in \mathbb{R}$. A ordem de uma matriz é $m\times n$, onde $m$ é 
 
 ## Operações Matriciais
 
-Conteúdo do segundo slide.
+As principais operações envolvendo matrizes são:
+::: {.incremental}
+- Transposta (linhas viram colunas e vice-versa)
+- Soma (as matrizes devem ter a mesma ordem)
+- Subtração (as matrizes devem ter a mesma ordem)
+- Multiplicação por escalar
+- Multiplicação
+
+:::
 
 ## Passo 2: Estruturar os Slides
 
