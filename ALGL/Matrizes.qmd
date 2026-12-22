@@ -1,0 +1,80 @@
+---
+title: "Sistema Linear e Matrizes"
+subtitle: "Revisão Geral"
+author: "Prof. Armando Handaya"
+
+format:
+  revealjs:
+    theme: default
+    css: ../assets/css/madrid-beamer.css
+    footer: '<span class="madrid-footer-left">ahand@ifsp.edu.br</span><span class="madrid-footer-center">GRUALGL</span><span class="madrid-footer-right"></span>'
+    slide-number: true
+    controls: true
+    progress: true
+    logo: ../assets/img/LogoIFvazado.png
+    transition: slide
+    center: false
+---
+
+## Sistema Linear {.theory}
+
+Um sistema linear é um conjunto de equações lineares que possuem as mesmas incógnitas.
+
+Forma geral:
+
+$$
+\left\{
+\begin{aligned}
+a_{11}x_1+a_{12}x_2+\cdots+a_{1n}x_n &= b_1\\
+a_{21}x_1+a_{22}x_2+\cdots+a_{2n}x_n &= b_2\\
+&\;\vdots\\
+a_{m1}x_1+a_{m2}x_2+\cdots+a_{mn}x_n &= b_m
+\end{aligned}
+\right.
+$$
+
+onde
+
+$$
+a_{ij},\,b_i\in\mathbb{R}.
+$$
+
+## Classificação de Sistemas Lineares
+
+Quanto ao número de soluções, um sistema linear pode ser classificado como:
+
+::: {.incremental}
+- Sistema Possível e Determinado (SPD);
+- Sistema Possível e Indeterminado (SPI);
+- Sistema Impossível (SI).
+:::
+
+. . .
+
+A classificação depende da quantidade de soluções do sistema.
+---
+
+## Subespaços vetoriais
+
+Conteúdo do segundo slide.
+
+## Passo 2: Estruturar os Slides
+
+O Quarto divide a apresentação em slides usando títulos e separadores.
+
+- **Novo slide horizontal:** use `---` em uma linha isolada.
+- **Sub-slide vertical:** use `----` em uma linha isolada.
+
+
+---
+
+## Aplicações {.applications}
+
+Exemplos de aplicação.
+
+
+---
+
+## Modelos de questões {.questions}
+
+Exercícios e questões-modelo.
