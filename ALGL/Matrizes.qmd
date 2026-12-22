@@ -64,14 +64,16 @@ onde $a_{ij} \in \mathbb{R}$. A ordem de uma matriz é $m\times n$, onde $m$ é 
 
 ---
 
-![Tipos de matrizes](../img/Tipos.png)
+![Tipos de matrizes](../assets/img/Tipos.png)
 
 ---
 
 ## Operações Matriciais
 
 As principais operações envolvendo matrizes são:
+
 ::: {.incremental}
+
 - Transposta (linhas viram colunas e vice-versa)
 - Soma (as matrizes devem ter a mesma ordem)
 - Subtração (as matrizes devem ter a mesma ordem)
