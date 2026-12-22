@@ -510,3 +510,9 @@
   .reveal .controls { bottom: 24px !important; }
   .reveal .progress { bottom: 20px !important; }
 }
+
+.reveal .rolagem {
+  max-height: 65vh;
+  overflow-y: auto;
+  padding-right: 1em;
+}
