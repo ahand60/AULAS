@@ -1,5 +1,5 @@
 ---
-title: "Sistema Linear e Matrizes"
+title: "Matrizes e Operações matriciais"
 subtitle: "Revisão Geral"
 author: "Prof. Armando Handaya"
 
@@ -16,45 +16,57 @@ format:
     center: false
 ---
 
-## Sistema Linear {.theory}
+## Matrizes {.theory}
 
-Um sistema linear é um conjunto de equações lineares que possuem as mesmas incógnitas.
+Uma matriz é um arranjo retangular de números organizado em linhas e colunas.
 
 Forma geral:
 
 $$
-\left\{
-\begin{aligned}
-a_{11}x_1+a_{12}x_2+\cdots+a_{1n}x_n &= b_1\\
-a_{21}x_1+a_{22}x_2+\cdots+a_{2n}x_n &= b_2\\
-&\;\vdots\\
-a_{m1}x_1+a_{m2}x_2+\cdots+a_{mn}x_n &= b_m
-\end{aligned}
-\right.
+\begin{bmatrix}
+a_{11} & a_{12} & \cdots & a_{1n} \\
+a_{21} & a_{22} & \cdots & a_{2n} \\
+\vdots &  &  & \vdots \\
+a_{m1} & a_{m2} & \cdots & a_{mn}
+\end{bmatrix}
 $$
 
-onde
+onde $a_{ij} \in \mathbb{R}$.
 
-$$
-a_{ij},\,b_i\in\mathbb{R}.
-$$
+A ordem de uma matriz é $m\times n$, onde $m$ é o número de lnhas e $n$ o de colunas.
 
-## Classificação de Sistemas Lineares
+## Tipologia de Matrizes
 
-Quanto ao número de soluções, um sistema linear pode ser classificado como:
+Listamos variados tipos de matrizes
 
 ::: {.incremental}
-- Sistema Possível e Determinado (SPD);
-- Sistema Possível e Indeterminado (SPI);
-- Sistema Impossível (SI).
+- Matriz Linha, quando $m=1$
+- Matriz Coluna, quando $n=1$
+- Matriz Quadrada, quando $m=n$
+- Matriz Retangular, quando $m\neq n$
+- Matriz Diagonal, quando $m=n$ e $a_{ij}=0$ se $i\neq j$
+- Matriz Identidade, quando é diagonal e $a_{ii}=1$
+- Matriz Nula, quando $a_{ij}= 0$
+- Matriz Triangular Superior, quando $a_{ij}=0$ se $i>j$
+- Matriz Triangular Inferior, quando $a_{ij}=0$ se $i<j$
 :::
 
-. . .
+## Comparativa
 
-A classificação depende da quantidade de soluções do sistema.
----
+| Tipo | Característica |
+|---|---|
+| Linha | Uma única linha |
+| Coluna | Uma única coluna |
+| Quadrada | Mesmo número de linhas e colunas |
+| Retangular | Não é quadrada |
+| Diagonal | Fora da diagonal principal, os elementos são iguais a zero |
+| Identidade | Diagonal principal igual a 1 |
+| Nula | Todos os elementos iguais a zero |
+| Triangular Superior | Zeros abaixo da diagonal |
+| Triangular Inferior | Zeros acima da diagonal |
 
-## Subespaços vetoriais
+
+## Operações Matriciais
 
 Conteúdo do segundo slide.
 
