@@ -64,7 +64,7 @@ onde $a_{ij} \in \mathbb{R}$. A ordem de uma matriz é $m\times n$, onde $m$ é 
 
 ---
 
-![Tipos de matrizes](../assets/img/Tipos.png)
+![](../assets/img/Tipos.png){.full-slide}
 
 ---
 
