@@ -1,7 +1,7 @@
 ---
 title: "Matrizes e Operações matriciais"
 subtitle: "Revisão Geral"
-author: "Prof. Armando Handaya"
+author: "Prof.Dr. Armando Handaya"
 
 format:
   revealjs:
@@ -20,8 +20,6 @@ format:
 
 Uma matriz é um arranjo retangular de números organizado em linhas e colunas.
 
-Forma geral:
-
 $$
 \begin{bmatrix}
 a_{11} & a_{12} & \cdots & a_{1n} \\
@@ -31,14 +29,11 @@ a_{m1} & a_{m2} & \cdots & a_{mn}
 \end{bmatrix}
 $$
 
-onde $a_{ij} \in \mathbb{R}$.
-
-A ordem de uma matriz é $m\times n$, onde $m$ é o número de lnhas e $n$ o de colunas.
+onde $a_{ij} \in \mathbb{R}$. A ordem de uma matriz é $m\times n$, onde $m$ é o número de linhas e $n$ o de colunas.
 
 ## Tipologia de Matrizes
 
-Listamos variados tipos de matrizes
-
+::::: {.rolagem}
 ::: {.incremental}
 - Matriz Linha, quando $m=1$
 - Matriz Coluna, quando $n=1$
@@ -50,9 +45,10 @@ Listamos variados tipos de matrizes
 - Matriz Triangular Superior, quando $a_{ij}=0$ se $i>j$
 - Matriz Triangular Inferior, quando $a_{ij}=0$ se $i<j$
 :::
+:::::
 
 ## Comparativa
-
+::::: {.rolagem}
 | Tipo | Característica |
 |---|---|
 | Linha | Uma única linha |
@@ -64,7 +60,10 @@ Listamos variados tipos de matrizes
 | Nula | Todos os elementos iguais a zero |
 | Triangular Superior | Zeros abaixo da diagonal |
 | Triangular Inferior | Zeros acima da diagonal |
+:::::
 
+---
+![Tipos de matrizes](..\img\Tipos.png)
 
 ## Operações Matriciais
 
