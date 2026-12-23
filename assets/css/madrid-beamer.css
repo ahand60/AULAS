@@ -517,8 +517,8 @@
   display: block !important;
   box-sizing: border-box !important;
   width: 100% !important;
-  height: 72vh !important;
-  max-height: 72vh !important;
+  height: 90vh !important;
+  max-height: 90vh !important;
   min-height: 0 !important;
   overflow-y: auto !important;
   overflow-x: hidden !important;
