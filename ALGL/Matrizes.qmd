@@ -101,6 +101,13 @@ As principais operações envolvendo matrizes são:
 
 ---
 
+![](../assets/img/somsub.png){.full-slide}
+
+---
+
+![](../assets/img/multesc.png){.full-slide}
+
+---
 
 ## Passo 2: Estruturar os Slides
 
