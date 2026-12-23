@@ -511,11 +511,33 @@
   .reveal .progress { bottom: 20px !important; }
 }
 
+
+
 .reveal .rolagem {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 100%;
   max-height: 65vh;
   overflow-y: auto;
-  padding-right: 1em;
+  overflow-x: hidden;
+  padding: 0 1em 0 .45em;
 }
+
+/* Recuo para que os marcadores da lista não sejam cortados */
+.reveal .rolagem ol {
+  box-sizing: border-box;
+  width: 100%;
+  margin: .55em 0;
+  padding-left: 2.6em;
+  list-style-position: outside;
+}
+
+.reveal .rolagem ol > li {
+  padding-left: .15em;
+  margin: .36em 0;
+}
+
 
 
 .reveal .slides section img.full-slide {

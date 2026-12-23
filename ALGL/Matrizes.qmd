@@ -33,13 +33,6 @@ $$
 
 onde $a_{ij} \in \mathbb{R}$. A ordem de uma matriz é $m\times n$, onde $m$ é o número de linhas e $n$ o de colunas.
 
-## Índice de Matriz
-
-
-![](../assets/img/matriz.png){.full-slide}
-
-
-
 ## Tipologia de Matrizes
 
 ::: {.incremental}
@@ -129,7 +122,6 @@ As principais operações envolvendo matrizes são:
   - $A+(-A)=0$, em que $-A$ é a matriz oposta de $A$.
 
 <br>
-<br>
 
 - **Multiplicação por escalar** — para um escalar $k$:
   - $k(A+B)=kA+kB$.
@@ -138,6 +130,8 @@ As principais operações envolvendo matrizes são:
   - $1A=A$ e $0A=0$.
 
 ## Propriedades Operacionais
+
+<br>
 
 - **Multiplicação de matrizes** — supondo que as dimensões permitam os produtos:
   - $A(BC)=(AB)C$ (associatividade).
@@ -156,7 +150,6 @@ As principais operações envolvendo matrizes são:
   - $(AB)^T=B^TA^T$ (a ordem dos fatores se inverte).
 
 <br>
-<br>
 
 - **Matriz inversa** — se $A$ for quadrada e inversível:
   - $AA^{-1}=A^{-1}A=I$.
@@ -167,11 +160,9 @@ As principais operações envolvendo matrizes são:
 
 ## Aplicações {.applications}
 
----
-
 ![](../assets/img/aplic.png){.full-slide}
 
----
+## Aplicações {.applications}
 
 ::::: {.rolagem}
 
