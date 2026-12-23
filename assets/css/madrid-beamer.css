@@ -546,3 +546,7 @@
 .reveal .propriedade mjx-container[display="true"] {
   margin: 0.05em 0 !important;
 }
+
+.reveal .slides section:not(.title-slide) > h2:first-child {
+  margin-bottom: 0.6em !important;
+}

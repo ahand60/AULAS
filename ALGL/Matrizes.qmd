@@ -41,15 +41,15 @@ onde $a_{ij} \in \mathbb{R}$. A ordem de uma matriz é $m\times n$, onde $m$ é 
 - **Coluna** — Uma única coluna: $n=1$.
 - **Quadrada** — Mesmo número de linhas e colunas: $m=n$.
 - **Retangular** — Número de linhas diferente do de colunas: $m \neq n$.
-- **Diagonal** — Elementos fora da diagonal principal iguais a zero: $a_{i\neq j}=0 \land m=n$
+- **Diagonal** — Elementos fora da diagonal principal iguais a zero: $a_{i\neq j}=0 \land m=n$.
 - **Identidade** — Diagonal principal igual a 1 e elementos fora dela iguais a zero: 
   $$\begin{cases}
   a_{i=j} =1\\
   a_{i\neq j} =0
-  \end{cases} \land \ m=n$$
-- **Nula** — Todos os elementos iguais a zero.
-- **Triangular superior** — Zeros abaixo da diagonal principal: $a_{i>j}=0 \land m=n$
-- **Triangular inferior** — Zeros acima da diagonal principal: $a_{i<j}=0 \land m=n$
+  \end{cases} \land \ m=n.$$
+- **Nula** — Todos os elementos iguais a zero: $a_{ij}=0$.
+- **Triangular superior** — Zeros abaixo da diagonal principal: $a_{i>j}=0 \land m=n$.
+- **Triangular inferior** — Zeros acima da diagonal principal: $a_{i<j}=0 \land m=n$.
 
 :::
 
