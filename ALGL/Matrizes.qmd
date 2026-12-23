@@ -164,12 +164,17 @@ As principais operações envolvendo matrizes são:
 
 ## {.applications}
 
-![Resposável-Autoridade-Consultor-Informar](../assets/img/raci.png){.full-slide}
+![](../assets/img/raci.png){.full-slide}
 
 
 ## Aplicações {.applications}
 
 ![](../assets/img/Eng1.png){.full-slide}
+
+
+## {.applications}
+
+![](../assets/img/Eng6.png){.full-slide}
 
 
 ## Aplicações {.applications}
