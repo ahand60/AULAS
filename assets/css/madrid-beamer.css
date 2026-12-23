@@ -535,8 +535,8 @@
   display: block;
   width: auto;
   height: auto;
-  max-width: 90% !important;
-  max-height: 90vh !important;
+  max-width: 75% !important;
+  max-height: 75vh !important;
   object-fit: contain;
   margin: 0 auto;
 }
