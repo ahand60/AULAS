@@ -35,7 +35,7 @@ onde $a_{ij} \in \mathbb{R}$. A ordem de uma matriz é $m\times n$, onde $m$ é 
 
 ## Tipologia de Matrizes
 
-::: {.incremental}
+::: {.fragment}
 | Tipo | Característica | Fórmula  |
 |---|---|:---:|
 | Linha | Uma única linha | $m=1$ |
@@ -51,7 +51,7 @@ onde $a_{ij} \in \mathbb{R}$. A ordem de uma matriz é $m\times n$, onde $m$ é 
 
 ---
 
-## Nomes e Propriedades
+## Observações e Propriedades
 
 | Matriz | Nome | Exemplos |
 |--------|:----:|:-----:|
@@ -60,7 +60,16 @@ onde $a_{ij} \in \mathbb{R}$. A ordem de uma matriz é $m\times n$, onde $m$ é 
 |Linha    | vetor | |
 |Coluna   | vetor | |
 
-::: {.block}
+::: {.incremental}
+
+Observações
+- Na matriz diagonal, os elementos da diagonal pode assumir qualquer valor, inclusive zero
+- Na matriz triangular superior, os elementos acima da diagonal pode assumir qualquer valor, inclusive zero
+- Na matriz triangular inferior, os elementos abaixo da diagonal pode assumir qualquer valor, inclusive zero
+
+:::
+
+::: {.propriedade}
 
 Para qualquer matriz compatível,
 $$

@@ -529,3 +529,12 @@
   object-fit: contain !important;
   margin: 0 !important;
 }
+
+
+.reveal .propriedade {
+  padding: 0.6em 0.9em;
+  border: 2px solid #3333B3;
+  border-left: 0.35em solid #3333B3;
+  border-radius: 0.25em;
+  background: #F5F5FB;
+}
