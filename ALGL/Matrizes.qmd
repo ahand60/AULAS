@@ -51,6 +51,23 @@ onde $a_{ij} \in \mathbb{R}$. A ordem de uma matriz é $m\times n$, onde $m$ é 
 
 ---
 
+::: {.incremental}
+
+- **Linha** — Uma única linha; \(m=1\).
+- **Coluna** — Uma única coluna; \(n=1\).
+- **Quadrada** — Mesmo número de linhas e colunas; \(m=n\).
+- **Retangular** — Número de linhas diferente do de colunas; \(m\ne n\).
+- **Diagonal** — Elementos fora da diagonal principal iguais a zero.
+- **Identidade** — Diagonal principal igual a 1 e elementos fora dela iguais a zero.
+- **Nula** — Todos os elementos iguais a zero.
+- **Triangular superior** — Zeros abaixo da diagonal principal.
+- **Triangular inferior** — Zeros acima da diagonal principal.
+
+:::
+
+
+---
+
 ## Observações e Propriedades
 
 | Matriz | Nome | Exemplos |
