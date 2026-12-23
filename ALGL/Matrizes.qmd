@@ -164,7 +164,7 @@ As principais operações envolvendo matrizes são:
 
 ## Aplicações {.applications}
 
-![](../assets/img/raci.png){.full-slide}{.figura-media}
+![](../assets/img/raci.png){.figura-media}
 
 ## Aplicações {.applications}
 
@@ -207,7 +207,7 @@ As principais operações envolvendo matrizes são:
 
 ## Aplicações {.applications}
 
-![](../assets/img/math.png){.full-slide}{.figura-media}
+![](../assets/img/math.png){.figura-media}
 
 ## Modelos de questões {.questions}
 
@@ -227,6 +227,8 @@ Exercícios e questões-modelo.
 5. https://cdn.a3aengenharia.com/images/img_3b520c24dd901bcf/v1/capa_matriz_raci-1280x720.avif
 
 6. https://artia.com/blog/matriz-raci-o-que-e-a-matriz-de-responsabilidades/
+
+7. https://www.sharetechnote.com/html/EngMath_Matrix_old2.html
 
 
 
