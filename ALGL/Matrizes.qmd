@@ -51,14 +51,23 @@ onde $a_{ij} \in \mathbb{R}$. A ordem de uma matriz é $m\times n$, onde $m$ é 
 
 ---
 
-## Nomenclatura
+## Nomes e Propriedades
 
-| Matriz | Nome | Exemplo |
+| Matriz | Nome | Exemplos |
 |--------|:----:|:-----:|
-|Identidade| $I_n$ | $I_2 , \, I_3 $ |
-|Nula     | $O_{mn}$| $O_{23}$ |
+|Identidade| $I_n$ | $I_2$ , $I_3 $ |
+|Nula     | $O_{mn}$| $O_2$ , $O_{23}$ |
 |Linha    | vetor | |
 |Coluna   | vetor | |
+
+::: {.block}
+
+Para qualquer matriz compatível,
+$$
+AI=IA=A.
+$$
+
+:::
 
 ---
 
