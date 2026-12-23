@@ -513,40 +513,31 @@
 
 
 
-.reveal .rolagem {
-  display: block;
-  box-sizing: border-box;
-  width: 100%;
-  max-width: 100%;
-  height: 74vh;
-  max-height: calc(100vh - 9em);
-  min-height: 55vh;
-  overflow-y: auto;
-  overflow-x: hidden;
-  padding: 0 1em 0 .45em;
+.reveal .slides section .rolagem {
+  display: block !important;
+  box-sizing: border-box !important;
+  width: 100% !important;
+  height: 72vh !important;
+  max-height: 72vh !important;
+  min-height: 0 !important;
+  overflow-y: auto !important;
+  overflow-x: hidden !important;
+  padding: 0 1em 1em .45em !important;
 }
 
-/* Mantém espaço para os números da lista */
-.reveal .rolagem ol {
-  box-sizing: border-box;
-  width: 100%;
-  margin: .55em 0;
-  padding-left: 2.6em;
-  list-style-position: outside;
+.reveal .slides section .rolagem ol {
+  box-sizing: border-box !important;
+  width: 100% !important;
+  margin: .55em 0 !important;
+  padding-left: 2.6em !important;
+  list-style-position: outside !important;
 }
 
-.reveal .rolagem ol > li {
-  padding-left: .15em;
-  margin: .36em 0;
+.reveal .slides section .rolagem ol > li {
+  padding-left: .15em !important;
+  margin: .36em 0 !important;
 }
 
-@media (max-width: 700px) {
-  .reveal .rolagem {
-    height: 68vh;
-    max-height: calc(100vh - 8em);
-    min-height: 50vh;
-  }
-}
 
 
 
