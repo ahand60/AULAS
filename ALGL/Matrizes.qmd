@@ -33,6 +33,13 @@ $$
 
 onde $a_{ij} \in \mathbb{R}$. A ordem de uma matriz é $m\times n$, onde $m$ é o número de linhas e $n$ o de colunas.
 
+## Índice de Matriz
+
+
+![](../assets/img/matriz.png){.full-slide}
+
+
+
 ## Tipologia de Matrizes
 
 ::: {.incremental}
@@ -121,6 +128,8 @@ As principais operações envolvendo matrizes são:
   - $A+0=A$, em que $0$ é a matriz nula.
   - $A+(-A)=0$, em que $-A$ é a matriz oposta de $A$.
 
+<br>
+<br>
 
 - **Multiplicação por escalar** — para um escalar $k$:
   - $k(A+B)=kA+kB$.
@@ -146,6 +155,8 @@ As principais operações envolvendo matrizes são:
   - $(kA)^T=kA^T$.
   - $(AB)^T=B^TA^T$ (a ordem dos fatores se inverte).
 
+<br>
+<br>
 
 - **Matriz inversa** — se $A$ for quadrada e inversível:
   - $AA^{-1}=A^{-1}A=I$.
@@ -156,11 +167,44 @@ As principais operações envolvendo matrizes são:
 
 ## Aplicações {.applications}
 
-Exemplos de aplicação.
+---
 
+![](../assets/img/aplic.png){.full-slide}
 
 ---
+
+::::: {.rolagem}
+
+1. **Matriz de Adjacências** — representa as conexões entre elementos de uma rede ou grafo.
+2. **Matriz Cartesiana** — organiza combinações ou valores em relação a eixos ou dimensões; o uso específico depende da área.
+3. **Matriz de Contexto** — organiza fatores internos e externos que influenciam uma situação.
+4. **Matriz de Controle e Desempenho** — acompanha indicadores, metas e resultados.
+5. **Matriz de Dados** — organiza dados em linhas e colunas para consulta e análise.
+6. **Matriz de Decisão** — compara alternativas segundo critérios definidos.
+7. **Matriz Estocástica** — representa probabilidades de transição entre estados ou eventos.
+8. **Matriz FOFA** — organiza forças, oportunidades, fraquezas e ameaças.
+9. **Matriz de Gestão** — organiza responsabilidades, recursos ou informações para apoiar a gestão.
+10. **Matriz de Memória** — representa a organização ou o endereçamento de dados em sistemas de memória.
+11. **Matriz de Modelagem** — estrutura variáveis e relações para representar um sistema ou problema.
+12. **Matriz de Monitoramento** — acompanha atividades, indicadores ou condições ao longo do tempo.
+13. **Matriz de Mudança** — identifica impactos, responsáveis e ações associados a mudanças.
+14. **Matriz de Processos** — organiza etapas, entradas, saídas e responsáveis de um processo.
+15. **Matriz de Projetos** — organiza projetos, prioridades, recursos ou dependências.
+16. **Matriz RACI** — define quem é responsável, quem aprova, quem deve ser consultado e quem deve ser informado.
+17. **Matriz de Rastreabilidade** — relaciona requisitos a etapas, entregas ou testes.
+18. **Matriz de Requisitos** — registra e organiza requisitos de um sistema ou projeto.
+19. **Matriz de Valor** — compara opções ou características conforme o valor que oferecem.
+
+:::::
+
 
 ## Modelos de questões {.questions}
 
 Exercícios e questões-modelo.
+
+
+## Referências
+
+1. https://engenharia1000.blogspot.com/2014/04/matrizes-e-suas-aplicacoes-parte.html
+
+2. https://colaborae.com.br/blog/2025/11/10/matriz-tipos/
