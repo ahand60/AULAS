@@ -49,7 +49,17 @@ onde $a_{ij} \in \mathbb{R}$. A ordem de uma matriz é $m\times n$, onde $m$ é 
 | Triangular Inferior | Zeros acima da diagonal |$a_{i<j}=0 \land m=n$ |
 :::::
 
-Matriz Identidade denota-se $I_n$ e Matriz Nula denota-se $O_{mn}$.
+---
+
+## Nomenclatura
+
+| Matriz | Nome |
+|--------|------|
+|Identidade| $I_n$ |
+|Nula     | $O_{mn}|
+|Linha    | vetor |
+|Coluna   | vetor |
+
 ---
 
 ![](../assets/img/Tipos.png){.full-slide}
