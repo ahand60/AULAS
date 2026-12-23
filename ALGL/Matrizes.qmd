@@ -60,22 +60,18 @@ onde $a_{ij} \in \mathbb{R}$. A ordem de uma matriz é $m\times n$, onde $m$ é 
 |Linha    | vetor | |
 |Coluna   | vetor | |
 
-Observações
-
 ::: {.incremental}
 
-- Na matriz diagonal, os elementos da diagonal pode assumir qualquer valor, inclusive zero
-- Na matriz triangular superior, os elementos acima da diagonal pode assumir qualquer valor, inclusive zero
-- Na matriz triangular inferior, os elementos abaixo da diagonal pode assumir qualquer valor, inclusive zero
-- Para qualquer matriz compatível (de mesma ordem/tamanho) vale
+- Na matriz diagonal, os elementos da diagonal podem assumir qualquer valor, inclusive zero.
+- Na matriz triangular superior, os elementos acima da diagonal podem assumir qualquer valor, inclusive zero.
+- Na matriz triangular inferior, os elementos abaixo da diagonal podem assumir qualquer valor, inclusive zero.
+- Para qualquer matriz compatível (de mesma ordem/tamanho), vale:
 
-:::
+  ::: {.propriedade}
 
-::: {.propriedade}
+  $$AI = IA = A.$$
 
-$$
-AI=IA=A.
-$$
+  :::
 
 :::
 
