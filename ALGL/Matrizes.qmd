@@ -164,7 +164,7 @@ As principais operações envolvendo matrizes são:
 
 ## Aplicações {.applications}
 
-![](../assets/img/raci.png){.full-slide}
+![](../assets/img/raci.png){.full-slide}{.figura-media}
 
 ## Aplicações {.applications}
 
@@ -207,7 +207,7 @@ As principais operações envolvendo matrizes são:
 
 ## Aplicações {.applications}
 
-![](../assets/img/math.png){.full-slide}
+![](../assets/img/math.png){.full-slide}{.figura-media}
 
 ## Modelos de questões {.questions}
 

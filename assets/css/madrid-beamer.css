@@ -531,6 +531,17 @@
 }
 
 
+.reveal .slides section img.figura-media {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: 90% !important;
+  max-height: 90vh !important;
+  object-fit: contain;
+  margin: 0 auto;
+}
+
+
 
 
 .reveal .slides section img.full-slide {
