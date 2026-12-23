@@ -5,6 +5,8 @@ author: "Prof.Dr. Armando Handaya"
 
 format:
   revealjs:
+    width: 1600
+    height: 900
     theme: default
     css: ../assets/css/madrid-beamer.css
     footer: '<span class="madrid-footer-left">ahand@ifsp.edu.br</span><span class="madrid-footer-center">GRUALGL</span><span class="madrid-footer-right"></span>'
