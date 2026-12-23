@@ -121,7 +121,6 @@ As principais operações envolvendo matrizes são:
   - $A+0=A$, em que $0$ é a matriz nula.
   - $A+(-A)=0$, em que $-A$ é a matriz oposta de $A$.
 
-----
 
 - **Multiplicação por escalar** — para um escalar $k$:
   - $k(A+B)=kA+kB$.
@@ -129,7 +128,7 @@ As principais operações envolvendo matrizes são:
   - $k(\ell A)=(k\ell)A$.
   - $1A=A$ e $0A=0$.
 
-----
+## Propriedades Operacionais
 
 - **Multiplicação de matrizes** — supondo que as dimensões permitam os produtos:
   - $A(BC)=(AB)C$ (associatividade).
@@ -139,7 +138,7 @@ As principais operações envolvendo matrizes são:
   - $A0=0$ e $0A=0$, quando os produtos estiverem definidos.
   - $k(AB)=(kA)B=A(kB)$.
 
-----
+## Propriedades Operacionais
 
 - **Transposição**:
   - $(A^T)^T=A$.
@@ -147,7 +146,6 @@ As principais operações envolvendo matrizes são:
   - $(kA)^T=kA^T$.
   - $(AB)^T=B^TA^T$ (a ordem dos fatores se inverte).
 
-----
 
 - **Matriz inversa** — se $A$ for quadrada e inversível:
   - $AA^{-1}=A^{-1}A=I$.
@@ -155,8 +153,6 @@ As principais operações envolvendo matrizes são:
   - $(AB)^{-1}=B^{-1}A^{-1}$, se $A$ e $B$ forem inversíveis.
   - $(A^T)^{-1}=(A^{-1})^T$.
 
-
----
 
 ## Aplicações {.applications}
 
