@@ -162,13 +162,10 @@ As principais operações envolvendo matrizes são:
 
 ![Organização de Dados](../assets/img/aplic.png){.full-slide}
 
-## Aplicações {.applications}
+## {.applications}
 
-![](../assets/img/raci.png){.figura-media}
+![Resposável-Autoridade-Consultor-Informar](../assets/img/raci.png){.full-slide}
 
-## Aplicações {.applications}
-
-![](../assets/img/raci2.png){.full-slide}
 
 ## Aplicações {.applications}
 
@@ -205,9 +202,9 @@ As principais operações envolvendo matrizes são:
 
 ![](../assets/img/Rota.png){.full-slide}
 
-## Aplicações {.applications}
+## {.applications}
 
-![](../assets/img/math.png){.figura-media}
+![](../assets/img/math.png){.full-slide}
 
 ## Modelos de questões {.questions}
 
