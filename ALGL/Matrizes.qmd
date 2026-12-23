@@ -34,32 +34,17 @@ onde $a_{ij} \in \mathbb{R}$. A ordem de uma matriz é $m\times n$, onde $m$ é 
 ## Tipologia de Matrizes
 
 ::::: {.rolagem}
-::: {.incremental}
-- Matriz Linha, quando $m=1$
-- Matriz Coluna, quando $n=1$
-- Matriz Quadrada, quando $m=n$
-- Matriz Retangular, quando $m\neq n$
-- Matriz Diagonal, quando $m=n$ e $a_{ij}=0$ se $i\neq j$
-- Matriz Identidade, quando é diagonal e $a_{ii}=1$
-- Matriz Nula, quando $a_{ij}= 0$
-- Matriz Triangular Superior, quando $a_{ij}=0$ se $i>j$
-- Matriz Triangular Inferior, quando $a_{ij}=0$ se $i<j$
-:::
-:::::
-
-## Comparativa
-::::: {.rolagem}
-| Tipo | Característica |   |
+| Tipo | Característica | Fórmula  |
 |---|---|:---:|
 | Linha | Uma única linha | $m=1$ |
 | Coluna | Uma única coluna | $n=1$ |
 | Quadrada | Mesmo número de linhas e colunas | $m=n$ |
 | Retangular | Não é quadrada | $m\neq n$ |
-| Diagonal | Fora da diagonal principal, os elementos são iguais a zero | $a_{i\neq j}=0$ |
-| Identidade | Diagonal principal igual a 1 | $a_{ii}=1$ |
+| Diagonal | Fora da diagonal principal, os elementos são iguais a zero | $a_{i\neq j}=0$ $m=n$|
+| Identidade | Diagonal principal igual a 1 | $a_{ii}=1$ $m=n$|
 | Nula | Todos os elementos iguais a zero | $a_{ij}=0$ |
-| Triangular Superior | Zeros abaixo da diagonal | $a_{i>j}=0$ |
-| Triangular Inferior | Zeros acima da diagonal |$a_{i<j}=0$ |
+| Triangular Superior | Zeros abaixo da diagonal | $a_{i>j}=0$ $m=n$ |
+| Triangular Inferior | Zeros acima da diagonal |$a_{i<j}=0$ $m=n$ |
 :::::
 
 ---
