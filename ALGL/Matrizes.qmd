@@ -56,7 +56,7 @@ onde $a_{ij} \in \mathbb{R}$. A ordem de uma matriz é $m\times n$, onde $m$ é 
 | Matriz | Nome |
 |--------|------|
 |Identidade| $I_n$ |
-|Nula     | $O_{mn}|
+|Nula     | $O_{mn}$|
 |Linha    | vetor |
 |Coluna   | vetor |
 
