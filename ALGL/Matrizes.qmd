@@ -109,6 +109,10 @@ As principais operações envolvendo matrizes são:
 
 ---
 
+![](../assets/img/mult.png){.full-slide}
+
+---
+
 ## Passo 2: Estruturar os Slides
 
 O Quarto divide a apresentação em slides usando títulos e separadores.
