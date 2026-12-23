@@ -55,7 +55,7 @@ onde $a_{ij} \in \mathbb{R}$. A ordem de uma matriz é $m\times n$, onde $m$ é 
 
 | Matriz | Nome | Exemplos |
 |--------|:----:|:-----:|
-|Identidade| $I_n$ | $I_2$ , $I_3 $ |
+|Identidade| $I_n$ | $I_2$ , $I_3$ |
 |Nula     | $O_{mn}$| $O_2$ , $O_{23}$ |
 |Linha    | vetor | |
 |Coluna   | vetor | |
@@ -66,12 +66,12 @@ Observações
 - Na matriz diagonal, os elementos da diagonal pode assumir qualquer valor, inclusive zero
 - Na matriz triangular superior, os elementos acima da diagonal pode assumir qualquer valor, inclusive zero
 - Na matriz triangular inferior, os elementos abaixo da diagonal pode assumir qualquer valor, inclusive zero
+- Para qualquer matriz compatível (de mesma ordem/tamanho) vale
 
 :::
 
 ::: {.propriedade}
 
-Para qualquer matriz compatível,
 $$
 AI=IA=A.
 $$
