@@ -60,9 +60,10 @@ onde $a_{ij} \in \mathbb{R}$. A ordem de uma matriz é $m\times n$, onde $m$ é 
 |Linha    | vetor | |
 |Coluna   | vetor | |
 
+Observações
+
 ::: {.incremental}
 
-Observações
 - Na matriz diagonal, os elementos da diagonal pode assumir qualquer valor, inclusive zero
 - Na matriz triangular superior, os elementos acima da diagonal pode assumir qualquer valor, inclusive zero
 - Na matriz triangular inferior, os elementos abaixo da diagonal pode assumir qualquer valor, inclusive zero
