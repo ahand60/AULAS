@@ -160,7 +160,20 @@ As principais operações envolvendo matrizes são:
 
 ## Aplicações {.applications}
 
-![organização de dados](../assets/img/aplic.png){.full-slide}
+![Organização de Dados](../assets/img/aplic.png){.full-slide}
+
+## Aplicações {.applications}
+
+![](../assets/img/raci.png){.full-slide}
+
+## Aplicações {.applications}
+
+![](../assets/img/raci2.png){.full-slide}
+
+## Aplicações {.applications}
+
+![](../assets/img/Eng1.png){.full-slide}
+
 
 ## Aplicações {.applications}
 
@@ -188,6 +201,13 @@ As principais operações envolvendo matrizes são:
 
 :::::
 
+## Aplicações {.applications}
+
+![](../assets/img/Rota.png){.full-slide}
+
+## Aplicações {.applications}
+
+![](../assets/img/math.png){.full-slide}
 
 ## Modelos de questões {.questions}
 
@@ -199,3 +219,14 @@ Exercícios e questões-modelo.
 1. https://engenharia1000.blogspot.com/2014/04/matrizes-e-suas-aplicacoes-parte.html
 
 2. https://colaborae.com.br/blog/2025/11/10/matriz-tipos/
+
+3. https://sigmoidal.ai/matematica-da-visao-computacional-rotacao-translacao-e-escala-com-python/
+
+4. https://livephysics.com/infographics/math-matrices-as-transformations/
+
+5. https://cdn.a3aengenharia.com/images/img_3b520c24dd901bcf/v1/capa_matriz_raci-1280x720.avif
+
+6. https://artia.com/blog/matriz-raci-o-que-e-a-matriz-de-responsabilidades/
+
+
+
