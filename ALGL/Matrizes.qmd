@@ -160,7 +160,7 @@ As principais operações envolvendo matrizes são:
 
 ## Aplicações {.applications}
 
-![](../assets/img/aplic.png){.full-slide}
+![organização de dados](../assets/img/aplic.png){.full-slide}
 
 ## Aplicações {.applications}
 
