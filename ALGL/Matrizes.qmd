@@ -113,12 +113,47 @@ As principais operações envolvendo matrizes são:
 
 ---
 
-## Passo 2: Estruturar os Slides
+## Propriedades Operacionais
 
-O Quarto divide a apresentação em slides usando títulos e separadores.
+- **Adição** — para matrizes $A$ e $B$ de mesma ordem:
+  - $A+B=B+A$ (comutatividade).
+  - $(A+B)+C=A+(B+C)$ (associatividade).
+  - $A+0=A$, em que $0$ é a matriz nula.
+  - $A+(-A)=0$, em que $-A$ é a matriz oposta de $A$.
 
-- **Novo slide horizontal:** use `---` em uma linha isolada.
-- **Sub-slide vertical:** use `----` em uma linha isolada.
+----
+
+- **Multiplicação por escalar** — para um escalar $k$:
+  - $k(A+B)=kA+kB$.
+  - $(k+\ell)A=kA+\ell A$.
+  - $k(\ell A)=(k\ell)A$.
+  - $1A=A$ e $0A=0$.
+
+----
+
+- **Multiplicação de matrizes** — supondo que as dimensões permitam os produtos:
+  - $A(BC)=(AB)C$ (associatividade).
+  - $A(B+C)=AB+AC$ e $(A+B)C=AC+BC$ (distributividade).
+  - Em geral, $AB\ne BA$ (a multiplicação não é comutativa).
+  - $AI=IA=A$, quando $I$ é a matriz identidade de ordem adequada.
+  - $A0=0$ e $0A=0$, quando os produtos estiverem definidos.
+  - $k(AB)=(kA)B=A(kB)$.
+
+----
+
+- **Transposição**:
+  - $(A^T)^T=A$.
+  - $(A+B)^T=A^T+B^T$.
+  - $(kA)^T=kA^T$.
+  - $(AB)^T=B^TA^T$ (a ordem dos fatores se inverte).
+
+----
+
+- **Matriz inversa** — se $A$ for quadrada e inversível:
+  - $AA^{-1}=A^{-1}A=I$.
+  - $(A^{-1})^{-1}=A$.
+  - $(AB)^{-1}=B^{-1}A^{-1}$, se $A$ e $B$ forem inversíveis.
+  - $(A^T)^{-1}=(A^{-1})^T$.
 
 
 ---
