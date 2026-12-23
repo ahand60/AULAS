@@ -532,9 +532,17 @@
 
 
 .reveal .propriedade {
-  padding: 0.25em 0.6em;
+  padding: 0.05em 0.6em;
   border: 1px solid #3333B3;
   border-left: 0.2em solid #3333B3;
   border-radius: 0.2em;
   background: #F5F5FB;
+}
+
+.reveal .propriedade > p {
+  margin: 0.05em 0;
+}
+
+.reveal .propriedade mjx-container[display="true"] {
+  margin: 0.05em 0 !important;
 }
