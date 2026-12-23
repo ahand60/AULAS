@@ -49,17 +49,17 @@ onde $a_{ij} \in \mathbb{R}$. A ordem de uma matriz é $m\times n$, onde $m$ é 
 
 ## Comparativa
 ::::: {.rolagem}
-| Tipo | Característica |
-|---|---|
-| Linha | Uma única linha |
-| Coluna | Uma única coluna |
-| Quadrada | Mesmo número de linhas e colunas |
-| Retangular | Não é quadrada |
-| Diagonal | Fora da diagonal principal, os elementos são iguais a zero |
-| Identidade | Diagonal principal igual a 1 |
-| Nula | Todos os elementos iguais a zero |
-| Triangular Superior | Zeros abaixo da diagonal |
-| Triangular Inferior | Zeros acima da diagonal |
+| Tipo | Característica |   |
+|---|---|:---:|
+| Linha | Uma única linha | $m=1$ |
+| Coluna | Uma única coluna | $n=1$ |
+| Quadrada | Mesmo número de linhas e colunas | $m=n$ |
+| Retangular | Não é quadrada | $m\neq n$ |
+| Diagonal | Fora da diagonal principal, os elementos são iguais a zero | $a_{i\neq j}=0$ |
+| Identidade | Diagonal principal igual a 1 | $a_{ii}=1$ |
+| Nula | Todos os elementos iguais a zero | $a_{ij}=0$ |
+| Triangular Superior | Zeros abaixo da diagonal | $a_{i>j}=0$ |
+| Triangular Inferior | Zeros acima da diagonal |$a_{i<j}=0$ |
 :::::
 
 ---
