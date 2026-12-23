@@ -42,11 +42,11 @@ onde $a_{ij} \in \mathbb{R}$. A ordem de uma matriz é $m\times n$, onde $m$ é 
 | Coluna | Uma única coluna | $n=1$ |
 | Quadrada | Mesmo número de linhas e colunas | $m=n$ |
 | Retangular | Não é quadrada | $m\neq n$ |
-| Diagonal | Fora da diagonal principal, os elementos são iguais a zero | $a_{i\neq j}=0 \and m=n$|
-| Identidade | Diagonal principal igual a 1 | $a_{i=j}=1 \and m=n$|
+| Diagonal | Fora da diagonal principal, os elementos são iguais a zero | $a_{i\neq j}=0 \land m=n$|
+| Identidade | Diagonal principal igual a 1 | $a_{i=j}=1 \land m=n$|
 | Nula | Todos os elementos iguais a zero | $a_{ij}=0$ |
-| Triangular Superior | Zeros abaixo da diagonal | $a_{i>j}=0 \and m=n |
-| Triangular Inferior | Zeros acima da diagonal |$a_{i<j}=0 \and m=n$ |
+| Triangular Superior | Zeros abaixo da diagonal | $a_{i>j}=0 \land m=n$ |
+| Triangular Inferior | Zeros acima da diagonal |$a_{i<j}=0 \land m=n$ |
 :::::
 
 Matriz Identidade denota-se $I_n$ e Matriz Nula denota-se $O_{mn}$.
