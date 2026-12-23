@@ -53,20 +53,15 @@ onde $a_{ij} \in \mathbb{R}$. A ordem de uma matriz é $m\times n$, onde $m$ é 
 
 :::
 
-
 ---
 
 ## Observações e Propriedades
 
-| Matriz | Nome | Exemplos |
-|--------|:----:|:-----:|
-|Identidade| $I_n$ | $I_2$ , $I_3$ |
-|Nula     | $O_{mn}$| $O_2$ , $O_{23}$ |
-|Linha    | vetor | |
-|Coluna   | vetor | |
-
 ::: {.incremental}
 
+- Matriz Identidade denota-se $I_n$. Exemplos: $I_2$ , $I_3$.
+- Matriz Nula denota-se $O_n$, se for quadrada ou $O_{mn}$, se for retangular. Exemplos: $O_2$ , $O_{23}$.
+- Matriz Linha e Matriz Coluna são chamados de **vetor**.
 - Na matriz diagonal, os elementos da diagonal podem assumir qualquer valor, inclusive zero.
 - Na matriz triangular superior, os elementos acima da diagonal podem assumir qualquer valor, inclusive zero.
 - Na matriz triangular inferior, os elementos abaixo da diagonal podem assumir qualquer valor, inclusive zero.
@@ -99,6 +94,13 @@ As principais operações envolvendo matrizes são:
 - Multiplicação
 
 :::
+
+---
+
+![](../assets/img/transposta.png){.full-slide}
+
+---
+
 
 ## Passo 2: Estruturar os Slides
 
