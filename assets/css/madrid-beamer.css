@@ -518,13 +518,15 @@
   box-sizing: border-box;
   width: 100%;
   max-width: 100%;
-  max-height: 65vh;
+  height: 74vh;
+  max-height: calc(100vh - 9em);
+  min-height: 55vh;
   overflow-y: auto;
   overflow-x: hidden;
   padding: 0 1em 0 .45em;
 }
 
-/* Recuo para que os marcadores da lista não sejam cortados */
+/* Mantém espaço para os números da lista */
 .reveal .rolagem ol {
   box-sizing: border-box;
   width: 100%;
@@ -536,6 +538,14 @@
 .reveal .rolagem ol > li {
   padding-left: .15em;
   margin: .36em 0;
+}
+
+@media (max-width: 700px) {
+  .reveal .rolagem {
+    height: 68vh;
+    max-height: calc(100vh - 8em);
+    min-height: 50vh;
+  }
 }
 
 
