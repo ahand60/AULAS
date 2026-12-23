@@ -35,7 +35,7 @@ onde $a_{ij} \in \mathbb{R}$. A ordem de uma matriz é $m\times n$, onde $m$ é 
 
 ## Tipologia de Matrizes
 
-::::: {.rolagem}
+::: {.incremental}
 | Tipo | Característica | Fórmula  |
 |---|---|:---:|
 | Linha | Uma única linha | $m=1$ |
@@ -47,18 +47,18 @@ onde $a_{ij} \in \mathbb{R}$. A ordem de uma matriz é $m\times n$, onde $m$ é 
 | Nula | Todos os elementos iguais a zero | $a_{ij}=0$ |
 | Triangular Superior | Zeros abaixo da diagonal | $a_{i>j}=0 \land m=n$ |
 | Triangular Inferior | Zeros acima da diagonal |$a_{i<j}=0 \land m=n$ |
-:::::
+:::
 
 ---
 
 ## Nomenclatura
 
-| Matriz | Nome |
-|--------|------|
-|Identidade| $I_n$ |
-|Nula     | $O_{mn}$|
-|Linha    | vetor |
-|Coluna   | vetor |
+| Matriz | Nome | Exemplo |
+|--------|:----:|:-----:|
+|Identidade| $I_n$ | $I_2 , \, I_3 $ |
+|Nula     | $O_{mn}$| $O_{23}$ |
+|Linha    | vetor | |
+|Coluna   | vetor | |
 
 ---
 
