@@ -222,9 +222,14 @@ As principais operações envolvendo matrizes são:
 - A primeira matriz contribui com as linhas e a segunda com as colunas.
 - A ordem (tamanho) da matriz resultante será $m \times p$.
 - Para facilitar a operação, desloca a segunda matriz para cima e destaque as suas colunas. Na primeira, destaque as suas linhas.
-- ![](../assets/img/MM2.png){.imagem-final}
+
+![](../assets/img/MM2.png){fig-align="center" width=30%}
 
 :::
+
+## Esquema de Multiplicação de Matrizes
+
+![](../assets/img/MM2.png){.full-slide}
 
 ## Inversao de Matriz
 
