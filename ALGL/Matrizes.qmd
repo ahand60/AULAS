@@ -246,7 +246,9 @@ $$AB = BA = I$$.
 
 :::
 
-## Teorema da inversão por operações elementares
+## Teorema da Inversão por Operações Elementares
+
+<br>
 
 ::: {.propriedade}
 
@@ -266,7 +268,7 @@ Se não for possível transformar $A$ em $I_n$, então $A$ não é invertível.
 
 ## Exemplo do Processo de Inversão
 
-![](..\assets\img\invmat.jpg){.full-slide}
+![](..\assets\img\invmat.jpg)
 
 ## Modelos de questões {.questions}
 
