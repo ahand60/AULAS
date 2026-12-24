@@ -227,9 +227,16 @@
 }
 
 
-/* Listas de aparência próxima às listas do Beamer/Madrid. */
-.reveal ul { list-style: none; }
-.reveal ul > li { position: relative; margin: .36em 0; }
+/* Listas: triângulo no nível principal e quadrado nos níveis internos. */
+.reveal ul {
+  list-style: none !important;
+}
+
+.reveal ul > li {
+  position: relative;
+  margin: .36em 0;
+}
+
 .reveal ul > li::before {
   content: "";
   position: absolute;
@@ -241,16 +248,37 @@
   border-bottom: .28em solid transparent;
   border-left: .45em solid #3333B3;
 }
-.reveal ul ul > li::before {
-  top: .44em;
-  border-top-width: .19em;
-  border-bottom-width: .19em;
-  border-left-width: .32em;
-  border-left-color: #3333B3;
+
+/* Remove o triângulo e o marcador padrão das listas internas;
+   desenha somente um quadrado. */
+.reveal ul ul > li::marker {
+  content: "" !important;
 }
-.reveal ol { margin-left: 1.25em; }
-.reveal ol > li { padding-left: .15em; margin: .36em 0; }
-.reveal li::marker { color: #3333B3; font-weight: 700; }
+
+.reveal ul ul > li::before {
+  content: "";
+  top: .48em;
+  width: .32em;
+  height: .32em;
+  border: 0;
+  background: #3333B3;
+}
+
+.reveal ol {
+  margin-left: 1.25em;
+}
+
+.reveal ol > li {
+  padding-left: .15em;
+  margin: .36em 0;
+}
+
+.reveal li::marker {
+  color: #3333B3;
+  font-weight: 700;
+}
+
+
 
 /* Caixas de citação, tabelas e código. */
 .reveal blockquote {
