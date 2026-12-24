@@ -239,21 +239,19 @@ As principais operações envolvendo matrizes são:
 $$AB = BA = I$$.
 
 - Apresentamos aqui um proceso de inversão de uma matriz aplicando uma sequëncia de operações elementares (PIOPE), que são
-  - > Permutar duas linhas
-  - > Multiplicar uma linha por uma constante não nula
-  - > Somar a uma linha uma outra linha
+  - > **Permuta de linhas**: trocar duas linhas de posição $(L_i \leftrightarrow L_j)$. 
+  - > **Multiplicação por escalar**: multiplicar uma linha por uma constante não nula
+  $(L_i \leftarrow k L_i, \text{com} k \ne 0)$.
+  - > **Substituição Linear**: somar ou subtrair a uma linha um múltiplo de outra $(L_i \leftarrow L_i+\alpha L_i)$.
 
 :::
 
-## Inversão de Matriz
-
-O processo PIOPE de inversão de matriz funciona da seguinte forma
+## Teorema da inversão por operações elementares
 
 ::: {.propriedade}
 
-# Teorema da inversão por operações elementares
-
-Seja $A$ uma matriz quadrada de ordem $n$. A matriz $A$ é invertível **se, e somente se**, uma sequência finita de operações elementares sobre suas linhas transforma $A$ na matriz identidade $I_n$.
+Seja $A$ uma matriz quadrada de ordem $n$. A matriz $A$ é invertível **se, e somente se**, 
+uma sequência finita de operações elementares sobre suas linhas transforma $A$ na matriz identidade $I_n$.
 
 Além disso, aplicando essa mesma sequência de operações à matriz aumentada $[A \mid I_n]$, obtém-se
 
@@ -261,9 +259,14 @@ $$
 [A \mid I_n] \longrightarrow [I_n \mid A^{-1}].
 $$
 
-Assim, para calcular $A^{-1}$, basta reduzir $A$ à identidade, aplicando as operações de linha simultaneamente ao bloco $I_n$. Se não for possível transformar $A$ em $I_n$, então $A$ não é invertível.
+Assim, para calcular $A^{-1}$, basta reduzir $A$ à identidade, aplicando as operações de linha simultaneamente ao bloco $I_n$. 
+Se não for possível transformar $A$ em $I_n$, então $A$ não é invertível.
 
 :::
+
+## Exemplo do Processo de Inversão
+
+![](..\assets\img\invmat.jpg){.full-slide}
 
 ## Modelos de questões {.questions}
 
