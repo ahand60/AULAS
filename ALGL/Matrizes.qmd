@@ -216,14 +216,13 @@ As principais operações envolvendo matrizes são:
 ::: {.incremental}
 
 - Antes de Efetuar a multiplicação de duas matrizes , $A$ e $B$, verifique a compatibilidade :
-> $\boxed{A_{mn} \cdot B_{np}}$
-> o número de colunas da primeira matriz = número de linhas da segunda matriz !
+  > $\boxed{A_{mn} \cdot B_{np}}$
+  > o número de colunas da primeira matriz = número de linhas da segunda matriz !
 
 - A primeira matriz contribui com as linhas e a segunda com as colunas.
 - A ordem (tamanho) da matriz resultante será $m \times p$.
 - Para facilitar a operação, desloca a segunda matriz para cima e destaque as suas colunas. Na primeira, destaque as suas linhas.
-
-![Esquema](../assets/img/MM2.png)
+- ![Esquema](../assets/img/MM2.png)
 
 :::
 
@@ -231,13 +230,13 @@ As principais operações envolvendo matrizes são:
 
 ::: {.incremental}
 
-- **Definição**. Sejam matrizes quadradas $A_n$ e $B_n$. Dizemos que $B$ é a matriz inversa de $A$, e denota-se $B=Aˆ{-1}$, se e só se
+- **Definição**. Sejam matrizes quadradas $A_n$ e $B_n$. Dizemos que $B$ é a matriz inversa de $A$, e denota-se $B=A^{-1}$, se e só se
 $$AB = BA = I$$.
 
 - Apresentamos aqui um proceso de inversão de uma matriz aplicando uma sequëncia de operações elementares (PIOPE), que são
-> Permutar duas linhas
-> Multiplicar uma linha por uma constante não nula
-> Somar a uma linha uma outra linha
+  > Permutar duas linhas
+  > Multiplicar uma linha por uma constante não nula
+  > Somar a uma linha uma outra linha
 
 :::
 
