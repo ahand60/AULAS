@@ -604,3 +604,13 @@
 .reveal .slides section:not(.title-slide) > h2:first-child {
   margin-bottom: 0.6em !important;
 }
+
+
+.reveal .slides section .incremental img.imagem-final {
+  display: block !important;
+  width: 30% !important;
+  max-width: none !important;
+  height: auto !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
