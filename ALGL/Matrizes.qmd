@@ -229,7 +229,7 @@ As principais operações envolvendo matrizes são:
 
 ## Esquema de Multiplicação de Matrizes
 
-![](../assets/img/MM2.png){.full-slide}
+![](../assets/img/MM2.png){width=10cm}
 
 ## Inversao de Matriz
 
@@ -242,6 +242,26 @@ $$AB = BA = I$$.
   - > Permutar duas linhas
   - > Multiplicar uma linha por uma constante não nula
   - > Somar a uma linha uma outra linha
+
+:::
+
+## Inversão de Matriz
+
+O processo PIOPE de inversão de matriz funciona da seguinte forma
+
+::: {.propriedade}
+
+# Teorema da inversão por operações elementares
+
+Seja $A$ uma matriz quadrada de ordem $n$. A matriz $A$ é invertível **se, e somente se**, uma sequência finita de operações elementares sobre suas linhas transforma $A$ na matriz identidade $I_n$.
+
+Além disso, aplicando essa mesma sequência de operações à matriz aumentada $[A \mid I_n]$, obtém-se
+
+$$
+[A \mid I_n] \longrightarrow [I_n \mid A^{-1}].
+$$
+
+Assim, para calcular $A^{-1}$, basta reduzir $A$ à identidade, aplicando as operações de linha simultaneamente ao bloco $I_n$. Se não for possível transformar $A$ em $I_n$, então $A$ não é invertível.
 
 :::
 
