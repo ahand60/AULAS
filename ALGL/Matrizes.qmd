@@ -450,10 +450,9 @@ C=
 \end{bmatrix}.
 $$
 
-Calcule $(A+B)^T C-2A$.
+Calcule $A^T+BC-3A$.
 
 7. Em um sistema de calibração, as matrizes $A$ e $B$ representam ajustes feitos por dois estágios de processamento, enquanto $C$ representa uma transformação entre sistemas de coordenadas:
-
 $$
 A=
 \begin{bmatrix}
@@ -473,13 +472,11 @@ C=
 1 & 0
 \end{bmatrix}.
 $$
-
-Determine a matriz resultante de $(A+B)^T C-2A$ e interprete o resultado como a combinação dos ajustes e da transformação de coordenadas.
+Determine a matriz resultante de $A+B^T C-3A$. O resultado é uma combinação dos ajustes e da transformação de coordenadas.
 
 ## Lista de Exercícios {.questions}
 
 8. Determine a inversa da matriz abaixo utilizando a matriz dos cofatores. Verifique primeiro se ela é invertível.
-
 $$
 A=
 \begin{bmatrix}
@@ -490,7 +487,6 @@ A=
 $$
 
 9. Um sistema de sensores relaciona três grandezas físicas de entrada, reunidas no vetor $x$, às leituras dos sensores, reunidas no vetor $y$, por meio da equação $y=Ax$, em que
-
 $$
 A=
 \begin{bmatrix}
@@ -499,25 +495,52 @@ A=
 0 & 1 & 2
 \end{bmatrix}.
 $$
-
-Determine $A^{-1}$ pela matriz dos cofatores e escreva como calcular as grandezas de entrada a partir das leituras dos sensores.
+Determine $A^{-1}$ pelo PIOPE e escreva como calcular as grandezas de entrada a partir das leituras dos sensores.
 
 ## Lista de Exercícios {.questions}
 
-10. Determine todos os valores reais de $\lambda$ para os quais a matriz abaixo é invertível. Justifique calculando e fatorando seu determinante.
+10. Determine os valores de $p$, $q$, $r$ e $s$ para que as matrizes sejam iguais:
+$$
+\begin{bmatrix}
+p+q & 2r-s\\
+p-r & q+s
+\end{bmatrix}
+=
+\begin{bmatrix}
+5 & -1\\
+1 & 4
+\end{bmatrix}.
+$$
 
+11. Em um modelo simplificado de calibração, a matriz $C$ representa os coeficientes de acoplamento entre dois canais de um instrumento. Após uma etapa de ajuste, o modelo prevê a matriz $C$. A calibração experimental fornece a matriz $C_{exp}$. Determine os valores de $a$ e $b$ para que $C=C_{\text{exp}}$. Verifique se todos os elementos correspondentes das matrizes são iguais.
+$$
+C=
+\begin{bmatrix}
+a+b & 2a-b\\
+a-2b & 3b
+\end{bmatrix}.
+\hspace{1cm}
+C_{\text{exp}}=
+\begin{bmatrix}
+7 & 5\\
+1 & 6
+\end{bmatrix}.
+$$
+
+
+## Lista de Exercícios {.questions}
+
+12. Determine todos os valores reais de $\lambda$ para os quais a matriz abaixo é invertível. Use operações elementares para triangulizar a matriz $A$
 $$
 A(\lambda)=
 \begin{bmatrix}
-\lambda & 1 & 1\\
+1 & 1 & 1\\
 1 & \lambda & 1\\
 1 & 1 & \lambda
 \end{bmatrix}.
 $$
 
-
-11. A matriz de rigidez normalizada de um sistema mecânico é dada por
-
+13. A matriz de rigidez normalizada de um sistema mecânico é dada por
 $$
 K(\lambda)=
 \begin{bmatrix}
@@ -526,49 +549,42 @@ K(\lambda)=
 0 & 1 & \lambda
 \end{bmatrix},
 $$
+em que $\lambda$ representa um parâmetro associado à rigidez dos componentes. Determine para quais valores de $\lambda$ a matriz é invertível.
 
-em que $\lambda$ representa um parâmetro associado à rigidez dos componentes. Determine para quais valores de $\lambda$ a matriz é invertível. Explique o que a não invertibilidade pode indicar sobre a possibilidade de determinar unicamente os deslocamentos a partir das forças aplicadas.
 
 ## Lista de Exercícios {.questions}
 
-12. Verifique se as matrizes $A$ e $B$ são inversas uma da outra. Justifique calculando $AB$ e $BA$.
-
+14. Verifique se as matrizes $A$ e $B$ são inversas uma da outra. Justifique calculando $AB$ e $BA$.
 $$
 A=
 \begin{bmatrix}
 1 & 1 & 0\\
-0 & 1 & 1\\
-0 & 0 & 1
+0 & 1 & 0\\
+0 & 0 & -1
 \end{bmatrix},
 \qquad
 B=
 \begin{bmatrix}
-1 & -1 & 1\\
-0 & 1 & -1\\
-0 & 0 & 1
+1 & -1 & 0\\
+0 & 1 & 0\\
+0 & 1 & -1
 \end{bmatrix}.
 $$
 
-13. Em um sistema de coordenadas, a matriz $A$ transforma as coordenadas de um vetor do referencial local para o referencial global:
-
+15. Em um sistema de coordenadas, a matriz $A$ transforma as coordenadas de um vetor do referencial local para o referencial global. Um técnico propõe que a transformação inversa seja representada por
 $$
 A=
 \begin{bmatrix}
 0 & -1\\
 1 & 0
 \end{bmatrix}.
-$$
-
-Um técnico propõe que a transformação inversa seja representada por
-
-$$
+\qquad
 B=
 \begin{bmatrix}
 0 & 1\\
 -1 & 0
 \end{bmatrix}.
 $$
-
 Verifique se $B$ desfaz a transformação $A$, calculando $AB$ e $BA$. Interprete os resultados no contexto da conversão entre os dois referenciais.
 
 
