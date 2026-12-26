@@ -429,7 +429,6 @@ $$
 ## Lista de Exercícios {.questions}
 
 6. Considere as matrizes
-
 $$
 A=
 \begin{bmatrix}
@@ -449,7 +448,6 @@ C=
 0 & 2
 \end{bmatrix}.
 $$
-
 Calcule $A^T+BC-3A$.
 
 7. Em um sistema de calibração, as matrizes $A$ e $B$ representam ajustes feitos por dois estágios de processamento, enquanto $C$ representa uma transformação entre sistemas de coordenadas:
@@ -476,7 +474,7 @@ Determine a matriz resultante de $A+B^T C-3A$. O resultado é uma combinação d
 
 ## Lista de Exercícios {.questions}
 
-8. Determine a inversa da matriz abaixo utilizando a matriz dos cofatores. Verifique primeiro se ela é invertível.
+8. Determine a inversa da matriz abaixo utilizando o PIOPE.
 $$
 A=
 \begin{bmatrix}
@@ -491,8 +489,8 @@ $$
 A=
 \begin{bmatrix}
 2 & 1 & 0\\
-1 & 1 & 1\\
-0 & 1 & 2
+1 & -1 & 1\\
+2 & 3 & 1
 \end{bmatrix}.
 $$
 Determine $A^{-1}$ pelo PIOPE e escreva como calcular as grandezas de entrada a partir das leituras dos sensores.
