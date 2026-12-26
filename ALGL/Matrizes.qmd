@@ -268,7 +268,16 @@ Se não for possível transformar $A$ em $I_n$, então $A$ não é invertível.
 
 :::
 
+Por Exemplo
+
+| Para inverter a matriz $A$ | $\rightarrow$ | Monte a matriz $[A\|I]$ |
+|---|---|--|
+| $A=\begin{bmatrix} 1 & 2 & 3\\ 2 & 5 & 7\\ 1 & 2 & 2 \end{bmatrix}$| |$\left[\begin{array}{ccc\|ccc} 1 & 2 & 3 & 1 & 0 & 0\\ 2 & 5 & 7 & 0 & 1 & 0\\ 1 & 2 & 2 & 0 & 0 & 1 \end{array}\right]$|
+
+
 ## Exemplo do Processo de Inversão
+
+<br>
 
 $$
 \left[\begin{array}{ c c c|c c c }
@@ -314,7 +323,42 @@ $$
 
 ## Modelos de questões {.questions}
 
-Exercícios e questões-modelo.
+::: {.incremental}
+
+- Dadas algumas matrizes, efetue operações compostas envolvendo soma, subtração, multiplicação por escalar, transposta e multiplicação de matrizes.
+- Dada uma matriz invertível, determine sua matriz inversa.
+- Determine se duas matrizes são iguais, verificando seus elementos correspondentes.
+- Determine o valor de um parâmetro para que uma matriz seja invertível.
+- Verifique se duas matrizes são inversas uma da outra.
+
+:::
+
+## Exemplo 1
+
+Considere as matrizes
+
+$$
+A=\begin{bmatrix}
+1 & 2\\
+-1 & 3
+\end{bmatrix},
+\qquad
+B=\begin{bmatrix}
+2 & 0\\
+4 & -1
+\end{bmatrix},
+\qquad
+C=\begin{bmatrix}
+1 & -2\\
+0 & 2
+\end{bmatrix}.
+$$
+
+Calcule a matriz
+
+$$
+(A+B)^T C-2A.
+$$
 
 
 ## Referências
