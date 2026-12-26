@@ -363,7 +363,7 @@ $$
 
 ## Exemplo 2 {.questions}
 
-Determine a matriz inversa de
+Determine a matriz inversa pelo PIOPE de
 
 $$
 A=
@@ -371,14 +371,12 @@ A=
 1 & 2 & 0\\
 0 & 1 & 1\\
 2 & 0 & 1
-\end{bmatrix},
+\end{bmatrix}.
 $$
-
-utilizando a matriz dos cofatores. Verifique que $A$ é invertível antes de calcular $A^{-1}$.
 
 ## Exemplo 3 {.questions}
 
-Determine os valores de $p$, $q$, $r$ e $s$ para que as matrizes a seguir sejam iguais. Em seguida, verifique a igualdade comparando todos os elementos correspondentes.
+Determine os valores de $p$, $q$, $r$ e $s$ para que as matrizes a seguir sejam iguais.
 
 $$
 \begin{bmatrix}
@@ -396,7 +394,8 @@ $$
 
 ## Exemplo 4 {.questions}
 
-Determine todos os valores reais de $\lambda$ para os quais a matriz $A(\lambda)$ é invertível. Justifique sua resposta calculando e fatorando $\det(A(\lambda))$.
+Determine todos os valores reais de $\lambda$ para os quais a matriz $A(\lambda)$ é invertível.
+Use operações elementares para triangulizar a matriz $A$.
 
 $$
 A(\lambda)=
@@ -426,6 +425,152 @@ B=
 0 & 0 & 1
 \end{bmatrix}.
 $$
+
+## Lista de Exercícios {.questions}
+
+6. Considere as matrizes
+
+$$
+A=
+\begin{bmatrix}
+1 & 2\\
+-1 & 3
+\end{bmatrix},
+\qquad
+B=
+\begin{bmatrix}
+2 & 0\\
+4 & -1
+\end{bmatrix},
+\qquad
+C=
+\begin{bmatrix}
+1 & -2\\
+0 & 2
+\end{bmatrix}.
+$$
+
+Calcule $(A+B)^T C-2A$.
+
+7. Em um sistema de calibração, as matrizes $A$ e $B$ representam ajustes feitos por dois estágios de processamento, enquanto $C$ representa uma transformação entre sistemas de coordenadas:
+
+$$
+A=
+\begin{bmatrix}
+1 & 0\\
+2 & 1
+\end{bmatrix},
+\qquad
+B=
+\begin{bmatrix}
+0 & 1\\
+-1 & 2
+\end{bmatrix},
+\qquad
+C=
+\begin{bmatrix}
+0 & -1\\
+1 & 0
+\end{bmatrix}.
+$$
+
+Determine a matriz resultante de $(A+B)^T C-2A$ e interprete o resultado como a combinação dos ajustes e da transformação de coordenadas.
+
+## Lista de Exercícios {.questions}
+
+8. Determine a inversa da matriz abaixo utilizando a matriz dos cofatores. Verifique primeiro se ela é invertível.
+
+$$
+A=
+\begin{bmatrix}
+1 & 2 & 0\\
+0 & 1 & 1\\
+2 & 0 & 1
+\end{bmatrix}.
+$$
+
+9. Um sistema de sensores relaciona três grandezas físicas de entrada, reunidas no vetor $x$, às leituras dos sensores, reunidas no vetor $y$, por meio da equação $y=Ax$, em que
+
+$$
+A=
+\begin{bmatrix}
+2 & 1 & 0\\
+1 & 1 & 1\\
+0 & 1 & 2
+\end{bmatrix}.
+$$
+
+Determine $A^{-1}$ pela matriz dos cofatores e escreva como calcular as grandezas de entrada a partir das leituras dos sensores.
+
+## Lista de Exercícios {.questions}
+
+10. Determine todos os valores reais de $\lambda$ para os quais a matriz abaixo é invertível. Justifique calculando e fatorando seu determinante.
+
+$$
+A(\lambda)=
+\begin{bmatrix}
+\lambda & 1 & 1\\
+1 & \lambda & 1\\
+1 & 1 & \lambda
+\end{bmatrix}.
+$$
+
+
+11. A matriz de rigidez normalizada de um sistema mecânico é dada por
+
+$$
+K(\lambda)=
+\begin{bmatrix}
+\lambda & 1 & 0\\
+1 & \lambda & 1\\
+0 & 1 & \lambda
+\end{bmatrix},
+$$
+
+em que $\lambda$ representa um parâmetro associado à rigidez dos componentes. Determine para quais valores de $\lambda$ a matriz é invertível. Explique o que a não invertibilidade pode indicar sobre a possibilidade de determinar unicamente os deslocamentos a partir das forças aplicadas.
+
+## Lista de Exercícios {.questions}
+
+12. Verifique se as matrizes $A$ e $B$ são inversas uma da outra. Justifique calculando $AB$ e $BA$.
+
+$$
+A=
+\begin{bmatrix}
+1 & 1 & 0\\
+0 & 1 & 1\\
+0 & 0 & 1
+\end{bmatrix},
+\qquad
+B=
+\begin{bmatrix}
+1 & -1 & 1\\
+0 & 1 & -1\\
+0 & 0 & 1
+\end{bmatrix}.
+$$
+
+13. Em um sistema de coordenadas, a matriz $A$ transforma as coordenadas de um vetor do referencial local para o referencial global:
+
+$$
+A=
+\begin{bmatrix}
+0 & -1\\
+1 & 0
+\end{bmatrix}.
+$$
+
+Um técnico propõe que a transformação inversa seja representada por
+
+$$
+B=
+\begin{bmatrix}
+0 & 1\\
+-1 & 0
+\end{bmatrix}.
+$$
+
+Verifique se $B$ desfaz a transformação $A$, calculando $AB$ e $BA$. Interprete os resultados no contexto da conversão entre os dois referenciais.
+
 
 ## Referências
 
