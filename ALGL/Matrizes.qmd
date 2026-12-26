@@ -333,7 +333,7 @@ $$
 
 :::
 
-## Exemplo 1
+## Exemplo 1 {.questions}
 
 Considere as matrizes
 
@@ -360,6 +360,72 @@ $$
 (A+B)^T C-2A.
 $$
 
+
+## Exemplo 2 {.questions}
+
+Determine a matriz inversa de
+
+$$
+A=
+\begin{bmatrix}
+1 & 2 & 0\\
+0 & 1 & 1\\
+2 & 0 & 1
+\end{bmatrix},
+$$
+
+utilizando a matriz dos cofatores. Verifique que $A$ é invertível antes de calcular $A^{-1}$.
+
+## Exemplo 3 {.questions}
+
+Determine os valores de $p$, $q$, $r$ e $s$ para que as matrizes a seguir sejam iguais. Em seguida, verifique a igualdade comparando todos os elementos correspondentes.
+
+$$
+\begin{bmatrix}
+p+q & 2r-s & p-r\\
+q+s & 3p-r & 2q+s\\
+r+s & p-2q & 2r+q
+\end{bmatrix}
+=
+\begin{bmatrix}
+3 & -5 & 2\\
+5 & 4 & 7\\
+2 & -3 & 0
+\end{bmatrix}.
+$$
+
+## Exemplo 4 {.questions}
+
+Determine todos os valores reais de $\lambda$ para os quais a matriz $A(\lambda)$ é invertível. Justifique sua resposta calculando e fatorando $\det(A(\lambda))$.
+
+$$
+A(\lambda)=
+\begin{bmatrix}
+\lambda & 1 & 1\\
+1 & \lambda & 1\\
+1 & 1 & \lambda
+\end{bmatrix}.
+$$
+
+## Exemplo 5 {.questions}
+
+Verifique se as matrizes $A$ e $B$ são inversas uma da outra. Justifique sua resposta calculando os produtos $AB$ e $BA$.
+
+$$
+A=
+\begin{bmatrix}
+1 & 1 & 0\\
+0 & 1 & 1\\
+0 & 0 & 1
+\end{bmatrix},
+\qquad
+B=
+\begin{bmatrix}
+1 & -1 & 1\\
+0 & 1 & -1\\
+0 & 0 & 1
+\end{bmatrix}.
+$$
 
 ## Referências
 
