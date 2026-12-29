@@ -1,0 +1,120 @@
+---
+title: "Determinante, Posto e Traço de uma Matriz"
+subtitle: "Os números de uma Matriz"
+author: "Prof.Dr. Armando Handaya"
+
+format:
+  revealjs:
+    width: 1600
+    height: 900
+    theme: default
+    css: 
+      - ../assets/css/madrid-beamer.css
+      - ../assets/css/rolagem.css
+    footer: '<span class="madrid-footer-left">ahand@ifsp.edu.br</span><span class="madrid-footer-center">GRUALGL</span><span class="madrid-footer-right"></span>'
+    slide-number: true
+    controls: true
+    progress: true
+    logo: ../assets/img/LogoIFvazado.png
+    transition: slide
+    center: false
+---
+
+## Determinante {.theory}
+
+Definição geral
+
+::: {.propriedade}
+
+Seja $A=(a_{ij})$ uma matriz quadrada de ordem $n$. Seu determinante é definido por
+
+$$
+\det(A)=
+\sum_{\sigma\in S_n}
+\operatorname{sgn}(\sigma)
+\prod_{i=1}^{n} a_{i,\sigma(i)},
+$$
+
+em que:
+
+- $S_n$ é o conjunto de todas as permutações de $\{1,2,\ldots,n\}$;
+- $\operatorname{sgn}(\sigma)=+1$ se $\sigma$ é uma permutação par, e $\operatorname{sgn}(\sigma)=-1$ se é ímpar.
+
+:::
+
+## Permutações e Caso $n=2$
+
+Uma **permutação** de um conjunto é uma rearrumação de seus elementos. Para o conjunto $\{1,2,\ldots,n\}$, uma permutação é uma função bijetora
+
+$$
+\sigma:\{1,2,\ldots,n\}\longrightarrow\{1,2,\ldots,n\}.
+$$
+
+O conjunto de todas essas permutações é indicado por $S_n$. Ele contém $n!$ permutações.
+
+Por exemplo, se $n=2$, o conjunto $\{1,2\}$ tem duas permutações
+
+$$
+\begin{bmatrix}
+1&2\\
+2&1
+\end{bmatrix}
+\begin{matrix}
+&+\\
+&-
+\end{matrix}
+$$
+
+e o determinante da matriz
+
+$$
+A=\begin{bmatrix}
+a_{11}&a_{12}\\
+a_{21}&a_{22}
+\end{bmatrix}
+$$
+
+é dada pela somatória
+
+$$det(A)=+a_{1\mathbf{1}}a_{2\mathbf{2}}-a_{1\mathbf{2}}a_{2\mathbf{1}}$$
+
+## Quando $n=3$
+Para $n=3$ o conjunto $\{1,2,3\}$ tem 6 permutações
+
+$$
+\begin{bmatrix}
+1&2&3\\
+1&3&2\\
+2&1&3\\
+2&3&1\\
+3&1&2\\
+3&2&1
+\end{bmatrix}
+\begin{matrix}
+&+\\
+&-\\
+&+\\
+&-\\
+&+\\
+&-
+\end{matrix}
+$$
+
+e o determinante da matriz
+
+$$
+B=\begin{bmatrix}
+b_{11}&b_{12}&b_{13}\\
+b_{21}&b_{22}&b_{23}\\
+b_{31}&b_{32}&b_{33}
+\end{bmatrix}
+$$
+
+é dada pela somatória
+
+$$ \begin{array}{l}
+det( B) =+b_{1\mathbf{1}} b_{2\mathbf{2}} b_{3\mathbf{3}} -b_{1\mathbf{1}} b_{2\mathbf{3}} b_{3\mathbf{2}} +b_{1\mathbf{2}} b_{2\mathbf{1}} b_{3\mathbf{3}}\\
+\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ -b_{1\mathbf{2}} b_{2\mathbf{3}} b_{3\mathbf{1}} +b_{1\mathbf{3}} b_{2\mathbf{1}} b_{3\mathbf{2}} -b_{1\mathbf{3}} b_{2\mathbf{2}} b_{3\mathbf{1}}
+\end{array}
+$$
+
