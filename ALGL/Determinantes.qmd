@@ -497,7 +497,7 @@ $$
 
 O traço é definido apenas para matrizes quadradas; o posto é definido para qualquer matriz.
 
-## Matrizes na engenharia {.applications background-image="imagens/slide-1.png" background-size="cover" background-opacity="0.75"}
+## Matrizes na engenharia {.applications background-image="../assets/img/slide-1.png" background-size="cover" background-opacity="0.75"}
 
 Matrizes são usadas para representar sistemas mecânicos, circuitos, sensores, estruturas e modelos de controle.
 
@@ -507,7 +507,7 @@ Três propriedades ajudam a analisar esses sistemas:
 - **Posto:** mede quantas relações ou informações independentes existem.
 - **Traço:** soma os elementos da diagonal principal e pode resumir propriedades do sistema.
 
-## Determinante: equilíbrio de estruturas {.applications background-image="imagens/slide-2.png" background-size="cover" background-opacity="0.75"}
+## Determinante: equilíbrio de estruturas {.applications background-image="../assets/img/slide-2.png" background-size="cover" background-opacity="0.75"}
 
 Em um modelo estrutural linear, o equilíbrio pode ser escrito como
 $$
@@ -529,7 +529,7 @@ $$
 
 Se $K$ for singular, o modelo pode indicar que a estrutura possui um mecanismo ou uma restrição insuficiente.
 
-## Determinante: transformações e deformações {.applications background-image="imagens/slide-3.png" background-size="cover" background-opacity="0.75"}
+## Determinante: transformações e deformações {.applications background-image="../assets/img/slide-3.png" background-size="cover" background-opacity="0.75"}
 
 O determinante da matriz jacobiana de uma transformação descreve como ela altera localmente áreas ou volumes.
 
@@ -542,7 +542,7 @@ Em duas dimensões, $|\det(J_F)|$ é o fator local de escala de área. Em três 
 
 Essa ideia é usada, por exemplo, em análise de deformações, mecânica dos sólidos e métodos numéricos aplicados à engenharia.
 
-## Posto: sensores e reconstrução de variáveis {.applications background-image="imagens/slide-4.png" background-size="cover" background-opacity="0.75"}
+## Posto: sensores e reconstrução de variáveis {.applications background-image="../assets/img/slide-4.png" background-size="cover" background-opacity="0.75"}
 
 Considere um sistema com três variáveis desconhecidas $x_1,x_2,x_3$ e duas medições:
 $$
@@ -558,7 +558,7 @@ Como $\operatorname{posto}(H)=2$, as duas medições fornecem apenas duas relaç
 
 Na engenharia, o posto ajuda a avaliar se a quantidade e a disposição dos sensores são suficientes para reconstruir o estado de um sistema.
 
-## Traço: variabilidade total dos sensores {.applications background-image="imagens/slide-5.png" background-size="cover" background-opacity="0.75"}
+## Traço: variabilidade total dos sensores {.applications background-image="../assets/img/slide-5.png" background-size="cover" background-opacity="0.75"}
 
 A matriz de covariância resume as variâncias e correlações dos erros de medição. A soma das variâncias aparece no traço.
 
@@ -577,14 +577,40 @@ $$
 
 Esse valor representa a variabilidade total associada às duas medições. O traço da matriz de covariância é usado em análise de ruído, estimação e monitoramento de sensores.
 
-## Resumo das aplicações {.applications background-image="imagens/slide-6.png" background-size="cover" background-opacity="0.18"}
+## Resumo das aplicações {.applications background-image="../assets/img/slide-6.png" background-size="cover" background-opacity="0.18"}
 
-| Conceito | Pergunta de engenharia | Aplicação |
-|---|---|---|
-| Determinante | O sistema linear tem solução única? | Equilíbrio estrutural e rigidez |
-| Determinante | Como a transformação altera áreas ou volumes? | Deformações e mudanças de coordenadas |
-| Posto | As medições trazem informação independente suficiente? | Sensores e reconstrução do estado |
-| Traço | Qual é a variabilidade total das medições? | Ruído e análise de sensores |
+<table class="tabela-marrom">
+  <thead>
+    <tr>
+      <th>Conceito</th>
+      <th>Pergunta de engenharia</th>
+      <th>Aplicação</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Determinante</td>
+      <td>O sistema tem solução única?</td>
+      <td>Equilíbrio estrutural</td>
+    </tr>
+    <tr>
+      <td>Determinante</td>
+      <td>Como a transformação altera áreas ou volumes?</td>
+      <td>Análise de deformações</td>
+    </tr>
+    <tr>
+      <td>Posto</td>
+      <td>As medições são independentes e suficientes?</td>
+      <td>Sensores e reconstrução do estado</td>
+    </tr>
+    <tr>
+      <td>Traço</td>
+      <td>Qual é a variabilidade total das medições?</td>
+      <td>Análise de ruído em sensores</td>
+    </tr>
+  </tbody>
+</table>
+
 
 Essas ferramentas ajudam a verificar se os modelos são solucionáveis, se os dados são suficientes e como resumir propriedades importantes de um sistema.
 
