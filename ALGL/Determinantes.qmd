@@ -346,24 +346,18 @@ Se $C_{ij}$ é o cofator do elemento $a_{ij}$, então
 $$
 \operatorname{adj}(A)_{ij}=C_{ji}.
 $$
-
 No produto $A\operatorname{adj}(A)$, cada elemento $(i,j)$ é dado por
-
 $$
 \sum_{k=1}^n a_{ik}C_{jk}.
 $$
-
 - Se $i=j$ essa somatória dá $\det(A)$ pela expansão de Laplace. 
-- Se $i\ne j$ o resultado dá 0, pois corresponde a determinante de matrizes com duas linhas iguais (veja slide seguinte). 
-
+- Se $i\ne j$ o resultado dá 0, pois corresponde a determinante de matrizes com duas linhas iguais. 
 Portanto,
 $$
 A\operatorname{adj}(A)=\det(A)I.
 $$
 Como $\det(A)\neq 0$, dividindo ambos os lados por $\det(A)$, obtemos
-$$
-A^{-1}=\frac{\operatorname{adj}(A)}{\det(A)}.
-$$
+$A^{-1}=\frac{\operatorname{adj}(A)}{\det(A)}.$
 
 ## Caso $\quad i\ne j$
 
@@ -373,7 +367,7 @@ $$\operatorname{det}(B)=\sum_{k=1}^n b_{jk} D_{jk}$$ onde $D_{jk}$ é o cofator 
 - Para calcular o cofator $(j,k)$ descartamos a linha $j$ e coluna $k$. Como a diferença de $A$ e $B$ é exatamente a linha $j$ esse descarte torna a matriz menor de $A$ igual à matriz menor de $B$. Logo $D_{jk}=C_{jk}.$ Assim temos
 $$\underbrace{\operatorname{det}(B)}_0=\sum_{k=1}^n a_{ik} C_{jk}.$$
 
-## Exemplo: determinante e cofatores
+## Exemplo:
 
 Considere
 $$
@@ -400,6 +394,33 @@ C=\begin{pmatrix}
 2&-1&1
 \end{pmatrix}.
 $$
+
+## Cálculo da matriz dos cofatores
+
+Usamos $C_{ij}=(-1)^{i+j}M_{ij}$, em que $M_{ij}$ é o determinante que sobra ao eliminar a linha $i$ e a coluna $j$:
+$$
+\begin{aligned}
+C_{11}&=+\begin{vmatrix}1&1\\0&1\end{vmatrix}=1, &
+C_{12}&=-\begin{vmatrix}0&1\\2&1\end{vmatrix}=2, &
+C_{13}&=+\begin{vmatrix}0&1\\2&0\end{vmatrix}=-2,\\[4pt]
+C_{21}&=-\begin{vmatrix}2&0\\0&1\end{vmatrix}=-2, &
+C_{22}&=+\begin{vmatrix}1&0\\2&1\end{vmatrix}=1, &
+C_{23}&=-\begin{vmatrix}1&2\\2&0\end{vmatrix}=4,\\[4pt]
+C_{31}&=+\begin{vmatrix}2&0\\1&1\end{vmatrix}=2, &
+C_{32}&=-\begin{vmatrix}1&0\\0&1\end{vmatrix}=-1, &
+C_{33}&=+\begin{vmatrix}1&2\\0&1\end{vmatrix}=1.
+\end{aligned}
+$$
+
+Logo, a matriz dos cofatores é
+$$
+C=\begin{pmatrix}
+1&2&-2\\
+-2&1&4\\
+2&-1&1
+\end{pmatrix}.
+$$
+
 
 ## Matriz adjunta e inversa
 
@@ -431,6 +452,43 @@ A^{-1}=\frac15
 \end{pmatrix}
 }.
 $$
+
+## Posto de uma matriz
+
+O **posto** de uma matriz $A$, denotado por $\operatorname{posto}(A)$ ou $\operatorname{rank}(A)$, é o número máximo de linhas ou colunas linearmente independentes.
+
+De forma equivalente, é a ordem do maior menor quadrado de $A$ cujo determinante é diferente de zero.
+
+**Exemplo:**
+$$
+A=\begin{pmatrix}
+1&2\\
+2&4
+\end{pmatrix}
+\quad\Longrightarrow\quad
+\operatorname{posto}(A)=1,
+$$
+pois a segunda linha é o dobro da primeira.
+
+## Traço de uma matriz
+
+O **traço** de uma matriz quadrada $A$, denotado por $\operatorname{tr}(A)$, é a soma dos elementos da diagonal principal:
+$$
+\operatorname{tr}(A)=\sum_{i=1}^{n}a_{ii}.
+$$
+
+**Exemplo:**
+$$
+B=\begin{pmatrix}
+3&1&0\\
+2&-1&4\\
+0&5&6
+\end{pmatrix}
+\quad\Longrightarrow\quad
+\operatorname{tr}(B)=3+(-1)+6=8.
+$$
+
+O traço é definido apenas para matrizes quadradas; o posto é definido para qualquer matriz.
 
 
 ## Referências
