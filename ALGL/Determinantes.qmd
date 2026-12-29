@@ -157,9 +157,11 @@ $$
 (4,3,2,1)&+
 \end{matrix}
 \end{array}
+\vspace{-.5cm}
 $$
 e o determinante é dado por
 $$
+\vspace{-.5cm}
 \det\begin{pmatrix}
 a_{1} & a_{2} & a_{3} & a_{4}\\
 b_{1} & b_{2} & b_{3} & b_{4}\\
@@ -234,27 +236,23 @@ L_3-2L_2
 \end{bmatrix}
 $$
 
-\vspace{-0.5em}
+\vspace{-0.5cm}
 Como na primeira operação a linha 2 foi multiplicada por 2, ($k=2$) e não houve nenhuma permutação de linhas ($p=0$), então
-\vspace{-0.5em}
+\vspace{-0.5cm}
 $$
 \det A = \frac{(-1)^0}{2} (2 \cdot 1 \cdot -1)= -1.
 $$
 
-## Determinante pelo método dos cofatores (Expansão de Laplace)
+
+## Determinante pelo método dos cofatores
 
 O método dos cofatores, também chamado de **expansão de Laplace**, calcula o determinante de uma matriz quadrada expandindo-o por uma linha ou por uma coluna.
-
 A ideia é reduzir o cálculo de um determinante de ordem $n$ a determinantes de ordem $n-1$.
 
-> Menor de um elemento
-> Seja $A=(a_{ij})$ uma matriz quadrada de ordem $n$.
-> O **menor** $M_{ij}$ associado ao elemento $a_{ij}$ é o determinante da matriz obtida ao retirar de $A$ a linha $i$ e a coluna $j$.
-
-> Cofator de um elemento
-> O **cofator** $C_{ij}$ associado ao elemento $a_{ij}$ é definido por
+> **Cofator de um elemento**. O **cofator** $C_{ij}$ associado ao elemento $a_{ij}$ é definido por
 > $$C_{ij}=(-1)^{i+j}M_{ij}.$$
-> O fator $(-1)^{i+j}$ determina o sinal do cofator.
+> O fator $(-1)^{i+j}$ determina o sinal do cofator e $M_{ij}$, chamado **menor** associado ao elemento $a_{ij}$, 
+é o determinante da matriz obtida de $A$ eliminando a linha $i$ e a coluna $j$.
 
 Os sinais dos cofatores seguem um padrão alternado, começando com sinal positivo na primeira posição:
 
@@ -268,32 +266,18 @@ $$
 \end{bmatrix}
 $$
 
-## Expansão por uma linha
+## Expansão por uma linha ou coluna específica
 
 Escolhida a linha $i$, o determinante é calculado por
 
 $$
-\det(A)=\sum_{j=1}^{n} a_{ij}C_{ij}.
+\det(A)=\sum_{j=1}^{n} a_{ij}C_{ij} =\sum_{j=1}^{n} a_{ij}(-1)^{i+j}M_{ij}.
 $$
-
-Como $C_{ij}=(-1)^{i+j}M_{ij}$, também podemos escrever
-
-$$
-\det(A)=\sum_{j=1}^{n} a_{ij}(-1)^{i+j}M_{ij}.
-$$
-
-## Expansão por uma coluna
 
 Escolhida a coluna $j$, o determinante pode ser calculado por
 
 $$
-\det(A)=\sum_{i=1}^{n} a_{ij}C_{ij}.
-$$
-
-Equivalentemente,
-
-$$
-\det(A)=\sum_{i=1}^{n} a_{ij}(-1)^{i+j}M_{ij}.
+\det(A)=\sum_{i=1}^{n} a_{ij}C_{ij} =\sum_{i=1}^{n} a_{ij}(-1)^{i+j}M_{ij}.
 $$
 
 O resultado é o mesmo, independentemente da linha ou da coluna escolhida.
@@ -304,9 +288,7 @@ Na prática, costuma-se escolher uma linha ou coluna com muitos zeros.
 
 Os termos correspondentes aos elementos iguais a zero não contribuem para a soma, o que pode tornar o cálculo mais simples.
 
-## Expansão de uma matriz $3 \times 3$
-
-Considere a matriz
+Exemplo. Considere a matriz
 
 $$
 A=
@@ -342,20 +324,6 @@ a_{31} & a_{32}
 \end{vmatrix}.
 \end{aligned}
 $$
-
-## Determinante de uma matriz $2 \times 2$
-
-Cada determinante $2 \times 2$ que aparece na expansão é calculado pela regra
-
-$$
-\begin{vmatrix}
-a & b\\
-c & d
-\end{vmatrix}
-=ad-bc.
-$$
-
-Assim, a expansão por cofatores reduz o cálculo a determinantes menores, até chegar aos determinantes $2 \times 2$.
 
 
 ## Referências
