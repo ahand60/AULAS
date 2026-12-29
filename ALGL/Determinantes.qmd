@@ -350,14 +350,13 @@ No produto $A\operatorname{adj}(A)$, cada elemento $(i,j)$ é dado por
 $$
 \sum_{k=1}^n a_{ik}C_{jk}.
 $$
-- Se $i=j$ essa somatória dá $\det(A)$ pela expansão de Laplace. 
-- Se $i\ne j$ o resultado dá 0, pois corresponde a determinante de matrizes com duas linhas iguais. 
+Se $i=j$ essa somatória dá $\det(A)$ pela expansão de Laplace. Se $i\ne j$ o resultado dá 0, pois corresponde a determinante de matrizes com duas linhas iguais. 
 Portanto,
 $$
 A\operatorname{adj}(A)=\det(A)I.
 $$
 Como $\det(A)\neq 0$, dividindo ambos os lados por $\det(A)$, obtemos
-$A^{-1}=\frac{\operatorname{adj}(A)}{\det(A)}.$
+$$A^{-1}=\frac{\operatorname{adj}(A)}{\det(A)}.$$
 
 ## Caso $\quad i\ne j$
 
@@ -455,9 +454,13 @@ $$
 
 ## Posto de uma matriz
 
+::: {.propriedade}
 O **posto** de uma matriz $A$, denotado por $\operatorname{posto}(A)$ ou $\operatorname{rank}(A)$, é o número máximo de linhas ou colunas linearmente independentes.
+:::
 
 De forma equivalente, é a ordem do maior menor quadrado de $A$ cujo determinante é diferente de zero.
+
+<br>
 
 **Exemplo:**
 $$
@@ -472,10 +475,14 @@ pois a segunda linha é o dobro da primeira.
 
 ## Traço de uma matriz
 
+::: {.propriedade}
 O **traço** de uma matriz quadrada $A$, denotado por $\operatorname{tr}(A)$, é a soma dos elementos da diagonal principal:
 $$
 \operatorname{tr}(A)=\sum_{i=1}^{n}a_{ii}.
 $$
+:::
+
+<br>
 
 **Exemplo:**
 $$
@@ -489,6 +496,97 @@ B=\begin{pmatrix}
 $$
 
 O traço é definido apenas para matrizes quadradas; o posto é definido para qualquer matriz.
+
+## Matrizes na engenharia {.applications}
+
+Matrizes são usadas para representar sistemas mecânicos, circuitos, sensores, estruturas e modelos de controle.
+
+Três propriedades ajudam a analisar esses sistemas:
+
+- **Determinante:** indica se uma matriz quadrada é invertível.
+- **Posto:** mede quantas relações ou informações independentes existem.
+- **Traço:** soma os elementos da diagonal principal e pode resumir propriedades do sistema.
+
+## Determinante: equilíbrio de estruturas {.applications}
+
+Em um modelo estrutural linear, o equilíbrio pode ser escrito como
+$$
+Kx=f,
+$$
+em que $K$ é a matriz de rigidez, $x$ representa deslocamentos e $f$ representa as forças aplicadas.
+
+Se $\det(K)\neq 0$, há uma única solução para os deslocamentos, dado o vetor de forças.
+
+Por exemplo:
+$$
+K=\begin{pmatrix}
+2&-1\\
+-1&2
+\end{pmatrix},
+\qquad
+\det(K)=4-1=3\neq 0.
+$$
+
+Se $K$ for singular, o modelo pode indicar que a estrutura possui um mecanismo ou uma restrição insuficiente.
+
+## Determinante: transformações e deformações {.applications}
+
+O determinante da matriz jacobiana de uma transformação descreve como ela altera localmente áreas ou volumes.
+
+Para uma transformação $F$, sua matriz jacobiana é
+$$
+J_F=\left[\frac{\partial F_i}{\partial x_j}\right].
+$$
+
+Em duas dimensões, $|\det(J_F)|$ é o fator local de escala de área. Em três dimensões, $|\det(J_F)|$ é o fator local de escala de volume.
+
+Essa ideia é usada, por exemplo, em análise de deformações, mecânica dos sólidos e métodos numéricos aplicados à engenharia.
+
+## Posto: sensores e reconstrução de variáveis {.applications}
+
+Considere um sistema com três variáveis desconhecidas $x_1,x_2,x_3$ e duas medições:
+$$
+y=Hx,
+\qquad
+H=\begin{pmatrix}
+1&0&1\\
+0&1&1
+\end{pmatrix}.
+$$
+
+Como $\operatorname{posto}(H)=2$, as duas medições fornecem apenas duas relações independentes. Portanto, não é possível determinar unicamente as três variáveis sem informação adicional.
+
+Na engenharia, o posto ajuda a avaliar se a quantidade e a disposição dos sensores são suficientes para reconstruir o estado de um sistema.
+
+## Traço: variabilidade total dos sensores {.applications}
+
+A matriz de covariância resume as variâncias e correlações dos erros de medição. A soma das variâncias aparece no traço.
+
+Por exemplo, se
+$$
+\Sigma=
+\begin{pmatrix}
+0{,}04&0\\
+0&0{,}09
+\end{pmatrix},
+$$
+então
+$$
+\operatorname{tr}(\Sigma)=0{,}04+0{,}09=0{,}13.
+$$
+
+Esse valor representa a variabilidade total associada às duas medições. O traço da matriz de covariância é usado em análise de ruído, estimação e monitoramento de sensores.
+
+## Resumo das aplicações {.applications}
+
+| Conceito | Pergunta de engenharia | Aplicação |
+|---|---|---|
+| Determinante | O sistema linear tem solução única? | Equilíbrio estrutural e rigidez |
+| Determinante | Como a transformação altera áreas ou volumes? | Deformações e mudanças de coordenadas |
+| Posto | As medições trazem informação independente suficiente? | Sensores e reconstrução do estado |
+| Traço | Qual é a variabilidade total das medições? | Ruído e análise de sensores |
+
+Essas ferramentas ajudam a verificar se os modelos são solucionáveis, se os dados são suficientes e como resumir propriedades importantes de um sistema.
 
 
 ## Referências
