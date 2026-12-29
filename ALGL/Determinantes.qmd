@@ -50,7 +50,7 @@ $$
 
 O conjunto de todas essas permutações é indicado por $S_n$. Ele contém $n!$ permutações.
 
-## Caso  $n=2$
+## Caso $\quad n=2$
 
 Por exemplo, se $n=2$, o conjunto $\{1,2\}$ tem duas permutações
 
@@ -79,7 +79,7 @@ $$
 $$det(A)=+a_1 b_2-a_2 b_1$$
 
 
-## Quando $n=3$
+## Caso $\quad n=3$
 Para $n=3$ o conjunto $\{1,2,3\}$ tem 6 permutações
 
 $$
@@ -101,24 +101,18 @@ $$
 \end{matrix}
 $$
 
-e o determinante da matriz
+e o determinante é dado por
 
 $$
-B=\begin{bmatrix}
+\det\begin{pmatrix}
 a_1&a_2&a_3\\
 b_1&b_2&b_3\\
 c_1&c_2&c_3
-\end{bmatrix}
-$$
-
-é dada pela somatória
-
-$$
-det(B)=
+\end{pmatrix}=
 +a_1 b_2 c_3 -a_1 b_3 c_2 -a_2 b_1 c_3+a_2 b_3 c_1 +a_3 b_1 c_2 -a_3 b_2 c_1
 $$
 
-## Caso $n=4$
+## Caso $\quad n=4$
 
 Para $n=4$ o conjunto $\{1,2,3,4\}$ tem 24 permutações
 
@@ -162,9 +156,8 @@ $$
 \end{array}
 $$
 
-e o determinante da matriz seguinte é dada por 
 $$
-det\begin{pmatrix}
+\det\begin{pmatrix}
 a_{1} & a_{2} & a_{3} & a_{4}\\
 b_{1} & b_{2} & b_{3} & b_{4}\\
 c_{1} & c_{2} & c_{3} & c_{4}\\
