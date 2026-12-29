@@ -43,8 +43,8 @@ matemáticas, gráficos e recursos computacionais.
 | Unidade | Conteúdo |
 |:--|:--|
 | 01 | Matrizes e Operações matriciais|
-| 02 | Determinantes |
-| 03 | Determinantes |
+| 02 | Determinantes, Posto e Traço |
+| 03 | Sistemas Lineares |
 | 04 | Espaços vetoriais |
 | 05 | Subespaços vetoriais |
 | 06 | Combinações lineares e independência linear |

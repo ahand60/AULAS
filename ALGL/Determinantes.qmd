@@ -1,5 +1,5 @@
 ---
-title: "Determinante, Posto e Traço de uma Matriz"
+title: "Determinante, Posto e Traço"
 subtitle: "Os números de uma Matriz"
 author: "Prof.Dr. Armando Handaya"
 
@@ -42,15 +42,15 @@ em que:
 
 :::
 
-## Permutações e Caso $n=2$
-
-Uma **permutação** de um conjunto é uma rearrumação de seus elementos. Para o conjunto $\{1,2,\ldots,n\}$, uma permutação é uma função bijetora
+Uma **permutação** é uma reordenação de seus elementos. Para o conjunto $\{1,2,\ldots,n\}$, uma permutação é uma função bijetora
 
 $$
 \sigma:\{1,2,\ldots,n\}\longrightarrow\{1,2,\ldots,n\}.
 $$
 
 O conjunto de todas essas permutações é indicado por $S_n$. Ele contém $n!$ permutações.
+
+## Caso  $n=2$
 
 Por exemplo, se $n=2$, o conjunto $\{1,2\}$ tem duas permutações
 
@@ -115,10 +115,7 @@ $$
 
 $$
 det(B)=
-\begin{aligned}[c]
-&+a_1 b_2 c_3 -a_1 b_3 c_2 -a_2 b_1 c_3\\
-&+a_2 b_3 c_1 +a_3 b_1 c_2 -a_3 b_2 c_1
-\end{aligned}
++a_1 b_2 c_3 -a_1 b_3 c_2 -a_2 b_1 c_3+a_2 b_3 c_1 +a_3 b_1 c_2 -a_3 b_2 c_1
 $$
 
 ## Caso $n=4$
@@ -165,19 +162,14 @@ $$
 \end{array}
 $$
 
-e o determinante da matriz 
+e o determinante da matriz seguinte é dada por 
 $$
-C=\begin{bmatrix}
+det\begin{pmatrix}
 a_{1} & a_{2} & a_{3} & a_{4}\\
 b_{1} & b_{2} & b_{3} & b_{4}\\
 c_{1} & c_{2} & c_{3} & c_{4}\\
 d_{1} & d_{2} & d_{3} & d_{4}
-\end{bmatrix}
-$$
-
-é dado por
-$$
-det(C)
+\end{pmatrix}
 =\begin{aligned}[c]
  &+a_1b_2c_3d_4 + a_1b_3c_4d_2 + a_1b_4c_2d_3 + a_2b_1c_4d_3 \\
  &+ a_2b_3c_1d_4 + a_2b_4c_3d_1 + a_3b_1c_2d_4 + a_3b_2c_4d_1 \\
@@ -186,3 +178,19 @@ det(C)
  &- a_2b_3c_4d_1 - a_2b_4c_1d_3 - a_3b_1c_4d_2 - a_3b_2c_1d_4 \\
  &- a_3b_4c_2d_1 - a_4b_1c_2d_3 - a_4b_2c_3d_1 - a_4b_3c_1d_2
 \end{aligned}$$
+
+## Propriedades
+
+::: {.incremental}
+- $\det(A) = \det(A^t)$ 
+- Se $D$ é diagonal ou triangular, então
+$$
+\det(D) = d_{11}d_{22}\ldots d_{nn}.
+$$
+- Se $A$ tem uma linha ou coluna nula, $\det(A) = 0$. 
+- Se $A$ tem duas linhas ou colunas proporcionais, $\det(A) = 0$.
+- $\det(AB) = \det(A) \cdot \det(B)$.
+- Se $B$ é obtida de $A$ permutando duas linhas ou colunas, $\det(B)=-\det(A)$.
+- Se $B$ é obtida de $A$ multiplicando uma linha ou coluna por $k\neq 0$, então $\det(B) = k \, \det(A)$.
+- Se $B$ é obtida somando a uma linha ou coluna um múltiplo de outra linha ou coluna, $\det(B)=\det(A)$.
+:::
