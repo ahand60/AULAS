@@ -157,11 +157,9 @@ $$
 (4,3,2,1)&+
 \end{matrix}
 \end{array}
-\vspace{-.5cm}
 $$
 e o determinante é dado por
 $$
-\vspace{-.5cm}
 \det\begin{pmatrix}
 a_{1} & a_{2} & a_{3} & a_{4}\\
 b_{1} & b_{2} & b_{3} & b_{4}\\
@@ -195,7 +193,7 @@ $$
 
 :::
 
-# Determinante pelo Escalonamento
+## Determinante pelo Escalonamento
 
 ::: {.propriedade}
 Use operações elementares para levar $A$ à forma **triangular superior** $U$ :
@@ -235,10 +233,7 @@ L_3-2L_2
 0 & 0 & -1
 \end{bmatrix}
 $$
-
-\vspace{-0.5cm}
 Como na primeira operação a linha 2 foi multiplicada por 2, ($k=2$) e não houve nenhuma permutação de linhas ($p=0$), então
-\vspace{-0.5cm}
 $$
 \det A = \frac{(-1)^0}{2} (2 \cdot 1 \cdot -1)= -1.
 $$
@@ -249,7 +244,7 @@ $$
 O método dos cofatores, também chamado de **expansão de Laplace**, calcula o determinante de uma matriz quadrada expandindo-o por uma linha ou por uma coluna.
 A ideia é reduzir o cálculo de um determinante de ordem $n$ a determinantes de ordem $n-1$.
 
-> **Cofator de um elemento**. O **cofator** $C_{ij}$ associado ao elemento $a_{ij}$ é definido por
+> **Cofator de um elemento**. O cofator $C_{ij}$ associado ao elemento $a_{ij}$ é definido por
 > $$C_{ij}=(-1)^{i+j}M_{ij}.$$
 > O fator $(-1)^{i+j}$ determina o sinal do cofator e $M_{ij}$, chamado **menor** associado ao elemento $a_{ij}$, 
 é o determinante da matriz obtida de $A$ eliminando a linha $i$ e a coluna $j$.
@@ -284,9 +279,7 @@ O resultado é o mesmo, independentemente da linha ou da coluna escolhida.
 
 ## Escolha da linha ou coluna
 
-Na prática, costuma-se escolher uma linha ou coluna com muitos zeros.
-
-Os termos correspondentes aos elementos iguais a zero não contribuem para a soma, o que pode tornar o cálculo mais simples.
+Na prática, costuma-se escolher uma linha ou coluna com muitos zeros. Os termos correspondentes aos elementos iguais a zero não contribuem para a soma, o que pode tornar o cálculo mais simples.
 
 Exemplo. Considere a matriz
 
