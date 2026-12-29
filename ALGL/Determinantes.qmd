@@ -83,21 +83,24 @@ $$det(A)=+a_1 b_2-a_2 b_1$$
 Para $n=3$ o conjunto $\{1,2,3\}$ tem 6 permutações
 
 $$
-\begin{bmatrix}
+\left.
+\begin{matrix}
 1&2&3\\
 1&3&2\\
 2&1&3\\
 2&3&1\\
 3&1&2\\
 3&2&1
-\end{bmatrix}
+\end{matrix}
+\.
+\right|
 \begin{matrix}
-&+\\
-&-\\
-&-\\
-&+\\
-&+\\
-&-
++\\
+-\\
+-\\
++\\
++\\
+-\\
 \end{matrix}
 $$
 
@@ -155,7 +158,7 @@ $$
 \end{matrix}
 \end{array}
 $$
-
+e o determinante é dado por
 $$
 \det\begin{pmatrix}
 a_{1} & a_{2} & a_{3} & a_{4}\\
@@ -175,15 +178,199 @@ d_{1} & d_{2} & d_{3} & d_{4}
 ## Propriedades
 
 ::: {.incremental}
-- $\det(A) = \det(A^t)$ 
-- Se $D$ é diagonal ou triangular, então
-$$
-\det(D) = d_{11}d_{22}\ldots d_{nn}.
-$$
+
 - Se $A$ tem uma linha ou coluna nula, $\det(A) = 0$. 
 - Se $A$ tem duas linhas ou colunas proporcionais, $\det(A) = 0$.
+- $\det(A) = \det(A^t)$ 
 - $\det(AB) = \det(A) \cdot \det(B)$.
 - Se $B$ é obtida de $A$ permutando duas linhas ou colunas, $\det(B)=-\det(A)$.
 - Se $B$ é obtida de $A$ multiplicando uma linha ou coluna por $k\neq 0$, então $\det(B) = k \, \det(A)$.
 - Se $B$ é obtida somando a uma linha ou coluna um múltiplo de outra linha ou coluna, $\det(B)=\det(A)$.
+- Se $D$ é diagonal ou triangular, então
+$$
+\det(D) = d_{11}d_{22}\ldots d_{nn}.
+$$
+
 :::
+
+# Determinante pelo Escalonamento
+
+::: {.propriedade}
+Use operações elementares para levar $A$ à forma **triangular superior** $U$ :
+
+$$
+\det A = (-1)^p \cdot \prod_{k=1}^{n} u_{kk},
+$$
+
+onde $p$ é o número de permutações de linhas realizadas.
+:::
+
+
+$$
+A=
+\begin{bmatrix}
+2 & 1 & -1\\
+-3 & -1 & 2\\
+-2 & 1 & 2
+\end{bmatrix}
+\begin{matrix}
+ \\
+3L_1+2L_2\\
+L_1+L_3
+\end{matrix}
+\begin{bmatrix}
+2 & 1 & -1\\
+0 & 1 & 1\\
+0 & 2 & 1
+\end{bmatrix}
+\begin{matrix}
+ \\
+\\
+L_3-2L_2
+\end{matrix}
+\begin{bmatrix}
+2 & 1 & -1\\
+0 & 1 & 1\\
+0 & 0 & -1
+\end{bmatrix}
+$$
+
+Como na primeira operação a linha 2 foi multiplicada por 2, ($k=2$) e não houve nenhuma permutação de linhas ($p=0$), então
+
+$$
+\det A = \frac12 (2 \cdot 1 \cdot -1) = -1.
+$$
+
+
+# Determinante pelo método dos cofatores
+
+## Expansão de Laplace
+
+O método dos cofatores, também chamado de **expansão de Laplace**, calcula o determinante de uma matriz quadrada expandindo-o por uma linha ou por uma coluna.
+
+A ideia é reduzir o cálculo de um determinante de ordem $n$ a determinantes de ordem $n-1$.
+
+## Menor de um elemento
+
+Seja $A=(a_{ij})$ uma matriz quadrada de ordem $n$.
+
+O **menor** $M_{ij}$ associado ao elemento $a_{ij}$ é o determinante da matriz obtida ao retirar de $A$ a linha $i$ e a coluna $j$.
+
+## Cofator de um elemento
+
+O **cofator** $C_{ij}$ associado ao elemento $a_{ij}$ é definido por
+
+$$
+C_{ij}=(-1)^{i+j}M_{ij}.
+$$
+
+O fator $(-1)^{i+j}$ determina o sinal do cofator.
+
+## Padrão de sinais dos cofatores
+
+Os sinais dos cofatores seguem um padrão alternado, começando com sinal positivo na primeira posição:
+
+$$
+\begin{bmatrix}
++ & - & + & - & \cdots \\
+- & + & - & + & \cdots \\
++ & - & + & - & \cdots \\
+- & + & - & + & \cdots \\
+\vdots & \vdots & \vdots & \vdots & \ddots
+\end{bmatrix}
+$$
+
+## Expansão por uma linha
+
+Escolhida a linha $i$, o determinante é calculado por
+
+$$
+\det(A)=\sum_{j=1}^{n} a_{ij}C_{ij}.
+$$
+
+Como $C_{ij}=(-1)^{i+j}M_{ij}$, também podemos escrever
+
+$$
+\det(A)=\sum_{j=1}^{n} a_{ij}(-1)^{i+j}M_{ij}.
+$$
+
+## Expansão por uma coluna
+
+Escolhida a coluna $j$, o determinante pode ser calculado por
+
+$$
+\det(A)=\sum_{i=1}^{n} a_{ij}C_{ij}.
+$$
+
+Equivalentemente,
+
+$$
+\det(A)=\sum_{i=1}^{n} a_{ij}(-1)^{i+j}M_{ij}.
+$$
+
+O resultado é o mesmo, independentemente da linha ou da coluna escolhida.
+
+## Escolha da linha ou coluna
+
+Na prática, costuma-se escolher uma linha ou coluna com muitos zeros.
+
+Os termos correspondentes aos elementos iguais a zero não contribuem para a soma, o que pode tornar o cálculo mais simples.
+
+## Expansão de uma matriz $3 \times 3$
+
+Considere a matriz
+
+$$
+A=
+\begin{bmatrix}
+a_{11} & a_{12} & a_{13}\\
+a_{21} & a_{22} & a_{23}\\
+a_{31} & a_{32} & a_{33}
+\end{bmatrix}.
+$$
+
+Expandindo o determinante pela primeira linha:
+
+$$
+\begin{aligned}
+\det(A)
+&=
+a_{11}
+\begin{vmatrix}
+a_{22} & a_{23}\\
+a_{32} & a_{33}
+\end{vmatrix}
++
+a_{12}
+\begin{vmatrix}
+a_{21} & a_{23}\\
+a_{31} & a_{33}
+\end{vmatrix}
++
+a_{13}
+\begin{vmatrix}
+a_{21} & a_{22}\\
+a_{31} & a_{32}
+\end{vmatrix}.
+\end{aligned}
+$$
+
+## Determinante de uma matriz $2 \times 2$
+
+Cada determinante $2 \times 2$ que aparece na expansão é calculado pela regra
+
+$$
+\begin{vmatrix}
+a & b\\
+c & d
+\end{vmatrix}
+=ad-bc.
+$$
+
+Assim, a expansão por cofatores reduz o cálculo a determinantes menores, até chegar aos determinantes $2 \times 2$.
+
+
+## Referências
+
+1. HANDAYA, Armando. **Matemática Aplicada à Computação**. São Paulo : Editora EDIFSP, 2026. Disponível em [Link](https://editora.ifsp.edu.br/edifsp/catalog/view/171/111/2103) 
+
