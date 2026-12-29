@@ -497,7 +497,7 @@ $$
 
 O traço é definido apenas para matrizes quadradas; o posto é definido para qualquer matriz.
 
-## Matrizes na engenharia {.applications}
+## Matrizes na engenharia {.applications background-image="imagens/slide-1.png" background-size="cover" background-opacity="0.75"}
 
 Matrizes são usadas para representar sistemas mecânicos, circuitos, sensores, estruturas e modelos de controle.
 
@@ -507,7 +507,7 @@ Três propriedades ajudam a analisar esses sistemas:
 - **Posto:** mede quantas relações ou informações independentes existem.
 - **Traço:** soma os elementos da diagonal principal e pode resumir propriedades do sistema.
 
-## Determinante: equilíbrio de estruturas {.applications}
+## Determinante: equilíbrio de estruturas {.applications background-image="imagens/slide-2.png" background-size="cover" background-opacity="0.75"}
 
 Em um modelo estrutural linear, o equilíbrio pode ser escrito como
 $$
@@ -529,7 +529,7 @@ $$
 
 Se $K$ for singular, o modelo pode indicar que a estrutura possui um mecanismo ou uma restrição insuficiente.
 
-## Determinante: transformações e deformações {.applications}
+## Determinante: transformações e deformações {.applications background-image="imagens/slide-3.png" background-size="cover" background-opacity="0.75"}
 
 O determinante da matriz jacobiana de uma transformação descreve como ela altera localmente áreas ou volumes.
 
@@ -542,7 +542,7 @@ Em duas dimensões, $|\det(J_F)|$ é o fator local de escala de área. Em três 
 
 Essa ideia é usada, por exemplo, em análise de deformações, mecânica dos sólidos e métodos numéricos aplicados à engenharia.
 
-## Posto: sensores e reconstrução de variáveis {.applications}
+## Posto: sensores e reconstrução de variáveis {.applications background-image="imagens/slide-4.png" background-size="cover" background-opacity="0.75"}
 
 Considere um sistema com três variáveis desconhecidas $x_1,x_2,x_3$ e duas medições:
 $$
@@ -558,7 +558,7 @@ Como $\operatorname{posto}(H)=2$, as duas medições fornecem apenas duas relaç
 
 Na engenharia, o posto ajuda a avaliar se a quantidade e a disposição dos sensores são suficientes para reconstruir o estado de um sistema.
 
-## Traço: variabilidade total dos sensores {.applications}
+## Traço: variabilidade total dos sensores {.applications background-image="imagens/slide-5.png" background-size="cover" background-opacity="0.75"}
 
 A matriz de covariância resume as variâncias e correlações dos erros de medição. A soma das variâncias aparece no traço.
 
@@ -577,7 +577,7 @@ $$
 
 Esse valor representa a variabilidade total associada às duas medições. O traço da matriz de covariância é usado em análise de ruído, estimação e monitoramento de sensores.
 
-## Resumo das aplicações {.applications}
+## Resumo das aplicações {.applications background-image="imagens/slide-6.png" background-size="cover" background-opacity="0.18"}
 
 | Conceito | Pergunta de engenharia | Aplicação |
 |---|---|---|

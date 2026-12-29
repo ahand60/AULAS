@@ -61,3 +61,25 @@
 .reveal .slides section:not(.title-slide) > h2:first-child {
   margin-bottom: 0.6em !important;
 }
+
+.reveal table.brown-table {
+  border-collapse: collapse;
+  width: 100%;
+  background-color: #f5eee5;
+}
+
+.reveal table.brown-table th {
+  color: #ffffff;
+  background-color: #704b32;
+}
+
+.reveal table.brown-table td {
+  color: #33251b;
+  background-color: #f5eee5;
+}
+
+.reveal table.brown-table th,
+.reveal table.brown-table td {
+  border: 1px solid #b89a7c;
+  padding: 0.55em;
+}
