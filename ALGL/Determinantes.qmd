@@ -320,11 +320,13 @@ $$
 \begin{vmatrix}
 1 & 2\\
 0 & -1
-\end{vmatrix}.
+\end{vmatrix}
 \end{aligned}
-=-2$$
+=-2.$$
 
 ## Teorema da Matriz Inversa
+
+<br>
 
 ::: {.propriedade}
 Seja $A$ uma matriz quadrada de ordem $n$. Se
@@ -338,17 +340,38 @@ $$
 A matriz adjunta $\operatorname{adj}(A)$ é a transposta da matriz dos cofatores de $A$.
 :::
 
-**Demonstração**. 
+## Demonstração
+
 Se $C_{ij}$ é o cofator do elemento $a_{ij}$, então
 $$
 \operatorname{adj}(A)_{ij}=C_{ji}.
 $$
 
-No produto $A\operatorname{adj}(A)$, cada elemento da diagonal é a expansão de $\det(A)$ por cofatores. Os elementos fora da diagonal são zero, pois correspondem a determinantes de matrizes com duas linhas iguais. Portanto,
+No produto $A\operatorname{adj}(A)$, cada elemento $(i,j)$ é dado por
+
+$$
+\sum_{k=1}^n a_{ik}C_{jk}.
+$$
+
+- Se $i=j$ essa somatória dá $\det(A)$ pela expansão de Laplace. 
+- Se $i\ne j$ o resultado dá 0, pois corresponde a determinantes de matrizes com duas linhas iguais. Portanto,
 $$
 A\operatorname{adj}(A)=\det(A)I.
 $$
 
+Como $\det(A)\neq 0$, dividindo ambos os lados por $\det(A)$, obtemos
+$$
+\boxed{A^{-1}=\frac{\operatorname{adj}(A)}{\det(A)}}.
+$$
+
+## Caso $\quad i\ne j$
+
+- Seja a matriz $B$ obtida de $A$ substituindo a linha $j$ de $A$ pela linha $i$ de $A$. Portanto $$\operatorname{det}(B)=0.$$
+- Pela expansão de Laplace na linha $j$ temos 
+$$\operatorname{det}(B)=\sum_{k=1}^n b_{jk} D_{jk}$$ onde $D_{jk}$ é o cofator do elemento $b_{jk}$.
+- Para calcular o cofator $(j,k)$ descartamos a linha $j$ e coluna $k$. Como a diferença de $A$ e $B$ é exatamente a linha $j$ esse descarte torna a matriz menor de $A$ igual à matriz menor de $B$. Logo $$D_{jk}=C_{jk}.$$
+- Como a linha $j$ de $B$ é igual à linha $i$ de $A$ , $b_{ijk}=a_{ik}$, logo 
+$$\underbrace{\operatorname{det}(B)}_0=\sum_{k=1}^n a_{ik} C_{jk}.$$
 
 
 ## Referências
