@@ -42,24 +42,25 @@ matemáticas, gráficos e recursos computacionais.
 
 | Unidade | Conteúdo |
 |:--|:--|
-| 01 | Matrizes e sistemas lineares |
+| 01 | Matrizes e Operações matriciais|
 | 02 | Determinantes |
-| 03 | Espaços vetoriais |
-| 04 | Subespaços vetoriais |
-| 05 | Combinações lineares e independência linear |
-| 06 | Bases e dimensão |
-| 07 | Transformações lineares |
-| 08 | Autovalores e autovetores |
-| 09 | Aplicações em Movimentos 2D |
-| 10 | Diagonalização de operadores |
+| 03 | Determinantes |
+| 04 | Espaços vetoriais |
+| 05 | Subespaços vetoriais |
+| 06 | Combinações lineares e independência linear |
+| 07 | Bases e dimensão |
+| 08 | Transformações lineares |
+| 09 | Autovalores e autovetores |
+| 10 | Aplicações em Movimentos 2D |
+| 11 | Diagonalização de operadores |
 
 ## Apresentações
 
 | Aula | Tema | Material |
 |:--:|:--|:--:|
 | 01 | Matrizes e operações | [Acessar](ALGL/Matrizes.html) |
-| 02 | Sistemas lineares | [Acessar](ALGL/SisLin.html) |
-| 03 | Determinantes | [Acessar](aula03.html) |
+| 02 | Determinantes | [Acessar](ALGL/Determinantes.html) |
+| 03 | Sistemas lineares | [Acessar](ALGL/SisLin.html) |
 | 04 | Espaços vetoriais | [Acessar](aula04.html) |
 | 05 | Subespaços vetoriais | [Acessar](aula05.html) |
 | 06 | Bases e dimensão | [Acessar](aula06.html) |

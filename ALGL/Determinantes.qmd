@@ -69,14 +69,15 @@ e o determinante da matriz
 
 $$
 A=\begin{bmatrix}
-a_{11}&a_{12}\\
-a_{21}&a_{22}
+a_1&a_2\\
+b_1&b_2
 \end{bmatrix}
 $$
 
 é dada pela somatória
 
-$$det(A)=+a_{1\mathbf{1}}a_{2\mathbf{2}}-a_{1\mathbf{2}}a_{2\mathbf{1}}$$
+$$det(A)=+a_1 b_2-a_2 b_1$$
+
 
 ## Quando $n=3$
 Para $n=3$ o conjunto $\{1,2,3\}$ tem 6 permutações
@@ -93,8 +94,8 @@ $$
 \begin{matrix}
 &+\\
 &-\\
-&+\\
 &-\\
+&+\\
 &+\\
 &-
 \end{matrix}
@@ -104,17 +105,84 @@ e o determinante da matriz
 
 $$
 B=\begin{bmatrix}
-b_{11}&b_{12}&b_{13}\\
-b_{21}&b_{22}&b_{23}\\
-b_{31}&b_{32}&b_{33}
+a_1&a_2&a_3\\
+b_1&b_2&b_3\\
+c_1&c_2&c_3
 \end{bmatrix}
 $$
 
 é dada pela somatória
 
-$$ \begin{array}{l}
-det( B) =+b_{1\mathbf{1}} b_{2\mathbf{2}} b_{3\mathbf{3}} -b_{1\mathbf{1}} b_{2\mathbf{3}} b_{3\mathbf{2}} +b_{1\mathbf{2}} b_{2\mathbf{1}} b_{3\mathbf{3}}\\
-\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ -b_{1\mathbf{2}} b_{2\mathbf{3}} b_{3\mathbf{1}} +b_{1\mathbf{3}} b_{2\mathbf{1}} b_{3\mathbf{2}} -b_{1\mathbf{3}} b_{2\mathbf{2}} b_{3\mathbf{1}}
+$$
+det(B)=
+\begin{aligned}[c]
+&+a_1 b_2 c_3 -a_1 b_3 c_2 -a_2 b_1 c_3\\
+&+a_2 b_3 c_1 +a_3 b_1 c_2 -a_3 b_2 c_1
+\end{aligned}
+$$
+
+## Caso $n=4$
+
+Para $n=4$ o conjunto $\{1,2,3,4\}$ tem 24 permutações
+
+$$
+\begin{array}{c|c|c|c}
+\begin{matrix}
+(1,2,3,4)&+\\
+(1,2,4,3)&-\\
+(1,3,2,4)&-\\
+(1,3,4,2)&+\\
+(1,4,2,3)&+\\
+(1,4,3,2)&-
+\end{matrix}
+&
+\begin{matrix}
+(2,1,3,4)&-\\
+(2,1,4,3)&+\\
+(2,3,1,4)&+\\
+(2,3,4,1)&-\\
+(2,4,1,3)&-\\
+(2,4,3,1)&+
+\end{matrix}
+&
+\begin{matrix}
+(3,1,2,4)&+\\
+(3,1,4,2)&-\\
+(3,2,1,4)&-\\
+(3,2,4,1)&+\\
+(3,4,1,2)&+\\
+(3,4,2,1)&-
+\end{matrix}
+&
+\begin{matrix}
+(4,1,2,3)&-\\
+(4,1,3,2)&+\\
+(4,2,1,3)&+\\
+(4,2,3,1)&-\\
+(4,3,1,2)&-\\
+(4,3,2,1)&+
+\end{matrix}
 \end{array}
 $$
 
+e o determinante da matriz 
+$$
+C=\begin{bmatrix}
+a_{1} & a_{2} & a_{3} & a_{4}\\
+b_{1} & b_{2} & b_{3} & b_{4}\\
+c_{1} & c_{2} & c_{3} & c_{4}\\
+d_{1} & d_{2} & d_{3} & d_{4}
+\end{bmatrix}
+$$
+
+é dado por
+$$
+det(C)
+=\begin{aligned}[c]
+ &+a_1b_2c_3d_4 + a_1b_3c_4d_2 + a_1b_4c_2d_3 + a_2b_1c_4d_3 \\
+ &+ a_2b_3c_1d_4 + a_2b_4c_3d_1 + a_3b_1c_2d_4 + a_3b_2c_4d_1 \\
+ &+ a_3b_4c_1d_2 + a_4b_1c_3d_2 + a_4b_2c_1d_3 + a_4b_3c_2d_1 \\
+ &- a_1b_2c_4d_3 - a_1b_3c_2d_4 - a_1b_4c_3d_2 - a_2b_1c_3d_4 \\
+ &- a_2b_3c_4d_1 - a_2b_4c_1d_3 - a_3b_1c_4d_2 - a_3b_2c_1d_4 \\
+ &- a_3b_4c_2d_1 - a_4b_1c_2d_3 - a_4b_2c_3d_1 - a_4b_3c_1d_2
+\end{aligned}$$
