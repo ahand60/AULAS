@@ -354,24 +354,83 @@ $$
 $$
 
 - Se $i=j$ essa somatória dá $\det(A)$ pela expansão de Laplace. 
-- Se $i\ne j$ o resultado dá 0, pois corresponde a determinantes de matrizes com duas linhas iguais. Portanto,
+- Se $i\ne j$ o resultado dá 0, pois corresponde a determinante de matrizes com duas linhas iguais (veja slide seguinte). 
+
+Portanto,
 $$
 A\operatorname{adj}(A)=\det(A)I.
 $$
-
 Como $\det(A)\neq 0$, dividindo ambos os lados por $\det(A)$, obtemos
 $$
-\boxed{A^{-1}=\frac{\operatorname{adj}(A)}{\det(A)}}.
+A^{-1}=\frac{\operatorname{adj}(A)}{\det(A)}.
 $$
 
 ## Caso $\quad i\ne j$
 
-- Seja a matriz $B$ obtida de $A$ substituindo a linha $j$ de $A$ pela linha $i$ de $A$. Portanto $$\operatorname{det}(B)=0.$$
+- Seja a matriz $B$ obtida de $A$ substituindo a linha $j$ de $A$ pela linha $i$ de $A$. Portanto $b_{ijk}=a_{ik}$ e $$\operatorname{det}(B)=0.$$
 - Pela expansão de Laplace na linha $j$ temos 
 $$\operatorname{det}(B)=\sum_{k=1}^n b_{jk} D_{jk}$$ onde $D_{jk}$ é o cofator do elemento $b_{jk}$.
-- Para calcular o cofator $(j,k)$ descartamos a linha $j$ e coluna $k$. Como a diferença de $A$ e $B$ é exatamente a linha $j$ esse descarte torna a matriz menor de $A$ igual à matriz menor de $B$. Logo $$D_{jk}=C_{jk}.$$
-- Como a linha $j$ de $B$ é igual à linha $i$ de $A$ , $b_{ijk}=a_{ik}$, logo 
+- Para calcular o cofator $(j,k)$ descartamos a linha $j$ e coluna $k$. Como a diferença de $A$ e $B$ é exatamente a linha $j$ esse descarte torna a matriz menor de $A$ igual à matriz menor de $B$. Logo $D_{jk}=C_{jk}.$ Assim temos
 $$\underbrace{\operatorname{det}(B)}_0=\sum_{k=1}^n a_{ik} C_{jk}.$$
+
+## Exemplo: determinante e cofatores
+
+Considere
+$$
+A=\begin{pmatrix}
+1&2&0\\
+0&1&1\\
+2&0&1
+\end{pmatrix}.
+$$
+
+Calculamos o determinante pela primeira linha:
+$$
+\det(A)
+=1\begin{vmatrix}1&1\\0&1\end{vmatrix}
+-2\begin{vmatrix}0&1\\2&1\end{vmatrix}
+=1-2(-2)=5.
+$$
+
+Cada cofator é $C_{ij}=(-1)^{i+j}M_{ij}$, em que $M_{ij}$ é o determinante obtido ao eliminar a linha $i$ e a coluna $j$. Calculando os cofatores:
+$$
+C=\begin{pmatrix}
+1&2&-2\\
+-2&1&4\\
+2&-1&1
+\end{pmatrix}.
+$$
+
+## Matriz adjunta e inversa
+
+A matriz adjunta é a transposta da matriz dos cofatores:
+$$
+\operatorname{adj}(A)=C^T=
+\begin{pmatrix}
+1&-2&2\\
+2&1&-1\\
+-2&4&1
+\end{pmatrix}.
+$$
+
+Como $\det(A)=5\neq 0$, aplicamos
+$A^{-1}=\dfrac{1}{\det(A)}\operatorname{adj}(A)$:
+$$
+\boxed{
+A^{-1}=\frac15
+\begin{pmatrix}
+1&-2&2\\
+2&1&-1\\
+-2&4&1
+\end{pmatrix}
+=
+\begin{pmatrix}
+\frac15&-\frac25&\frac25\\
+\frac25&\frac15&-\frac15\\
+-\frac25&\frac45&\frac15
+\end{pmatrix}
+}.
+$$
 
 
 ## Referências
