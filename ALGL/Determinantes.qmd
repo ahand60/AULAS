@@ -664,14 +664,14 @@ $$
 
 3. Determine $A^{-1}$, se existir, utilizando o escalonamento da matriz aumentada $[A \mid I]$:
 
-$$
-A =
-\begin{pmatrix}
-1 & 2 & 1 \\
-0 & 1 & 1 \\
-2 & 3 & 4
-\end{pmatrix}.
-$$
+   $$
+   A =
+   \begin{pmatrix}
+   1 & 2 & 1 \\
+   0 & 1 & 1 \\
+   2 & 3 & 4
+   \end{pmatrix}.
+   $$
 
 
 4. Considere a matriz
@@ -705,25 +705,25 @@ $$
 
 6. Determine o posto de $E$
 
-   $$
-   E =
-   \begin{pmatrix}
-   1 & 2 & -1 & 0 & 3 \\
-   2 & 4 & 1 & 1 & 7 \\
-   -1 & -2 & 2 & 1 & -4 \\
-   3 & 6 & 0 & 1 & 10
-   \end{pmatrix}.
-   $$
+$$
+E =
+\begin{pmatrix}
+1 & 2 & -1 & 0 & 3 \\
+2 & 4 & 1 & 1 & 7 \\
+-1 & -2 & 2 & 1 & -4 \\
+3 & 6 & 0 & 1 & 10
+\end{pmatrix}.
+$$
 
 ## Exemplos {.questions}
 
 7. Seja $A \in M_{4 \times 4}(\mathbb{R})$ tal que
 
-   $$
-   A^2 - 3A + 2I = 0
-   \qquad \text{e} \qquad
-   \operatorname{tr}(A) = 7.
-   $$
+$$
+A^2 - 3A + 2I = 0
+\qquad \text{e} \qquad
+\operatorname{tr}(A) = 7.
+$$
 
    Determine $\operatorname{tr}(A^{-1})$ e $\operatorname{tr}(A^3)$, justificando que $A^{-1}$ existe.
 
