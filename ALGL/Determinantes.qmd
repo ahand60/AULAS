@@ -685,6 +685,7 @@ Determine os valores de $a \in \mathbb{R}$ para os quais $C$ é invertível e, n
 ## Exemplos {.questions}
 
 5. Determine o posto da matriz em função de $k$.
+
 $$
 D =
 \begin{pmatrix}
@@ -698,6 +699,7 @@ $$
 <br>
 
 6. Determine o posto de $E$
+
 $$
 E =
 \begin{pmatrix}
@@ -718,13 +720,75 @@ A^2 - 3A + 2I = 0
 $$
 Determine $\operatorname{tr}(A^{-1})$ e $\operatorname{tr}(A^3)$, justificando que $A^{-1}$ existe.
 
-<br>
 
-8. Para matrizes $A, B \in M_{n \times n}(\mathbb{R})$, prove que
+## Resolução da questão 7
+
+A matriz $A$ satisfaz
+
 $$
-\operatorname{tr}(AB) = \operatorname{tr}(BA).
+A^2-3A+2I=0.
 $$
-Em seguida, use o resultado para mostrar que o traço do comutador $AB - BA$ é zero.
+
+Reorganizando a igualdade:
+
+$$
+A^2-3A=-2I
+\quad\Longrightarrow\quad
+A(3I-A)=2I.
+$$
+
+Como $A$ e $3I-A$ comutam, também $(3I-A)A=2I$. Portanto, $A$ é invertível e
+
+$$
+A^{-1}=\frac{1}{2}(3I-A).
+$$
+
+## Continuando
+
+Como $A$ é uma matriz $4\times4$, temos $\operatorname{tr}(I)=4$. Pela linearidade do traço,
+
+$$
+\begin{aligned}
+\operatorname{tr}(A^{-1})
+&=\frac{1}{2}\operatorname{tr}(3I-A)\\
+&=\frac{1}{2}\bigl(3\operatorname{tr}(I)-\operatorname{tr}(A)\bigr)\\
+&=\frac{1}{2}(3\cdot 4-7)\\
+&=\frac{5}{2}.
+\end{aligned}
+$$
+
+Para calcular $\operatorname{tr}(A^3)$, usamos a relação $A^2=3A-2I$:
+
+$$
+\begin{aligned}
+A^3
+&=A(3A-2I)\\
+&=3A^2-2A\\
+&=3(3A-2I)-2A\\
+&=7A-6I.
+\end{aligned}
+$$
+
+## Continuando
+
+Assim,
+
+$$
+\begin{aligned}
+\operatorname{tr}(A^3)
+&=7\operatorname{tr}(A)-6\operatorname{tr}(I)\\
+&=7\cdot 7-6\cdot 4\\
+&=25.
+\end{aligned}
+$$
+
+**Respostas:**
+
+$$
+\boxed{\operatorname{tr}(A^{-1})=\frac{5}{2}}
+\qquad\text{e}\qquad
+\boxed{\operatorname{tr}(A^3)=25}.
+$$
 
 
 ## Referências
