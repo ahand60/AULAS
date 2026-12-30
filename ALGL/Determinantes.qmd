@@ -676,15 +676,16 @@ $$
 
 4. Considere a matriz
 
-$$
-C =
-\begin{pmatrix}
-1 & a & 0 \\
-0 & 1 & a \\
-a & 0 & 1
-\end{pmatrix}.
-$$
-Determine os valores de $a \in \mathbb{R}$ para os quais $C$ é invertível e, nesses casos, encontre $C^{-1}$.
+   $$
+   C =
+   \begin{pmatrix}
+   1 & a & 0 \\
+   0 & 1 & a \\
+   a & 0 & 1
+   \end{pmatrix}.
+   $$
+
+   Determine os valores de $a \in \mathbb{R}$ para os quais $C$ é invertível e, nesses casos, encontre $C^{-1}$.
 
 ## Exemplos {.questions}
 
@@ -704,26 +705,27 @@ $$
 
 6. Determine o posto de $E$
 
-$$
-E =
-\begin{pmatrix}
-1 & 2 & -1 & 0 & 3 \\
-2 & 4 & 1 & 1 & 7 \\
--1 & -2 & 2 & 1 & -4 \\
-3 & 6 & 0 & 1 & 10
-\end{pmatrix}.
-$$
+   $$
+   E =
+   \begin{pmatrix}
+   1 & 2 & -1 & 0 & 3 \\
+   2 & 4 & 1 & 1 & 7 \\
+   -1 & -2 & 2 & 1 & -4 \\
+   3 & 6 & 0 & 1 & 10
+   \end{pmatrix}.
+   $$
 
 ## Exemplos {.questions}
 
 7. Seja $A \in M_{4 \times 4}(\mathbb{R})$ tal que
-$$
-A^2 - 3A + 2I = 0
-\qquad \text{e} \qquad
-\operatorname{tr}(A) = 7.
-$$
-Determine $\operatorname{tr}(A^{-1})$ e $\operatorname{tr}(A^3)$, justificando que $A^{-1}$ existe.
 
+   $$
+   A^2 - 3A + 2I = 0
+   \qquad \text{e} \qquad
+   \operatorname{tr}(A) = 7.
+   $$
+
+   Determine $\operatorname{tr}(A^{-1})$ e $\operatorname{tr}(A^3)$, justificando que $A^{-1}$ existe.
 
 ## Resolução da questão 7 {.questions}
 
@@ -905,20 +907,20 @@ $$
 
 **10.** Calcule $\det(K)$ e $\operatorname{adj}(K)$. Em seguida, use a fórmula
 
-$$
-K^{-1}=\frac{1}{\det(K)}\operatorname{adj}(K)
-$$
+   $$
+   K^{-1}=\frac{1}{\det(K)}\operatorname{adj}(K)
+   $$
 
-para determinar $K^{-1}$:
+   para determinar $K^{-1}$:
 
-$$
-K =
-\begin{pmatrix}
-1 & 2 & 0 \\
-0 & 1 & 1 \\
-2 & 0 & 1
-\end{pmatrix}.
-$$
+   $$
+   K =
+   \begin{pmatrix}
+   1 & 2 & 0 \\
+   0 & 1 & 1 \\
+   2 & 0 & 1
+   \end{pmatrix}.
+   $$
 
 
 ## Referências
