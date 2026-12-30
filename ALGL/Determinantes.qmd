@@ -717,8 +717,9 @@ $$
 
 ## Exemplos {.questions}
 
-7. Seja $A \in M_{4 \times 4}(\mathbb{R})$ tal que 
-
+7. 
+   Seja $A \in M_{4 \times 4}(\mathbb{R})$ tal que 
+   
    $$
    A^2 - 3A + 2I = 0
    \qquad \text{e} \qquad
@@ -817,6 +818,8 @@ $$
    \end{pmatrix}.
    $$
 
+## Exercicios {.questions}
+
 3. Calcule $\det(C)$ em função do parâmetro $k$ e determine os valores de $k$ para os quais $C$ é singular:
 
    $$
@@ -827,9 +830,6 @@ $$
    0 & 3 & k
    \end{pmatrix}.
    $$
-
-
-## Exercicios {.questions}
 
 4. Calcule o determinante da matriz usando operações elementares ou expansão por cofatores:
 
@@ -843,6 +843,9 @@ $$
    \end{pmatrix}.
    $$
 
+
+## Exercicios {.questions}
+
 5. Determine o posto da matriz:
 
    $$
@@ -855,7 +858,6 @@ $$
    \end{pmatrix}.
    $$
 
-## Exercicios {.questions}
 
 6. Determine o posto de $F$ em função do parâmetro $k$:
 
@@ -867,6 +869,9 @@ $$
    0 & 1 & 1
    \end{pmatrix}.
    $$
+
+
+## Exercicios {.questions}
 
 7. Reduza a matriz à forma escalonada e determine seu posto:
 
