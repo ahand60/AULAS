@@ -476,6 +476,13 @@ pois a segunda linha é o dobro da primeira.
 
 ## Propriedades do posto e da nulidade
 
+Considere $A \in M_n(\mathbb{F})$, uma matriz quadrada de ordem $n$. 
+O **posto** de $A$, denotado por $\operatorname{posto}(A)$ ou $\operatorname{rank}(A)$, é a dimensão do espaço das colunas. 
+A **nulidade** é a dimensão do núcleo:
+$$
+\operatorname{nul}(A)=\dim(\ker A).
+$$
+
 1. **Teorema do posto-nulidade**: $\operatorname{posto}(A)+\operatorname{nul}(A)=n.$
 
 2. **Critérios de invertibilidade** : $A \text{ é invertível}
@@ -527,8 +534,9 @@ O traço é definido apenas para matrizes quadradas; o posto é definido para qu
 
 ## Propriedades do traço
 
-1. **Linearidade** : $\operatorname{tr}(A+B) = \operatorname{tr}(A)+\operatorname{tr}(B), \qquad \operatorname{tr}(cA)
-   = c\,\operatorname{tr}(A).$
+1. **Linearidade** : 
+$$\operatorname{tr}(A+B) = \operatorname{tr}(A)+\operatorname{tr}(B), \qquad \operatorname{tr}(cA)
+   = c\,\operatorname{tr}(A).$$
 
 2. **Transposta** : $\operatorname{tr}(A^T)=\operatorname{tr}(A).$
 
