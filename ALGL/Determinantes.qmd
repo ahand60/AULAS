@@ -719,11 +719,11 @@ $$
 
 7. Seja $A \in M_{4 \times 4}(\mathbb{R})$ tal que
 
-$$
-A^2 - 3A + 2I = 0
-\qquad \text{e} \qquad
-\operatorname{tr}(A) = 7.
-$$
+   $$
+   A^2 - 3A + 2I = 0
+   \qquad \text{e} \qquad
+   \operatorname{tr}(A) = 7.
+   $$
 
    Determine $\operatorname{tr}(A^{-1})$ e $\operatorname{tr}(A^3)$, justificando que $A^{-1}$ existe.
 
@@ -794,7 +794,7 @@ $$
 
 ## Exercicios {.questions}
 
-**1.** Calcule o determinante da matriz, escolhendo uma expansão que aproveite os elementos nulos:
+1. Calcule o determinante da matriz, escolhendo uma expansão que aproveite os elementos nulos:
 
 $$
 A =
@@ -806,7 +806,7 @@ A =
 \end{pmatrix}.
 $$
 
-**2.** Calcule o determinante da matriz abaixo:
+2. Calcule o determinante da matriz abaixo:
 
 $$
 B =
@@ -817,7 +817,7 @@ B =
 \end{pmatrix}.
 $$
 
-**3.** Calcule $\det(C)$ em função do parâmetro $k$ e determine os valores de $k$ para os quais $C$ é singular:
+3. Calcule $\det(C)$ em função do parâmetro $k$ e determine os valores de $k$ para os quais $C$ é singular:
 
 $$
 C =
@@ -831,7 +831,7 @@ $$
 
 ## Exercicios {.questions}
 
-**4.** Calcule o determinante da matriz usando operações elementares ou expansão por cofatores:
+4. Calcule o determinante da matriz usando operações elementares ou expansão por cofatores:
 
 $$
 D =
@@ -843,7 +843,7 @@ D =
 \end{pmatrix}.
 $$
 
-**5.** Determine o posto da matriz:
+5. Determine o posto da matriz:
 
 $$
 E =
@@ -857,7 +857,7 @@ $$
 
 ## Exercicios {.questions}
 
-**6.** Determine o posto de $F$ em função do parâmetro $k$:
+6. Determine o posto de $F$ em função do parâmetro $k$:
 
 $$
 F =
@@ -868,7 +868,7 @@ F =
 \end{pmatrix}.
 $$
 
-**7.** Reduza a matriz à forma escalonada e determine seu posto:
+7. Reduza a matriz à forma escalonada e determine seu posto:
 
 $$
 G =
@@ -880,7 +880,7 @@ G =
 \end{pmatrix}.
 $$
 
-**8.** Calcule a matriz adjunta de $H$, isto é, a transposta da matriz dos cofatores:
+8. Calcule a matriz adjunta de $H$, isto é, a transposta da matriz dos cofatores:
 
 $$
 H =
@@ -893,7 +893,7 @@ $$
 
 ## Exercicios {.questions}
 
-**9.** Calcule $\det(J)$ e a matriz adjunta $\operatorname{adj}(J)$. Em seguida, verifique a identidade
+9. Calcule $\det(J)$ e a matriz adjunta $\operatorname{adj}(J)$. Em seguida, verifique a identidade
 $J\operatorname{adj}(J)=\det(J)I$:
 
 $$
@@ -905,7 +905,7 @@ J =
 \end{pmatrix}.
 $$
 
-**10.** Calcule $\det(K)$ e $\operatorname{adj}(K)$. Em seguida, use a fórmula
+10. Calcule $\det(K)$ e $\operatorname{adj}(K)$. Em seguida, use a fórmula
 
    $$
    K^{-1}=\frac{1}{\det(K)}\operatorname{adj}(K)
