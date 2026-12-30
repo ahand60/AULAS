@@ -476,63 +476,55 @@ pois a segunda linha é o dobro da primeira.
 
 ## Propriedades do posto e da nulidade
 
-Considere $A \in M_n(\mathbb{F})$, uma matriz quadrada de ordem $n$. O **posto** de $A$, denotado por $\operatorname{posto}(A)$ ou $\operatorname{rank}(A)$, é a dimensão do espaço das colunas. A **nulidade** é a dimensão do núcleo:
-$$
-\operatorname{nul}(A)=\dim(\ker A).
-$$
-
-1. **Teorema do posto-nulidade**
-   $$
+1. **Teorema do posto-nulidade**: 
+   $
    \operatorname{posto}(A)+\operatorname{nul}(A)=n.
-   $$
+   $
 
-2. **Critérios de invertibilidade**
-   $$
+2. **Critérios de invertibilidade** :
+   $
    A \text{ é invertível}
    \iff \operatorname{posto}(A)=n
    \iff \operatorname{nul}(A)=0
    \iff \det(A)\ne 0.
-   $$
+   $
 
-3. **Critérios de singularidade**
-   $$
+3. **Critérios de singularidade** :
+   $
    A \text{ é singular}
    \iff \operatorname{posto}(A)<n
    \iff \operatorname{nul}(A)>0
    \iff \det(A)=0.
-   $$
+   $
 
-4. **Transposta**
-   $$
+4. **Transposta** :
+   $
    \operatorname{posto}(A^T)=\operatorname{posto}(A).
-   $$
+   $
 
-5. **Produto de matrizes**
-   Para matrizes quadradas $A$ e $B$ de mesma ordem,
-   $$
+5. **Produto de matrizes**. Para matrizes quadradas $A$ e $B$ de mesma ordem,
+   $
    \operatorname{posto}(AB)
    \leq
    \min\{\operatorname{posto}(A),\operatorname{posto}(B)\}.
-   $$
+   $
 
-6. **Soma de matrizes**
-   $$
+6. **Soma de matrizes** :
+   $
    \operatorname{posto}(A+B)
    \leq
    \operatorname{posto}(A)+\operatorname{posto}(B).
-   $$
+   $
 
-7. **Multiplicação por escalar**
-   Se $c\ne 0$, então
-   $$
+7. **Multiplicação por escalar**.  Se $c\ne 0$, então
+   $
    \operatorname{posto}(cA)=\operatorname{posto}(A).
-   $$
+   $
 
-8. **Matriz inversa**
-   Se $A$ é invertível, então
-   $$
+8. **Matriz inversa**.  Se $A$ é invertível, então
+   $
    \operatorname{posto}(A^{-1})=n.
-   $$
+   $
 
 
 ## Traço de uma matriz
@@ -562,10 +554,8 @@ O traço é definido apenas para matrizes quadradas; o posto é definido para qu
 
 ## Propriedades do traço
 
-O traço de $A$, denotado por $\operatorname{tr}(A)$, é a soma dos elementos da diagonal principal.
-
-1. **Linearidade**
-   $$
+1. **Linearidade** : 
+   $
    \operatorname{tr}(A+B)
    =
    \operatorname{tr}(A)+\operatorname{tr}(B),
@@ -573,39 +563,35 @@ O traço de $A$, denotado por $\operatorname{tr}(A)$, é a soma dos elementos da
    \operatorname{tr}(cA)
    =
    c\,\operatorname{tr}(A).
-   $$
+   $
 
-2. **Traço da matriz identidade**
-   $$
-   \operatorname{tr}(I_n)=n.
-   $$
-
-3. **Transposta**
-   $$
+2. **Transposta** : 
+   $
    \operatorname{tr}(A^T)=\operatorname{tr}(A).
-   $$
+   $
 
-4. **Traço de um produto**
-   $$
+3. **Traço de um produto**
+   $
    \operatorname{tr}(AB)=\operatorname{tr}(BA).
-   $$
+   $
+   
    Para três matrizes quadradas $A$, $B$ e $C$ de mesma ordem, vale também a propriedade cíclica:
-   $$
+   $
    \operatorname{tr}(ABC)
    =
    \operatorname{tr}(BCA)
    =
    \operatorname{tr}(CAB).
-   $$
+   $
 
-5. **Invariância por semelhança**
+4. **Invariância por semelhança**
    Se $P$ é invertível, então
-   $$
+   $
    \operatorname{tr}(P^{-1}AP)=\operatorname{tr}(A).
-   $$
+   $
    Portanto, matrizes semelhantes têm o mesmo traço.
 
-6. **Relação com os autovalores**
+5. **Relação com os autovalores**
    A soma dos autovalores de $A$, contando as multiplicidades algébricas, é igual a $\operatorname{tr}(A)$.
 
 
@@ -702,6 +688,8 @@ $$\begin{bmatrix}
 1 & 1 & -1 & 0
 \end{bmatrix}.$$
 
+<br>
+
 2. Calcule $\det(B)$ em função do parâmetro $a$ e determine para quais valores de $a$ a matriz é singular:
 $$
 B =
@@ -724,6 +712,8 @@ A =
 2 & 3 & 4
 \end{pmatrix}.
 $$
+
+<br>
 
 4. Considere a matriz
 $$
@@ -749,6 +739,8 @@ D =
 \end{pmatrix}.
 $$
 
+<br>
+
 6. Determine o posto de $E$
 $$
 E =
@@ -769,6 +761,8 @@ A^2 - 3A + 2I = 0
 \operatorname{tr}(A) = 7.
 $$
 Determine $\operatorname{tr}(A^{-1})$ e $\operatorname{tr}(A^3)$, justificando que $A^{-1}$ existe.
+
+<br>
 
 8. Para matrizes $A, B \in M_{n \times n}(\mathbb{R})$, prove que
 $$
