@@ -473,6 +473,68 @@ A=\begin{pmatrix}
 $$
 pois a segunda linha é o dobro da primeira.
 
+
+## Propriedades do posto e da nulidade
+
+Considere $A \in M_n(\mathbb{F})$, uma matriz quadrada de ordem $n$. O **posto** de $A$, denotado por $\operatorname{posto}(A)$ ou $\operatorname{rank}(A)$, é a dimensão do espaço das colunas. A **nulidade** é a dimensão do núcleo:
+$$
+\operatorname{nul}(A)=\dim(\ker A).
+$$
+
+1. **Teorema do posto-nulidade**
+   $$
+   \operatorname{posto}(A)+\operatorname{nul}(A)=n.
+   $$
+
+2. **Critérios de invertibilidade**
+   $$
+   A \text{ é invertível}
+   \iff \operatorname{posto}(A)=n
+   \iff \operatorname{nul}(A)=0
+   \iff \det(A)\ne 0.
+   $$
+
+3. **Critérios de singularidade**
+   $$
+   A \text{ é singular}
+   \iff \operatorname{posto}(A)<n
+   \iff \operatorname{nul}(A)>0
+   \iff \det(A)=0.
+   $$
+
+4. **Transposta**
+   $$
+   \operatorname{posto}(A^T)=\operatorname{posto}(A).
+   $$
+
+5. **Produto de matrizes**
+   Para matrizes quadradas $A$ e $B$ de mesma ordem,
+   $$
+   \operatorname{posto}(AB)
+   \leq
+   \min\{\operatorname{posto}(A),\operatorname{posto}(B)\}.
+   $$
+
+6. **Soma de matrizes**
+   $$
+   \operatorname{posto}(A+B)
+   \leq
+   \operatorname{posto}(A)+\operatorname{posto}(B).
+   $$
+
+7. **Multiplicação por escalar**
+   Se $c\ne 0$, então
+   $$
+   \operatorname{posto}(cA)=\operatorname{posto}(A).
+   $$
+
+8. **Matriz inversa**
+   Se $A$ é invertível, então
+   $$
+   \operatorname{posto}(A^{-1})=n.
+   $$
+
+
 ## Traço de uma matriz
 
 ::: {.propriedade}
@@ -497,7 +559,58 @@ $$
 
 O traço é definido apenas para matrizes quadradas; o posto é definido para qualquer matriz.
 
-## Matrizes na engenharia {.applications background-image="../assets/img/slide-1.png" background-size="cover" background-opacity="0.15"}
+
+## Propriedades do traço
+
+O traço de $A$, denotado por $\operatorname{tr}(A)$, é a soma dos elementos da diagonal principal.
+
+1. **Linearidade**
+   $$
+   \operatorname{tr}(A+B)
+   =
+   \operatorname{tr}(A)+\operatorname{tr}(B),
+   \qquad
+   \operatorname{tr}(cA)
+   =
+   c\,\operatorname{tr}(A).
+   $$
+
+2. **Traço da matriz identidade**
+   $$
+   \operatorname{tr}(I_n)=n.
+   $$
+
+3. **Transposta**
+   $$
+   \operatorname{tr}(A^T)=\operatorname{tr}(A).
+   $$
+
+4. **Traço de um produto**
+   $$
+   \operatorname{tr}(AB)=\operatorname{tr}(BA).
+   $$
+   Para três matrizes quadradas $A$, $B$ e $C$ de mesma ordem, vale também a propriedade cíclica:
+   $$
+   \operatorname{tr}(ABC)
+   =
+   \operatorname{tr}(BCA)
+   =
+   \operatorname{tr}(CAB).
+   $$
+
+5. **Invariância por semelhança**
+   Se $P$ é invertível, então
+   $$
+   \operatorname{tr}(P^{-1}AP)=\operatorname{tr}(A).
+   $$
+   Portanto, matrizes semelhantes têm o mesmo traço.
+
+6. **Relação com os autovalores**
+   A soma dos autovalores de $A$, contando as multiplicidades algébricas, é igual a $\operatorname{tr}(A)$.
+
+
+
+## Matrizes na engenharia {.applications background-image="../assets/img/slide-1.png" background-size="cover" background-opacity="0.2"}
 
 Matrizes são usadas para representar sistemas mecânicos, circuitos, sensores, estruturas e modelos de controle.
 
@@ -507,7 +620,7 @@ Três propriedades ajudam a analisar esses sistemas:
 - **Posto:** mede quantas relações ou informações independentes existem.
 - **Traço:** soma os elementos da diagonal principal e pode resumir propriedades do sistema.
 
-## Determinante: equilíbrio de estruturas {.applications background-image="../assets/img/slide-2.png" background-size="cover" background-opacity="0.15"}
+## Determinante: equilíbrio de estruturas {.applications background-image="../assets/img/slide-2.png" background-size="cover" background-opacity="0.2"}
 
 Em um modelo estrutural linear, o equilíbrio pode ser escrito como
 $$
@@ -527,9 +640,11 @@ K=\begin{pmatrix}
 \det(K)=4-1=3\neq 0.
 $$
 
+> Uma matriz **singular** é uma matriz quadrada que não possui inversa.
+
 Se $K$ for singular, o modelo pode indicar que a estrutura possui um mecanismo ou uma restrição insuficiente.
 
-## Determinante: transformações e deformações {.applications background-image="../assets/img/slide-3.png" background-size=12cm background-opacity="0.15"}
+## Determinante: transformações e deformações {.applications background-image="../assets/img/slide-3.png" background-size="cover" background-opacity="0.2"}
 
 O determinante da matriz jacobiana de uma transformação descreve como ela altera localmente áreas ou volumes.
 
@@ -542,7 +657,7 @@ Em duas dimensões, $|\det(J_F)|$ é o fator local de escala de área. Em três 
 
 Essa ideia é usada, por exemplo, em análise de deformações, mecânica dos sólidos e métodos numéricos aplicados à engenharia.
 
-## Posto: sensores e reconstrução de variáveis {.applications background-image="../assets/img/slide-4.png" background-size="cover" background-opacity="0.15"}
+## Posto: sensores e reconstrução de variáveis {.applications background-image="../assets/img/slide-4.png" background-size="cover" background-opacity="0.2"}
 
 Considere um sistema com três variáveis desconhecidas $x_1,x_2,x_3$ e duas medições:
 $$
@@ -558,7 +673,7 @@ Como $\operatorname{posto}(H)=2$, as duas medições fornecem apenas duas relaç
 
 Na engenharia, o posto ajuda a avaliar se a quantidade e a disposição dos sensores são suficientes para reconstruir o estado de um sistema.
 
-## Traço: variabilidade total dos sensores {.applications background-image="../assets/img/slide-5.png" background-size="cover" background-opacity="0.15"}
+## Traço: variabilidade total dos sensores {.applications background-image="../assets/img/slide-5.png" background-size="cover" background-opacity="0.2"}
 
 A matriz de covariância resume as variâncias e correlações dos erros de medição. A soma das variâncias aparece no traço.
 
@@ -577,17 +692,89 @@ $$
 
 Esse valor representa a variabilidade total associada às duas medições. O traço da matriz de covariância é usado em análise de ruído, estimação e monitoramento de sensores.
 
-## Resumo das aplicações {.applications background-image="../assets/img/slide-6.png" background-size=12cm background-opacity="0.18"}
+## Exemplos {.questions}
 
-| Conceito | Pergunta de engenharia | Aplicação |
-|---|---|---|
-| Determinante | O sistema linear tem solução única? | Equilíbrio estrutural e rigidez |
-| Determinante | Como a transformação altera áreas ou volumes? | Deformações e mudanças de coordenadas |
-| Posto | As medições trazem informação independente suficiente? | Sensores e reconstrução do estado |
-| Traço | Qual é a variabilidade total das medições? | Ruído e análise de sensores |
-{.brown-table}
+1. Calcule o determinante da matriz 
+$$\begin{bmatrix}
+2 & 0 & 1 & 1\\
+1 & 1 & 0 & 1\\
+0 & 1 & 0 & 0\\
+1 & 1 & -1 & 0
+\end{bmatrix}.$$
 
-Essas ferramentas ajudam a verificar se os modelos são solucionáveis, se os dados são suficientes e como resumir propriedades importantes de um sistema.
+2. Calcule $\det(B)$ em função do parâmetro $a$ e determine para quais valores de $a$ a matriz é singular:
+$$
+B =
+\begin{pmatrix}
+1 & 1 & 0 & 0 \\
+0 & 2 & 1 & 0 \\
+a & 0 & 3 & 1 \\
+0 & a & 0 & 4
+\end{pmatrix}.
+$$
+
+## Exemplos {.questions}
+
+3. Determine $A^{-1}$, se existir, utilizando o escalonamento da matriz aumentada $[A \mid I]$:
+$$
+A =
+\begin{pmatrix}
+1 & 2 & 1 \\
+0 & 1 & 1 \\
+2 & 3 & 4
+\end{pmatrix}.
+$$
+
+4. Considere a matriz
+$$
+C =
+\begin{pmatrix}
+1 & a & 0 \\
+0 & 1 & a \\
+a & 0 & 1
+\end{pmatrix}.
+$$
+Determine os valores de $a \in \mathbb{R}$ para os quais $C$ é invertível e, nesses casos, encontre $C^{-1}$.
+
+## Exemplos {.questions}
+
+5. Determine o posto da matriz em função de $k$.
+$$
+D =
+\begin{pmatrix}
+1 & 0 & 1 & 2 \\
+0 & 1 & 1 & 1 \\
+1 & 1 & 2 & 3 \\
+2 & 1 & 3 & k
+\end{pmatrix}.
+$$
+
+6. Determine o posto de $E$
+$$
+E =
+\begin{pmatrix}
+1 & 2 & -1 & 0 & 3 \\
+2 & 4 & 1 & 1 & 7 \\
+-1 & -2 & 2 & 1 & -4 \\
+3 & 6 & 0 & 1 & 10
+\end{pmatrix}.
+$$
+
+## Exemplos {.questions}
+
+7. Seja $A \in M_{4 \times 4}(\mathbb{R})$ tal que
+$$
+A^2 - 3A + 2I = 0
+\qquad \text{e} \qquad
+\operatorname{tr}(A) = 7.
+$$
+Determine $\operatorname{tr}(A^{-1})$ e $\operatorname{tr}(A^3)$, justificando que $A^{-1}$ existe.
+
+8. Para matrizes $A, B \in M_{n \times n}(\mathbb{R})$, prove que
+$$
+\operatorname{tr}(AB) = \operatorname{tr}(BA).
+$$
+Em seguida, use o resultado para mostrar que o traço do comutador $AB - BA$ é zero.
 
 
 ## Referências
