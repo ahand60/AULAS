@@ -684,7 +684,6 @@ C =
 a & 0 & 1
 \end{pmatrix}.
 $$
-
 Determine os valores de $a \in \mathbb{R}$ para os quais $C$ é invertível e, nesses casos, encontre $C^{-1}$.
 
 ## Exemplos {.questions}
@@ -816,8 +815,6 @@ B =
 \end{pmatrix}.
 $$
 
-## Exercicios {.questions}
-
 **3.** Calcule $\det(C)$ em função do parâmetro $k$ e determine os valores de $k$ para os quais $C$ é singular:
 
 $$
@@ -828,6 +825,9 @@ k & 1 & 0 \\
 0 & 3 & k
 \end{pmatrix}.
 $$
+
+
+## Exercicios {.questions}
 
 **4.** Calcule o determinante da matriz usando operações elementares ou expansão por cofatores:
 
@@ -841,9 +841,6 @@ D =
 \end{pmatrix}.
 $$
 
-
-## Exercicios {.questions}
-
 **5.** Determine o posto da matriz:
 
 $$
@@ -856,6 +853,8 @@ E =
 \end{pmatrix}.
 $$
 
+## Exercicios {.questions}
+
 **6.** Determine o posto de $F$ em função do parâmetro $k$:
 
 $$
@@ -866,9 +865,6 @@ F =
 0 & 1 & 1
 \end{pmatrix}.
 $$
-
-
-## Exercicios {.questions}
 
 **7.** Reduza a matriz à forma escalonada e determine seu posto:
 
