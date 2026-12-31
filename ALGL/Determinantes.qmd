@@ -93,7 +93,6 @@ $$
 3&1&2\\
 3&2&1
 \end{matrix}
-\.
 \right|
 \begin{matrix}
 +\\
@@ -476,7 +475,7 @@ pois a segunda linha é o dobro da primeira.
 
 ## Propriedades do posto e da nulidade
 
-Considere $A \in M_n(\mathbb{F})$, uma matriz quadrada de ordem $n$. 
+Considere $A \in M_n(\mathbb{R})$, uma matriz quadrada de ordem $n$. 
 O **posto** de $A$, denotado por $\operatorname{posto}(A)$ ou $\operatorname{rank}(A)$, é a dimensão do espaço das colunas. 
 A **nulidade** é a dimensão do núcleo:
 $$
