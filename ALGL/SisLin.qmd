@@ -18,9 +18,7 @@ format:
 
 ## Sistema Linear {.theory}
 
-Um sistema linear é um conjunto de equações lineares que possuem as mesmas incógnitas.
-
-Forma geral:
+Um sistema linear é um conjunto de equações lineares que possuem as mesmas incógnita:
 
 $$
 \left\{
@@ -44,17 +42,38 @@ $$
 Quanto ao número de soluções, um sistema linear pode ser classificado como:
 
 ::: {.incremental}
-- Sistema Possível e Determinado (SPD);
-- Sistema Possível e Indeterminado (SPI);
-- Sistema Impossível (SI).
+- Sistema Possível e Determinado (SPD), quando tem uma única solução.
+- Sistema Possível e Indeterminado (SPI), quando tem mais de uma solução.
+- Sistema Impossível (SI), quando não tem solução.
 :::
 
-. . .
+## Métodos de resolução de sistemas lineares
 
-A classificação depende da quantidade de soluções do sistema.
----
+::: {.columns}
+::: {.column width="50%"}
 
-## Subespaços vetoriais
+**Métodos diretos**
+
+- **Substituição:** adequada a sistemas pequenos.
+- **Eliminação de Gauss:** escalona o sistema e usa substituição retroativa.
+- **Gauss-Jordan:** reduz a matriz até explicitar as incógnitas.
+- **Decomposição LU:** útil para resolver vários sistemas com a mesma matriz.
+- **Cramer ou matriz inversa:** aplicáveis quando a matriz dos coeficientes é invertível; mais comuns em sistemas pequenos ou em abordagens teóricas.
+
+:::
+::: {.column width="50%"}
+
+**Métodos iterativos**
+
+- **Jacobi:** calcula aproximações sucessivas usando os valores da iteração anterior.
+- **Gauss-Seidel:** atualiza as incógnitas à medida que calcula cada iteração.
+- **Gradiente conjugado:** indicado para sistemas grandes com matriz simétrica e definida positiva.
+
+:::
+:::
+
+
+## Método de Gauss-Jordan
 
 Conteúdo do segundo slide.
 
