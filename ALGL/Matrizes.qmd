@@ -285,21 +285,24 @@ $$
 2 & 5 & 7 & 0 & 1 & 0\\
 1 & 2 & 2 & 0 & 0 & 1
 \end{array}\right]
-\scriptstyle{
+{\scriptstyle
 \begin{matrix}
  \\
 L_2 -2L_1\\
 L_3 -L_1
-\end{matrix}}\left[\begin{array}{ccc|ccc}
+\end{matrix}}
+\left[\begin{array}{ccc|ccc}
 1 & 2 & 3 & 1 & 0 & 0\\
 0 & 1 & 1 & -2 & 1 & 0\\
 0 & 0 & -1 & -1 & 0 & 1\\
 \end{array}\right]
-\scriptstyle{\begin{matrix}
+{\scriptstyle 
+\begin{matrix}
 L_1 -2L_2 +L_3\\
 L_2 +L_3\\
 -L_3
-\end{matrix}}\left[\begin{array}{ccc|ccc}
+\end{matrix}}
+\left[\begin{array}{ccc|ccc}
 1 & 0 & 0 & 4 & -2 & 1\\
 0 & 1 & 0 & -3 & 1 & 1\\
 0 & 0 & 1 & 1 & 0 & -1\\
