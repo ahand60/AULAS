@@ -320,7 +320,9 @@ $$
 \end{bmatrix}
 $$
 
-Pode-se fazer várias operações elementares ao mesmo tempo na mesma passagem, como se vê no exemplo acima desde que sejam linearmente independentes!
+<br>
+
+Pode-se fazer várias operações elementares ao mesmo tempo na mesma passagem, como se vê no exemplo acima desde que sejam **linearmente independentes**!
 
 ## Modelos de questões {.questions}
 
